@@ -3,9 +3,10 @@
   "id": "Matchless_35_Amp",
   "name": "Matchless 35 Amp",
   "category": "Amp",
-  "blurb": "Matchless Clubman 35: chimey, harmonically rich class-A breakup, the way your Guitar Mid preset has it.",
+  "blurb": "A Matchless Clubman: chimey, harmonically rich breakup with plenty of sparkle up top.",
+  "pitch": "Your Matchless Clubman 35 capture, set up the way your Guitar Mid preset has it, with the presence eased so the chime never stings. Rich harmonics and a lively top end make chords shimmer and single notes ring. The speaker is separate and swappable, with Lift and Boost on the footswitch.",
   "kind": "circuit",
-  "version": 1796996252,
+  "version": 1797013386,
   "knobs": [
     {
       "index": 0,
@@ -96,6 +97,13 @@
         "name": "Double Bass (EQ)",
         "pack": "Matchless_Clubman_35__spk__Double_Bass_EQ",
         "file": "amps/Matchless_Clubman_35__spk__Double_Bass_EQ.txt",
+        "default": false
+      },
+      {
+        "id": "cabs/Eden.wav",
+        "name": "Eden",
+        "pack": "Matchless_Clubman_35__spk__Eden",
+        "file": "amps/Matchless_Clubman_35__spk__Eden.txt",
         "default": false
       },
       {

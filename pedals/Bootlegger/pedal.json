@@ -2,10 +2,11 @@
   "format": 1,
   "id": "Bootlegger",
   "name": "Bootlegger",
-  "category": "",
-  "blurb": "",
+  "category": "Fuzz",
+  "blurb": "A one-transistor fuzz modded to be thick and sustaining instead of sputtery. Fat, compressed and warm, with the fizz rolled off.",
+  "pitch": "Bootlegger starts from a Bazz Fuss-style one-transistor fuzz, with ideas from the Walrus Contraband, and fixes what makes that circuit sputter. A silicon feedback diode and a hotter transistor give it room to swing, so notes sustain and decay smoothly instead of breaking into splatter. A low-pass filter after the fuzz removes the brittle fizz but keeps chords clear, and the Tone switch chooses full, thick lows or a tight, thin sound.",
   "kind": "circuit",
-  "version": 1796920435,
+  "version": 1797013384,
   "knobs": [
     {
       "index": 0,
@@ -46,7 +47,7 @@
   "settings": {
     "oversample": 2,
     "input_volts": 1,
-    "output_db": -10.8
+    "output_db": -0.1
   },
   "amp": null,
   "look": {

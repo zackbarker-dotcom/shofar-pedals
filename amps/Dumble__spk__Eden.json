@@ -1,0 +1,17 @@
+{
+  "name": "Dumble + Eden",
+  "preset": "Guitar Clean.shofar",
+  "model": "Dumble - John Mayer.nam",
+  "cab": "Eden.wav",
+  "voicing": "warm (presence eased, top softened), clarity matched to Fender 65.nam",
+  "edge_gain_db": 9.8,
+  "weights": 1871,
+  "cab_taps": 320,
+  "cab_filters": 3,
+  "cab_error_db": 2.77,
+  "mults_per_sample": 2063,
+  "speaker_of": "Dumble",
+  "speaker_id": "cabs/Eden.wav",
+  "level_trim_db": 0.14,
+  "level_method": "loudness, 4 clips"
+}

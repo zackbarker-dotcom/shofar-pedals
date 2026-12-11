@@ -3,9 +3,10 @@
   "id": "Esau",
   "name": "Esau",
   "category": "Fuzz",
-  "blurb": "Tele EQ + comp into a silicon fuzz.",
+  "blurb": "A big, buzzy silicon fuzz with a Tele-voiced compressor in front and an optional octave-up layer, but your notes stay defined because half of it is clean.",
+  "pitch": "Esau blends a hard-clipping, asymmetric silicon fuzz 50/50 with your clean, compressed signal, so chords keep their definition even at full gain. Bring in the Octave knob for a ringing upper voice above the fuzz, sweep the Tone from dark to bright, and let the built-in gate keep the hiss down between phrases. The footswitch pushes the fuzz harder and louder for solos.",
   "kind": "code",
-  "version": 1796927225,
+  "version": 1797013444,
   "knobs": [
     {
       "index": 0,
@@ -42,7 +43,7 @@
   "settings": {
     "oversample": 1,
     "input_volts": 1,
-    "output_db": 0
+    "output_db": -24.3
   },
   "amp": null,
   "look": {
@@ -60,10 +61,10 @@
   "wasm": {
     "file": "pedal.wasm",
     "abi": 1,
-    "bytes": 11520,
-    "sha256": "4506a306b3452f867007e1d40fc83018cfa2869bbd29f3bab89f749f61c1cd16",
+    "bytes": 12243,
+    "sha256": "45e9857d1a7a09878942df337cc8ec37e1c373a7eadbac1e2d0cb1faa8bc6861",
     "includes_amp": false,
-    "note": "Same code and settings as the Endless build, no SIMD (wasm3). Exports pl_get_param, pl_tempo."
+    "note": "Same code and settings as the Endless build. See Round 8 HANDOFF for the exports."
   },
   "look_images": {
     "background": "look/background.png",

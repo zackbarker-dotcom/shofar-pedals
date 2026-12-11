@@ -3,9 +3,10 @@
   "id": "Firmament_Trem",
   "name": "Firmament Trem",
   "category": "Modulation",
-  "blurb": "Three-band spectral swirl tremolo.",
+  "blurb": "Not a volume tremolo: the upper shimmer of your tone slowly circles and drifts around the stereo field while your dry note stays put.",
+  "pitch": "Firmament copies everything above about 400 Hz into eight short, slowly wobbling delays and pans them around in separate groups, each at its own speed, so the top of your tone floats around you instead of pulsing. Two speed knobs let the groups drift in and out of sync, and Dual mode adds extra, faster sweeps for a busier swirl. The dry signal passes through untouched.",
   "kind": "code",
-  "version": 1796927225,
+  "version": 1797013444,
   "knobs": [
     {
       "index": 0,
@@ -40,7 +41,7 @@
   "settings": {
     "oversample": 1,
     "input_volts": 1,
-    "output_db": 0
+    "output_db": -6.5
   },
   "amp": null,
   "look": {
@@ -58,10 +59,10 @@
   "wasm": {
     "file": "pedal.wasm",
     "abi": 1,
-    "bytes": 81190,
-    "sha256": "fa2a6f17497d83e5e31febe70ca2197455bec42de99b314e942332b053e443e3",
+    "bytes": 81921,
+    "sha256": "7bdab0de8f9cca13b42c3b220b9c1e18ad2972b64cebe394f29c2f6495891426",
     "includes_amp": false,
-    "note": "Same code and settings as the Endless build, no SIMD (wasm3). Exports pl_get_param, pl_tempo."
+    "note": "Same code and settings as the Endless build. See Round 8 HANDOFF for the exports."
   },
   "look_images": {
     "background": "look/background.png",

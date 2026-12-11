@@ -1,0 +1,18 @@
+{
+  "name": "Sinai Endless + G12-65 Heritage (MD421)",
+  "builder": "capture",
+  "model": "Custom Amp - Gain 55 (pre-speaker).nam",
+  "model_path": "/Users/zackbarker/Documents/ShofarHost/Models/Custom Amp - Gain 55 (pre-speaker).nam",
+  "cab": "G12-65 Heritage (MD421).wav",
+  "voicing": "as recorded (own circuit capture)",
+  "edge_gain_db": 0.0,
+  "weights": 1871,
+  "cab_taps": 256,
+  "cab_filters": 3,
+  "cab_error_db": 0.98,
+  "mults_per_sample": 1999,
+  "speaker_of": "Custom_Amp_Capture",
+  "speaker_id": "cabs/G12-65 Heritage (MD421).wav",
+  "level_trim_db": 2.51,
+  "level_method": "loudness, 4 clips"
+}

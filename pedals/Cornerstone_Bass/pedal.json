@@ -3,9 +3,10 @@
   "id": "Cornerstone_Bass",
   "name": "Cornerstone Bass",
   "category": "Compressor",
-  "blurb": "Adaptive EQ + boutique compressor, bass edition.",
+  "blurb": "An always-on bass compressor that can learn your bass and EQ it toward a Jazz, P Bass or upright sound. Glued and round, not squashed.",
+  "pitch": "Hold the footswitch, let an open E ring, and Cornerstone Bass learns your instrument's balance and sets a five-band correction toward the voicing you chose: Jazz, P Bass or Double (upright). After that, a slow-attack parallel compressor lets the pick snap through, with a touch of tube grit, a warm low bump and a tilt control. Each voicing remembers its own learned EQ.",
   "kind": "code",
-  "version": 1796944081,
+  "version": 1797013400,
   "knobs": [
     {
       "index": 0,
@@ -65,7 +66,7 @@
     "bytes": 38443,
     "sha256": "57b0e1c67dcd4d25574c8cabba3e3f1add1837fefb140bcb2458b2ff62fb36c3",
     "includes_amp": false,
-    "note": "Same code and settings as the Endless build, no SIMD (wasm3). Exports pl_get_param, pl_tempo."
+    "note": "Same code and settings as the Endless build. See Round 8 HANDOFF for the exports."
   },
   "look_images": {
     "background": "look/background.png",

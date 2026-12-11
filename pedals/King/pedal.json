@@ -2,10 +2,11 @@
   "format": 1,
   "id": "King",
   "name": "King",
-  "category": "",
-  "blurb": "",
+  "category": "Drive",
+  "blurb": "A King of Tone-style overdrive going into a Fender '65 amp: amp-like breakup with a tight low end and upper-mid push.",
+  "pitch": "The King of Tone's overdrive circuit, modeled part by part with stock values and paired with your Fender '65 amp in one pedal. Two gain stages turn up together, and permanent stacked diodes clip softly and progressively the Bluesbreaker way, so it feels like a cranked amp rather than a pedal. The tight bass and upper-mid push stay clear in front of a clean Fender, and the Tone knob plus an internal Presence control shape the top end.",
   "kind": "circuit",
-  "version": 1796996252,
+  "version": 1797013386,
   "knobs": [
     {
       "index": 0,
@@ -41,7 +42,7 @@
   "settings": {
     "oversample": 1,
     "input_volts": 1,
-    "output_db": 1.8
+    "output_db": 7.3
   },
   "amp": {
     "pack": "Fender_65_Clean",
@@ -91,6 +92,13 @@
         "name": "Double Bass (EQ)",
         "pack": "Fender_65_Clean__spk__Double_Bass_EQ",
         "file": "amps/Fender_65_Clean__spk__Double_Bass_EQ.txt",
+        "default": false
+      },
+      {
+        "id": "cabs/Eden.wav",
+        "name": "Eden",
+        "pack": "Fender_65_Clean__spk__Eden",
+        "file": "amps/Fender_65_Clean__spk__Eden.txt",
         "default": false
       },
       {

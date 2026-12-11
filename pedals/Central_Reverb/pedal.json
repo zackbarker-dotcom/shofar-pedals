@@ -3,9 +3,10 @@
   "id": "Central_Reverb",
   "name": "Central Reverb",
   "category": "Reverb",
-  "blurb": "Your everyday room-and-hall reverb.",
+  "blurb": "My everyday reverb: a warm, smooth hall that stays out of the way of your playing.",
+  "pitch": "A warm stereo hall built from eight parallel echo loops and four diffusion stages, with different left and right lengths for width. Only the reverb is filtered, with the lows cut and the highs softened, so your dry tone passes through untouched and the tail never gets muddy or hissy. The tail ducks slightly while you play and blooms back when you stop, and holding the footswitch lets the tail ring out naturally instead of cutting off.",
   "kind": "code",
-  "version": 1796927225,
+  "version": 1797013398,
   "knobs": [
     {
       "index": 0,
@@ -65,7 +66,7 @@
     "bytes": 7469,
     "sha256": "bbd8b7f917494352d4a6d3efaacedde3d059beda53cd74d474075edb59a8b0d7",
     "includes_amp": false,
-    "note": "Same code and settings as the Endless build, no SIMD (wasm3). Exports pl_get_param, pl_tempo."
+    "note": "Same code and settings as the Endless build. See Round 8 HANDOFF for the exports."
   },
   "look_images": {
     "background": "look/background.png",

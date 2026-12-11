@@ -3,9 +3,10 @@
   "id": "Selah",
   "name": "Selah",
   "category": "Drive",
-  "blurb": "Tele EQ + comp into a smooth drive.",
+  "blurb": "My always-on worship pedal: Tele-voiced compression into a smooth drive, a dotted-eighth delay and a big hall. Plug in and you're ready for Sunday.",
+  "pitch": "Selah is a whole worship rig on one pedal: a Telecaster-tuned compressor and soft saturation, a three-band smooth overdrive that cleans up when you play softly, a tempo-synced dotted-eighth delay with clear, full-range repeats, and a hall reverb. Half the output is your clean, compressed guitar with a little sparkle on top, so the pick attack stays clear while the drive and ambience fill out behind it. The Reverb knob fades the hall in up to noon, then stretches it from 3 seconds to a 25-second wash, and the footswitch adds a boost for leads.",
   "kind": "code",
-  "version": 1796927225,
+  "version": 1797013387,
   "knobs": [
     {
       "index": 0,
@@ -115,7 +116,7 @@
     "bytes": 24846,
     "sha256": "c1b815605900bb99537e21c1ded0ed39c2792ebfc9e3ff737d3f988efc1b9a9d",
     "includes_amp": false,
-    "note": "Same code and settings as the Endless build, no SIMD (wasm3). Exports pl_get_param, pl_tempo."
+    "note": "Same code and settings as the Endless build. See Round 8 HANDOFF for the exports."
   },
   "look_images": {
     "background": "look/background.png",

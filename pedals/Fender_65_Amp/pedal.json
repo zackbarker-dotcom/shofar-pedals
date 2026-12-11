@@ -3,9 +3,10 @@
   "id": "Fender_65_Amp",
   "name": "Fender 65 Amp",
   "category": "Amp",
-  "blurb": "A '65 blackface Fender with your Vibrolux cab: sparkly, round cleans that bloom when you dig in.",
+  "blurb": "A '65 blackface Fender: sparkly, round cleans that bloom a little when you dig in. The classic clean platform for pedals.",
+  "pitch": "Your ShofarHost Fender '65 capture, paired with the Vibrolux Jensen 10\" cab and your preset EQ, then warmed slightly so the sparkle never turns sharp. It takes pedals the way a blackface should: drives stack well and ambient effects stay clear. Swap the speaker on the pedal, use Lift to fatten the input, or hold for a level push.",
   "kind": "circuit",
-  "version": 1796996252,
+  "version": 1797013385,
   "knobs": [
     {
       "index": 0,
@@ -96,6 +97,13 @@
         "name": "Double Bass (EQ)",
         "pack": "Fender_65_Clean__spk__Double_Bass_EQ",
         "file": "amps/Fender_65_Clean__spk__Double_Bass_EQ.txt",
+        "default": false
+      },
+      {
+        "id": "cabs/Eden.wav",
+        "name": "Eden",
+        "pack": "Fender_65_Clean__spk__Eden",
+        "file": "amps/Fender_65_Clean__spk__Eden.txt",
         "default": false
       },
       {

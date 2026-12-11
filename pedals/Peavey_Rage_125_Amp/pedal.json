@@ -3,9 +3,10 @@
   "id": "Peavey_Rage_125_Amp",
   "name": "Peavey Rage 125 Amp",
   "category": "Amp",
-  "blurb": "Zack's own Peavey Rage 125, full rig (speaker + mic), captured at his settings (TONE3000 A2, ESR 0.0012).",
+  "blurb": "My own Peavey Rage, captured as it sounds in the room. Darker, scooped and compressed: a real practice-amp character.",
+  "pitch": "Your own amp, captured through its own speaker and mic at your settings, so it keeps the character of the real thing. It has a darker, more scooped voice than the boutique amps here, which makes it a useful contrast or a gritty, lo-fi texture. Drive at noon is the captured setting, Lift thickens the input and holding the switch adds a level push.",
   "kind": "circuit",
-  "version": 1796920437,
+  "version": 1797013387,
   "knobs": [
     {
       "index": 0,

@@ -3,9 +3,10 @@
   "id": "Gladio_Drive",
   "name": "Gladio Drive",
   "category": "Drive",
-  "blurb": "Two paths summed: a JRC4558 diode-clipping drive with switchable compression, blended with a clean op-amp path.",
+  "blurb": "A drive that blends a clipped JRC4558 path with a clean path, so it stays clear and punchy even when it gets thick. Smooth and warm, with no fizz.",
+  "pitch": "Gladio splits your guitar in two: a JRC4558 diode-clipping drive and a clean op-amp path, summed together at the end. Inside, a bass trim sets how much low end gets clipped and a switch chooses tight compressed diodes or louder, more open ones, and the clean path keeps pick attack and low strings defined at high gain. Its smooth top end takes the edge off bright guitars.",
   "kind": "circuit",
-  "version": 1796920436,
+  "version": 1797013386,
   "knobs": [
     {
       "index": 0,
@@ -41,7 +42,7 @@
   "settings": {
     "oversample": 1,
     "input_volts": 1,
-    "output_db": -2
+    "output_db": -9.9
   },
   "amp": null,
   "look": {

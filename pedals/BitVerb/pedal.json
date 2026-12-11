@@ -3,9 +3,10 @@
   "id": "BitVerb",
   "name": "BitVerb",
   "category": "Reverb",
-  "blurb": "Shekinah reverb run through a bitcrusher.",
+  "blurb": "A big, lush stereo reverb with a bitcrusher on its tail: lo-fi grit in the wash while your guitar stays clean.",
+  "pitch": "BitVerb runs a wide hall reverb's tail through a bitcrusher that wakes up when you play and fades back to clean a second or two after you stop, so the texture moves with you. The Blend knob goes from pure reverb to fully crushed, the footswitch can crush your dry signal too, and holding it freezes the reverb into an endless pad you can play over.",
   "kind": "code",
-  "version": 1796927225,
+  "version": 1797013450,
   "knobs": [
     {
       "index": 0,
@@ -44,7 +45,7 @@
   "settings": {
     "oversample": 1,
     "input_volts": 1,
-    "output_db": 0
+    "output_db": -2.1
   },
   "amp": null,
   "look": {
@@ -62,10 +63,10 @@
   "wasm": {
     "file": "pedal.wasm",
     "abi": 1,
-    "bytes": 23168,
-    "sha256": "04e975385f9e81f14c014af83d7f8b719bcc31ffa6aab8b68d8412c8b5654b85",
+    "bytes": 23883,
+    "sha256": "76cbf860fdb48fc4056ebee10c364aa4f77bda3d4968086c70f12b86b5959c14",
     "includes_amp": false,
-    "note": "Same code and settings as the Endless build, no SIMD (wasm3). Exports pl_get_param, pl_tempo."
+    "note": "Same code and settings as the Endless build. See Round 8 HANDOFF for the exports."
   },
   "look_images": {
     "background": "look/background.png",

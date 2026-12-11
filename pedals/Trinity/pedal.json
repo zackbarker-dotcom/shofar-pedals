@@ -3,9 +3,10 @@
   "id": "Trinity",
   "name": "Trinity",
   "category": "Modulation",
-  "blurb": "Three-voice chorus.",
+  "blurb": "A three-voice stereo chorus, from gentle ensemble thickening to a warm, obvious 80s pitch sweep.",
+  "pitch": "Three chorus voices on 10, 15 and 20 ms delays, each swept a third of a cycle apart so they never cancel. Spread fans them hard left, centre and right for a wide shimmer, or folds them to the middle for a mono rig, and the footswitch picks one, two or all three voices.",
   "kind": "code",
-  "version": 1796927225,
+  "version": 1797013448,
   "knobs": [
     {
       "index": 0,
@@ -40,7 +41,7 @@
   "settings": {
     "oversample": 1,
     "input_volts": 1,
-    "output_db": 0
+    "output_db": 1.2
   },
   "amp": null,
   "look": {
@@ -58,10 +59,10 @@
   "wasm": {
     "file": "pedal.wasm",
     "abi": 1,
-    "bytes": 12762,
-    "sha256": "f59bfd099125817dd5ba40f5fe16ad1709b92fbbd05aa557bbbc5fb0071a9573",
+    "bytes": 13493,
+    "sha256": "efcd557e26a905c2fafcf40c0b0e53442646ac0b41279a7ba840df37a16075a3",
     "includes_amp": false,
-    "note": "Same code and settings as the Endless build, no SIMD (wasm3). Exports pl_get_param, pl_tempo."
+    "note": "Same code and settings as the Endless build. See Round 8 HANDOFF for the exports."
   },
   "look_images": {
     "background": "look/background.png",

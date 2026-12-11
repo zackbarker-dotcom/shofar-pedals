@@ -3,9 +3,10 @@
   "id": "Cloud_Reverb_Bass",
   "name": "Cloud Reverb Bass",
   "category": "Reverb",
-  "blurb": "Cloud Reverb tuned for bass.",
+  "blurb": "Cloud Reverb tuned for bass: a big, lush wash that stays clear instead of turning to mud.",
+  "pitch": "The Cloud Reverb tank with the low end trimmed out of the tail, so bass notes keep their punch under a big ambient wash, while your dry signal stays untouched. A longer pre-delay keeps your attacks separate from the reverb. Tap to push the reverb louder, or hold to freeze the tail into a pad.",
   "kind": "code",
-  "version": 1796927225,
+  "version": 1797013451,
   "knobs": [
     {
       "index": 0,
@@ -44,7 +45,7 @@
   "settings": {
     "oversample": 1,
     "input_volts": 1,
-    "output_db": 0
+    "output_db": -2.6
   },
   "amp": null,
   "look": {
@@ -62,10 +63,10 @@
   "wasm": {
     "file": "pedal.wasm",
     "abi": 1,
-    "bytes": 22787,
-    "sha256": "13b069d806d7c72248fc290b215788cae79149527325b427784413f1f0982bcd",
+    "bytes": 23502,
+    "sha256": "cc58e3cb9c66e73b92a83dd7c45418db662ff36bb38cf67ecb0dc82ea81f8e26",
     "includes_amp": false,
-    "note": "Same code and settings as the Endless build, no SIMD (wasm3). Exports pl_get_param, pl_tempo."
+    "note": "Same code and settings as the Endless build. See Round 8 HANDOFF for the exports."
   },
   "look_images": {
     "background": "look/background.png",

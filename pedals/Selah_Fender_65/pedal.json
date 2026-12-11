@@ -3,9 +3,10 @@
   "id": "Selah_Fender_65",
   "name": "Selah + Fender 65",
   "category": "Drive",
-  "blurb": "Tele EQ + comp into a smooth drive.",
+  "blurb": "Selah into my Fender '65 amp capture: Tele-voiced comp, smooth drive, dotted-eighth delay and a warm 5-second reverb, ready for a PA.",
+  "pitch": "The Selah chain (Telecaster-tuned compression, a three-band smooth overdrive, a tempo-synced dotted-eighth delay and a warm reverb) followed by your captured Fender '65 amp and its swappable speaker. Half the output is your clean, compressed guitar, so it keeps the pick attack while the drive and ambience sit behind. The footswitch adds a boost for leads.",
   "kind": "code",
-  "version": 1796927225,
+  "version": 1797013392,
   "knobs": [
     {
       "index": 0,
@@ -81,10 +82,10 @@
   "wasm": {
     "file": "pedal.wasm",
     "abi": 1,
-    "bytes": 40065,
-    "sha256": "e7f6adef842ec4a2988c8a63c3710eaf897aa819d09d59ceaeeedd1ea445fe60",
+    "bytes": 40153,
+    "sha256": "3528b3ead88ef0d2b18fde5c24e9e699697e4cd025a5a04c9d20336b54ee4858",
     "includes_amp": true,
-    "note": "Same code and settings as the Endless build, no SIMD (wasm3). Exports pl_get_param, pl_tempo."
+    "note": "Same code and settings as the Endless build. See Round 8 HANDOFF for the exports."
   },
   "look_images": {
     "background": "look/background.png",

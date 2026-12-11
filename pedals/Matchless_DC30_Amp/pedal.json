@@ -3,9 +3,10 @@
   "id": "Matchless_DC30_Amp",
   "name": "Matchless DC30 Amp",
   "category": "Amp",
-  "blurb": "1993 Matchless DC-30, 12AX7 channel, Top Boost: chime and bloom (TONE3000, TONE FACTOR).",
+  "blurb": "A 1993 Matchless DC-30: chime and bloom, with a fuller low-mid body than the Clubman.",
+  "pitch": "A capture of the DC-30's 12AX7 channel in Top Boost mode, through its own speaker and mic. It pairs class-A chime with a warm low-mid body, so it rings without sounding thin. Notes bloom as they sustain, which suits worship swells and dynamic playing.",
   "kind": "circuit",
-  "version": 1796920437,
+  "version": 1797013386,
   "knobs": [
     {
       "index": 0,

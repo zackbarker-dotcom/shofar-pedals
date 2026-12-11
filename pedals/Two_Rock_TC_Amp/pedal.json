@@ -3,9 +3,10 @@
   "id": "Two_Rock_TC_Amp",
   "name": "Two-Rock TC Amp",
   "category": "Amp",
-  "blurb": "Two-Rock Traditional Clean through its 2x12, voiced for smooth edge-of-breakup lead (TONE3000, coretonecaptures).",
+  "blurb": "A Two-Rock Traditional Clean set for smooth edge-of-breakup leads. The smoothest, least bright top end of any amp here.",
+  "pitch": "A capture of a Two-Rock Traditional Clean through its own 2x12, dialed for singing edge-of-breakup leads. The top end is rolled off gently, so even bright guitars and aggressive drives come out smooth. Notes are touch-sensitive, with a clear, open midrange.",
   "kind": "circuit",
-  "version": 1796920444,
+  "version": 1797013393,
   "knobs": [
     {
       "index": 0,

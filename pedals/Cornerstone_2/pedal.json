@@ -3,9 +3,10 @@
   "id": "Cornerstone_2",
   "name": "Cornerstone 2",
   "category": "Compressor",
-  "blurb": "Cornerstone rebuilt for your guitars: pick the pickup type, hold and strum a G, and it EQs your guitar toward your favourite Tele's standard for that pickup.",
+  "blurb": "Cornerstone rebuilt around my favourite Tele: pick the pickup type, hold and strum a G, and it EQs any guitar toward that standard.",
+  "pitch": "The same compressor, warmth, transformer bump, gate and tilt as Cornerstone Comp, with a new Learn based on your favourite Tele and that sound modeled for six other pickup types. Learn listens to 12 bands for up to 4 seconds, then sets a smooth 12-band EQ. It can add up to 9 dB of bass but never pushes the shrill 3-5 kHz zone past the target. Correction sets how strongly the learned EQ is applied.",
   "kind": "code",
-  "version": 1796944804,
+  "version": 1797013402,
   "knobs": [
     {
       "index": 0,
@@ -74,7 +75,7 @@
     "bytes": 61274,
     "sha256": "ec85291763d036a456929c9f71f7873ef4d3cecf193e48dc238893c0f747325b",
     "includes_amp": false,
-    "note": "Same code and settings as the Endless build, no SIMD (wasm3). Exports pl_get_param, pl_tempo."
+    "note": "Same code and settings as the Endless build. See Round 8 HANDOFF for the exports."
   },
   "look_images": {
     "background": "look/background.png",

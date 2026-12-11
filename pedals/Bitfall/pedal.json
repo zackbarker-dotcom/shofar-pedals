@@ -3,9 +3,10 @@
   "id": "Bitfall",
   "name": "Bitfall",
   "category": "Lo-Fi",
-  "blurb": "Blooming bitcrusher.",
+  "blurb": "A bitcrusher that's fully crushed while you play, then blooms back to clean after you stop.",
+  "pitch": "Bitfall lowers the bit depth and sample rate for anything from gritty lo-fi texture to harsh digital fizz, with a smoothing filter that takes the edge off the worst aliasing. The crush follows your playing, full on while you play and fading back to clean over about a second and a half after you stop. Tap to reset the bloom, or hold to freeze it at the current amount.",
   "kind": "code",
-  "version": 1796927225,
+  "version": 1797013397,
   "knobs": [
     {
       "index": 0,
@@ -65,7 +66,7 @@
     "bytes": 5068,
     "sha256": "c7be06a0db56d17400356e5eaa07816d2040ebb2363b642c4abefb402a70781d",
     "includes_amp": false,
-    "note": "Same code and settings as the Endless build, no SIMD (wasm3). Exports pl_get_param, pl_tempo."
+    "note": "Same code and settings as the Endless build. See Round 8 HANDOFF for the exports."
   },
   "look_images": {
     "background": "look/background.png",

@@ -3,9 +3,10 @@
   "id": "Bethesda_Delay",
   "name": "Bethesda Delay",
   "category": "Delay",
-  "blurb": "Stereo BBD delay with pitch-sequenced repeats.",
+  "blurb": "A warm, analog-style stereo delay that can blossom each echo into a chord with a fifth and an octave above.",
+  "pitch": "Bethesda blends plain repeats with repeats pitched up a fifth and an octave, so each echo blooms into a shimmering chord. Each of the three voices drifts slowly and independently between left and right for a wide, moving stereo field. High feedback softly compresses and darkens instead of clipping, there's tap tempo on the footswitch, and holding it flips every repeat into reverse.",
   "kind": "code",
-  "version": 1796927225,
+  "version": 1797013449,
   "knobs": [
     {
       "index": 0,
@@ -44,7 +45,7 @@
   "settings": {
     "oversample": 1,
     "input_volts": 1,
-    "output_db": 0
+    "output_db": -2.9
   },
   "amp": null,
   "look": {
@@ -62,10 +63,10 @@
   "wasm": {
     "file": "pedal.wasm",
     "abi": 1,
-    "bytes": 8563,
-    "sha256": "4dd78fefa8fe93817a9ca789a7dd1419b16663aa13ac1457bc2d7c64e9e3886c",
+    "bytes": 9286,
+    "sha256": "ff4b79932281ff798d12adf2315e67f972100199baf31fc4898705ff4c50b8fd",
     "includes_amp": false,
-    "note": "Same code and settings as the Endless build, no SIMD (wasm3). Exports pl_get_param, pl_tempo."
+    "note": "Same code and settings as the Endless build. See Round 8 HANDOFF for the exports."
   },
   "look_images": {
     "background": "look/background.png",

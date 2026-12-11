@@ -3,9 +3,10 @@
   "id": "Clubman_SSR_Amp",
   "name": "Clubman SSR Amp",
   "category": "Amp",
-  "blurb": "Clubman SSR Lead 2: a hotter Matchless-style lead channel, kept smooth.",
+  "blurb": "A Matchless-style lead channel with more gain, kept smooth. Bright and articulate, for solos that cut without getting harsh.",
+  "pitch": "A hotter, Matchless-flavoured lead voice captured from the amp and voiced with the presence eased, so the extra gain stays smooth instead of fizzy. It is one of the brightest, most articulate amps here, which helps leads jump out of a full band. The speaker is separate, so you can swap in Eden or any other cab, and Lift and Boost on the footswitch give you a fatter input or a lead push.",
   "kind": "circuit",
-  "version": 1796996252,
+  "version": 1797013384,
   "knobs": [
     {
       "index": 0,
@@ -96,6 +97,13 @@
         "name": "Double Bass (EQ)",
         "pack": "Clubman_SSR_Lead__spk__Double_Bass_EQ",
         "file": "amps/Clubman_SSR_Lead__spk__Double_Bass_EQ.txt",
+        "default": false
+      },
+      {
+        "id": "cabs/Eden.wav",
+        "name": "Eden",
+        "pack": "Clubman_SSR_Lead__spk__Eden",
+        "file": "amps/Clubman_SSR_Lead__spk__Eden.txt",
         "default": false
       },
       {

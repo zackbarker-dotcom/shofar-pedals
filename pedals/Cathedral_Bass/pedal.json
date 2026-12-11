@@ -3,9 +3,10 @@
   "id": "Cathedral_Bass",
   "name": "Cathedral Bass",
   "category": "EQ",
-  "blurb": "Three-band room-correction EQ for live bass.",
+  "blurb": "A simple fix-the-room EQ for live bass: kills the boomy note, keeps the warmth and softens the harsh top.",
+  "pitch": "Three fixed bands, each tuned for a boomy room: a narrow cut at about 77 Hz removes the room's resonant note, a gentle 200 Hz bump keeps the body, and a shelf above 3.3 kHz rolls off string noise and harshness. Each knob fades its correction in from flat, so it's quick to dial in at soundcheck.",
   "kind": "code",
-  "version": 1796927225,
+  "version": 1797013397,
   "knobs": [
     {
       "index": 0,
@@ -61,7 +62,7 @@
     "bytes": 6488,
     "sha256": "e905287d2aff41422d0ce61d4d75e01528cb2801051ad56ce06e95c2462fc377",
     "includes_amp": false,
-    "note": "Same code and settings as the Endless build, no SIMD (wasm3). Exports pl_get_param, pl_tempo."
+    "note": "Same code and settings as the Endless build. See Round 8 HANDOFF for the exports."
   },
   "look_images": {
     "background": "look/background.png",

@@ -3,9 +3,10 @@
   "id": "Seraphim_Reverb",
   "name": "Seraphim Reverb",
   "category": "Reverb",
-  "blurb": "Angelic cathedral reverb with shimmer.",
+  "blurb": "A big cathedral reverb with an octave-up shimmer that swells inside the tail like a choir.",
+  "pitch": "A wide stereo hall that sits on top of your full dry signal, with an octave-up shimmer building inside the tail. The left and right shimmer voices drift at different speeds, so the halo sounds wide and alive. Tap to add a warm octave-down voice under your playing, and hold to push the tail to near-infinite so it hangs and swells.",
   "kind": "code",
-  "version": 1796927225,
+  "version": 1797013452,
   "knobs": [
     {
       "index": 0,
@@ -44,7 +45,7 @@
   "settings": {
     "oversample": 1,
     "input_volts": 1,
-    "output_db": 0
+    "output_db": -2.3
   },
   "amp": null,
   "look": {
@@ -62,10 +63,10 @@
   "wasm": {
     "file": "pedal.wasm",
     "abi": 1,
-    "bytes": 350546,
-    "sha256": "3cf9a75716e909bcc054b747f7f4992bf0aaa05b7df682c3afd86532a434ca94",
+    "bytes": 351261,
+    "sha256": "7527c4e5f0c0722312af51137220df5becce2cee3cea56e6ca69825a92c16c53",
     "includes_amp": false,
-    "note": "Same code and settings as the Endless build, no SIMD (wasm3). Exports pl_get_param, pl_tempo."
+    "note": "Same code and settings as the Endless build. See Round 8 HANDOFF for the exports."
   },
   "look_images": {
     "background": "look/background.png",

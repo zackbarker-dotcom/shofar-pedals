@@ -1,0 +1,18 @@
+{
+  "name": "Sinai Endless + Cannabis Rex (KSM32 3in)",
+  "builder": "capture",
+  "model": "Custom Amp - Gain 55 (pre-speaker).nam",
+  "model_path": "/Users/zackbarker/Documents/ShofarHost/Models/Custom Amp - Gain 55 (pre-speaker).nam",
+  "cab": "Cannabis Rex (KSM32 3in).wav",
+  "voicing": "as recorded (own circuit capture)",
+  "edge_gain_db": 0.0,
+  "weights": 1871,
+  "cab_taps": 192,
+  "cab_filters": 3,
+  "cab_error_db": 0.0,
+  "mults_per_sample": 1935,
+  "speaker_of": "Custom_Amp_Capture",
+  "speaker_id": "cabs/Cannabis Rex (KSM32 3in).wav",
+  "level_trim_db": 3.89,
+  "level_method": "loudness, 4 clips"
+}

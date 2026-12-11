@@ -3,9 +3,10 @@
   "id": "Nembrini_SLO_Amp",
   "name": "Nembrini SLO Amp",
   "category": "Amp",
-  "blurb": "Nembrini SLO (Soldano-style): creamy, focused breakup with a tight low end.",
+  "blurb": "A Soldano SLO-style amp: creamy, focused breakup with a tight, punchy low end. The most rock-ready amp here.",
+  "pitch": "Captured from a Nembrini SLO model and matched for clarity against the Fender '65, then warmed so the gain stays creamy. You get firm lows and a focused, bright upper end that keeps palm mutes and fast lines clear. The speaker is separate and swappable, with Lift and Boost on the footswitch.",
   "kind": "circuit",
-  "version": 1796996252,
+  "version": 1797013386,
   "knobs": [
     {
       "index": 0,
@@ -96,6 +97,13 @@
         "name": "Double Bass (EQ)",
         "pack": "Nembrini_SLO__spk__Double_Bass_EQ",
         "file": "amps/Nembrini_SLO__spk__Double_Bass_EQ.txt",
+        "default": false
+      },
+      {
+        "id": "cabs/Eden.wav",
+        "name": "Eden",
+        "pack": "Nembrini_SLO__spk__Eden",
+        "file": "amps/Nembrini_SLO__spk__Eden.txt",
         "default": false
       },
       {

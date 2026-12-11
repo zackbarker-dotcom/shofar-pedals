@@ -3,9 +3,10 @@
   "id": "Blues_Junior_Amp",
   "name": "Blues Junior Amp",
   "category": "Amp",
-  "blurb": "Zack's own Fender Blues Junior, full rig (speaker + mic), captured at his edge-of-breakup settings (TONE3000 A2, ESR 0.0005).",
+  "blurb": "My actual Blues Junior, captured at my edge-of-breakup settings, speaker and mic included. Warm, a little gritty, with that upper-mid bite.",
+  "pitch": "Not a generic model: this is your own amp, captured through its own speaker and mic at the settings you actually use. The capture is very close to the real amp, so it plays and cleans up like the amp in the room. Drive at noon is your edge-of-breakup setting, Lift thickens what goes in, and holding the switch gives a lead push.",
   "kind": "circuit",
-  "version": 1796920434,
+  "version": 1797013382,
   "knobs": [
     {
       "index": 0,

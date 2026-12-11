@@ -3,9 +3,10 @@
   "id": "JTM50_Amp",
   "name": "JTM50 Amp",
   "category": "Amp",
-  "blurb": "Marshall JTM50 Bluesbreaker combo: the blues reference (TONE3000, TONE FACTOR).",
+  "blurb": "The Marshall Bluesbreaker combo: woody, mid-rich blues crunch with a softly rolled-off top.",
+  "pitch": "A capture of a JTM50 Bluesbreaker combo through its own speakers and mic: the blues-rock reference tone. A warm low-mid body and a smooth top make it forgiving with single coils and great for crunchy rhythm. Drive at noon sits at the edge of breakup, and the footswitch adds a fatter input or a lead push.",
   "kind": "circuit",
-  "version": 1796920436,
+  "version": 1797013386,
   "knobs": [
     {
       "index": 0,

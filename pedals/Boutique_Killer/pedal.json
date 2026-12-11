@@ -2,10 +2,11 @@
   "format": 1,
   "id": "Boutique_Killer",
   "name": "Boutique Killer",
-  "category": "",
-  "blurb": "",
+  "category": "Drive",
+  "blurb": "A raw, saturated drive built on an LM386 amp chip: tight and bright by default, with a Fuzz switch for full, thick low end.",
+  "pitch": "A power-amp chip drive, modeled part by part, with gain running from about 20x to 200x on one knob. The small input cap keeps it tight and cutting; flip the Fuzz switch to bring in full lows and a thicker, fuzzier sound. The Tone knob, a treble control after the chip, tames or opens the top end. Raw, compressed and simple.",
   "kind": "circuit",
-  "version": 1796920435,
+  "version": 1797013384,
   "knobs": [
     {
       "index": 0,
@@ -46,7 +47,7 @@
   "settings": {
     "oversample": 2,
     "input_volts": 1,
-    "output_db": 6
+    "output_db": 4.7
   },
   "amp": null,
   "look": {

@@ -3,9 +3,10 @@
   "id": "Draume",
   "name": "Draume",
   "category": "Reverb",
-  "blurb": "Dreamy, smeared Elektrisk Draume-style reverb.",
+  "blurb": "A dark, dreamy reverb that breaks apart into shimmering, smeared grains: a tape-warped haze in place of your dry signal.",
+  "pitch": "Inspired by the Elektrisk Draume, it is a fully wet reverb that swells in slowly and feeds a cloud of overlapping grains chopped from its own tail. Clock goes from a long, smooth wash to short, stuttery fragments, TXT adds bit-crushed grit and darkens the top, and FM sets each grain slightly off pitch for wobbly, tape-like flutter. Tap to freeze the cloud and play over it.",
   "kind": "code",
-  "version": 1796927225,
+  "version": 1797013446,
   "knobs": [
     {
       "index": 0,
@@ -40,7 +41,7 @@
   "settings": {
     "oversample": 1,
     "input_volts": 1,
-    "output_db": 0
+    "output_db": 6.8
   },
   "amp": null,
   "look": {
@@ -58,10 +59,10 @@
   "wasm": {
     "file": "pedal.wasm",
     "abi": 1,
-    "bytes": 20584,
-    "sha256": "c62864ac5dac753e7cf8579430b5f793e902ce6e7eb23e010d38c3ac4717a04e",
+    "bytes": 21299,
+    "sha256": "2a6dae6af149e1100947e20671606bdeaf694502cc59e8445b157ab1db136910",
     "includes_amp": false,
-    "note": "Same code and settings as the Endless build, no SIMD (wasm3). Exports pl_get_param, pl_tempo."
+    "note": "Same code and settings as the Endless build. See Round 8 HANDOFF for the exports."
   },
   "look_images": {
     "background": "look/background.png",

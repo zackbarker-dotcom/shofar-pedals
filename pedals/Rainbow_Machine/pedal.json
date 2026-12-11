@@ -3,9 +3,10 @@
   "id": "Rainbow_Machine",
   "name": "Rainbow Machine",
   "category": "Pitch",
-  "blurb": "EQD Rainbow Machine-style: steady fifth-up pitch voices with MAGIC regeneration that climbs into crisp stepped arpeggios and cascades.",
+  "blurb": "Steady pitch voices a fifth and an octave-plus-fifth up, with a Magic knob that climbs into stepped arpeggios and cascades.",
+  "pitch": "Inspired by the EQD Rainbow Machine, with two shifted voices: a fifth up, and an octave above that. Magic feeds the voices back through the shifter so each pass climbs another step, making a clear, in-tune arpeggio; past about 3 o'clock it runs away into cascades. A short analog-style delay line adds only as much drift as the Tracking knob asks for, from rock steady to a gentle movement.",
   "kind": "circuit",
-  "version": 1796920437,
+  "version": 1797013387,
   "knobs": [
     {
       "index": 0,

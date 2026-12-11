@@ -1,11 +1,12 @@
 {
   "format": 1,
-  "id": "Sinai",
-  "name": "Sinai",
+  "id": "Jericho",
+  "name": "Jericho",
   "category": "Distortion",
-  "blurb": "Tele EQ + comp into Sinai distortion.",
+  "blurb": "A Tele-voiced distortion that stays edge-of-breakup at low gain and gets thick and saturated when you turn it up. It squashes a little harder when you dig in, like an amp.",
+  "pitch": "Jericho puts a Telecaster-tuned EQ and gentle compressor in front of a two-stage asymmetric distortion with amp-like sag. The Gain knob also blends in more of the distorted signal as you turn it up, so it goes from a mostly clean edge to full saturation on one knob. A resonant Tone sweep and an upper-mid Presence control shape the bite, and a built-in noise gate keeps the gaps quiet.",
   "kind": "code",
-  "version": 1796927225,
+  "version": 1797013445,
   "knobs": [
     {
       "index": 0,
@@ -42,14 +43,14 @@
   "settings": {
     "oversample": 1,
     "input_volts": 1,
-    "output_db": 0
+    "output_db": -14.4
   },
   "amp": null,
   "look": {
     "enclosure": "#262626",
     "text_color": "#ff6b35",
     "knob_color": "#d0d0d0",
-    "title": "Sinai",
+    "title": "Jericho",
     "subtitle": "",
     "font": "block"
   },
@@ -60,10 +61,10 @@
   "wasm": {
     "file": "pedal.wasm",
     "abi": 1,
-    "bytes": 21365,
-    "sha256": "542aa3927dceaa45180defc7f3476e1182a07791783bb7d716876436ada08074",
+    "bytes": 22080,
+    "sha256": "efaa28b3a3f7ceb67deda04b2c8d1639feab3a0500f8ffbf93925181df80f823",
     "includes_amp": false,
-    "note": "Same code and settings as the Endless build, no SIMD (wasm3). Exports pl_get_param, pl_tempo."
+    "note": "Same code and settings as the Endless build. See Round 8 HANDOFF for the exports."
   },
   "look_images": {
     "background": "look/background.png",

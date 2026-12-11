@@ -3,9 +3,10 @@
   "id": "Fat_Bee",
   "name": "Fat Bee",
   "category": "Distortion",
-  "blurb": "RAT-style distortion with an OP07 and a three-way clipping switch: LEDs, LEDs plus silicon, or LEDs plus MOSFETs.",
+  "blurb": "A RAT-style distortion with a three-way clipping switch: aggressive, tight and cutting, with the classic Filter knob.",
+  "pitch": "A RAT circuit with an OP07 op-amp, modeled part by part. Red LEDs are always in the clipping path for an open, loud distortion, and the switch adds silicon diodes for tighter, harder clipping or a pair of MOSFETs for a third flavour. Like the original, the op-amp rolls off treble as you add gain, and the Filter knob sweeps from bright and biting to dark and woolly.",
   "kind": "circuit",
-  "version": 1796920436,
+  "version": 1797013385,
   "knobs": [
     {
       "index": 0,
@@ -41,7 +42,7 @@
   "settings": {
     "oversample": 1,
     "input_volts": 1,
-    "output_db": 3
+    "output_db": 0.7
   },
   "amp": null,
   "look": {

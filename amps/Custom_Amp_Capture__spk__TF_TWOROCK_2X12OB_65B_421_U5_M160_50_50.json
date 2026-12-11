@@ -1,0 +1,18 @@
+{
+  "name": "Sinai Endless + Two-Rock 2x12 (421 + M160)",
+  "builder": "capture",
+  "model": "Custom Amp - Gain 55 (pre-speaker).nam",
+  "model_path": "/Users/zackbarker/Documents/ShofarHost/Models/Custom Amp - Gain 55 (pre-speaker).nam",
+  "cab": "TF TWOROCK 2X12OB 65B - 421 U5 M160 50-50.wav",
+  "voicing": "as recorded (own circuit capture)",
+  "edge_gain_db": 0.0,
+  "weights": 1871,
+  "cab_taps": 192,
+  "cab_filters": 3,
+  "cab_error_db": 2.66,
+  "mults_per_sample": 1935,
+  "speaker_id": "shofar/TF TWOROCK 2X12OB 65B - 421 U5 M160 50-50.wav",
+  "speaker_of": "Custom_Amp_Capture",
+  "level_method": "loudness, 4 clips",
+  "level_trim_db": 0.0
+}

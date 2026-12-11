@@ -2,10 +2,11 @@
   "format": 1,
   "id": "Sanctum_Overdrive",
   "name": "Sanctum Overdrive",
-  "category": "",
-  "blurb": "",
+  "category": "Drive",
+  "blurb": "A two-stage worship drive with a clean blend underneath, so you keep your pick attack at any gain. From clean boost to thick, sustaining lead.",
+  "pitch": "Sanctum stacks a Tube Screamer and Bluesbreaker-style first stage, with a Klon-like upper-mid push, into a RAT-style sustain stage with Blues Driver-style asymmetric grit, all modeled part by part. A clean copy of your guitar sits under the drive the way a Klon does, so attack and low strings stay clear even at full gain. The bottom of the Drive knob is a real clean boost, gain is capped where hiss would take over, and a Timmy-style treble control goes from dark to open.",
   "kind": "circuit",
-  "version": 1796920437,
+  "version": 1797013387,
   "knobs": [
     {
       "index": 0,
@@ -46,7 +47,7 @@
   "settings": {
     "oversample": 1,
     "input_volts": 1,
-    "output_db": 8
+    "output_db": -3.7
   },
   "amp": null,
   "look": {

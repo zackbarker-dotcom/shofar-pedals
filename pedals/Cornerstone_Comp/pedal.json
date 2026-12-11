@@ -3,9 +3,10 @@
   "id": "Cornerstone_Comp",
   "name": "Cornerstone Comp",
   "category": "Compressor",
-  "blurb": "A pickup-aware compressor that can learn your guitar and nudge its EQ toward an ideal tone for that pickup type.",
+  "blurb": "An always-on compressor that knows your pickup type and can learn your guitar, then nudge its EQ toward the ideal sound for that pickup.",
+  "pitch": "Choose one of seven pickup profiles, from Tele to baritone to mini humbucker. Each sets its own parallel compression, harmonic warmth and a low-end bump that grows as you dig in. Hold and strum, and it learns your guitar and sets a six-band EQ toward that pickup's target. A light gate, a 70 Hz low cut, a little sparkle on louder playing and a tilt control round it out.",
   "kind": "code",
-  "version": 1796944081,
+  "version": 1797013401,
   "knobs": [
     {
       "index": 0,
@@ -65,7 +66,7 @@
     "bytes": 42142,
     "sha256": "b1c9a302c8b89e165eabaf634b6d239ab3bb970ee9346774991392934d064263",
     "includes_amp": false,
-    "note": "Same code and settings as the Endless build, no SIMD (wasm3). Exports pl_get_param, pl_tempo."
+    "note": "Same code and settings as the Endless build. See Round 8 HANDOFF for the exports."
   },
   "look_images": {
     "background": "look/background.png",

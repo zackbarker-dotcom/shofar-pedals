@@ -3,9 +3,10 @@
   "id": "Octave_Up",
   "name": "Octave Up",
   "category": "Octave",
-  "blurb": "Polyphonic octave pedal.",
+  "blurb": "A polyphonic octave pedal: mix an octave down, your dry signal and an octave up, and it tracks full chords.",
+  "pitch": "Three level knobs (Sub, Dry and Oct) let you stack an octave below and above what you play, from a subtle organ-like thickening to a full three-octave sound. It tracks chords as well as single notes and follows your playing closely, with only a slight grain on the lowest notes. It starts with only the dry signal on.",
   "kind": "code",
-  "version": 1796927225,
+  "version": 1797013405,
   "knobs": [
     {
       "index": 0,
@@ -61,7 +62,7 @@
     "bytes": 46111,
     "sha256": "6366b5350975edc00a655ed61332e03485d883df250506caa5ae8b20b123c702",
     "includes_amp": false,
-    "note": "Same code and settings as the Endless build, no SIMD (wasm3). Exports pl_get_param, pl_tempo."
+    "note": "Same code and settings as the Endless build. See Round 8 HANDOFF for the exports."
   },
   "look_images": {
     "background": "look/background.png",

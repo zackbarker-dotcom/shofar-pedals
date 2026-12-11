@@ -3,9 +3,10 @@
   "id": "Dumble_Amp",
   "name": "Dumble Amp",
   "category": "Amp",
-  "blurb": "Dumble-style (John Mayer capture): thick, vocal, singing mids with a very smooth edge.",
+  "blurb": "A Dumble-style overdrive: thick, vocal, singing mids with a very smooth edge. Leads that sustain and sound like a voice.",
+  "pitch": "Captured from a Dumble-style amp dialed for that famous singing lead tone, then voiced warm so the top never bites. Notes bloom and sustain with a vocal midrange that sits in a mix without extra EQ. The speaker is separate and swappable, and the footswitch gives you a fatter input (Lift) or a lead push (hold).",
   "kind": "circuit",
-  "version": 1796996252,
+  "version": 1797013385,
   "knobs": [
     {
       "index": 0,
@@ -46,7 +47,7 @@
   "settings": {
     "oversample": 1,
     "input_volts": 1,
-    "output_db": 6.7
+    "output_db": 9.4
   },
   "amp": {
     "pack": "Dumble",
@@ -96,6 +97,13 @@
         "name": "Double Bass (EQ)",
         "pack": "Dumble__spk__Double_Bass_EQ",
         "file": "amps/Dumble__spk__Double_Bass_EQ.txt",
+        "default": false
+      },
+      {
+        "id": "cabs/Eden.wav",
+        "name": "Eden",
+        "pack": "Dumble__spk__Eden",
+        "file": "amps/Dumble__spk__Eden.txt",
         "default": false
       },
       {

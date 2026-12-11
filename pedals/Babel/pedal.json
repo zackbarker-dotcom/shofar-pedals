@@ -3,9 +3,10 @@
   "id": "Babel",
   "name": "Babel",
   "category": "Ambient",
-  "blurb": "Stochastic granular looper: scattered, shimmering grains of what you play.",
+  "blurb": "A granular looper that replays random slices of the last few seconds you played: anything from a tight stutter to a drifting, shimmering cloud.",
+  "pitch": "Babel is always recording the last 4 seconds and playing back randomly picked grains, each with a smooth fade, with the left and right channels choosing their own grains for natural stereo width. Feedback builds the layers over time, and Kaleidoscope mode adds reversed and octave-shifted grains as you turn up Chaos. Hold to freeze what's captured and play over it. It outputs only the grains, so blend in your dry signal with the Mix knob.",
   "kind": "code",
-  "version": 1796927225,
+  "version": 1797013447,
   "knobs": [
     {
       "index": 0,
@@ -44,7 +45,7 @@
   "settings": {
     "oversample": 1,
     "input_volts": 1,
-    "output_db": 0
+    "output_db": 2.5
   },
   "amp": null,
   "look": {
@@ -62,10 +63,10 @@
   "wasm": {
     "file": "pedal.wasm",
     "abi": 1,
-    "bytes": 19228,
-    "sha256": "bad6c25e370bab27ba280b776b86cb5c289b36e62adcb5af1ce36071c7be5605",
+    "bytes": 19943,
+    "sha256": "5b6f08dfc242123df1a407574e8ad2b17b94409b815bb162026c4ab7d9e00656",
     "includes_amp": false,
-    "note": "Same code and settings as the Endless build, no SIMD (wasm3). Exports pl_get_param, pl_tempo."
+    "note": "Same code and settings as the Endless build. See Round 8 HANDOFF for the exports."
   },
   "look_images": {
     "background": "look/background.png",

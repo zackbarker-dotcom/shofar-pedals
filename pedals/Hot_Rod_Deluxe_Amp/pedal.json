@@ -3,9 +3,10 @@
   "id": "Hot_Rod_Deluxe_Amp",
   "name": "Hot Rod Deluxe Amp",
   "category": "Amp",
-  "blurb": "Hot Rod Deluxe at its modern sweet spot: big, open and punchy.",
+  "blurb": "A Hot Rod Deluxe at its modern sweet spot: big, open and punchy, with plenty of top-end sparkle.",
+  "pitch": "Captured at the Hot Rod Deluxe's modern sweet spot and matched for clarity against the Fender '65, so it sounds big without getting harsh. It is loud, open and punchy with one of the brightest tops here, a good choice for strummed parts that need to fill a room. The speaker is separate and swappable, with Lift and Boost on the footswitch.",
   "kind": "circuit",
-  "version": 1796996252,
+  "version": 1797013386,
   "knobs": [
     {
       "index": 0,
@@ -96,6 +97,13 @@
         "name": "Double Bass (EQ)",
         "pack": "Hot_Rod_Deluxe__spk__Double_Bass_EQ",
         "file": "amps/Hot_Rod_Deluxe__spk__Double_Bass_EQ.txt",
+        "default": false
+      },
+      {
+        "id": "cabs/Eden.wav",
+        "name": "Eden",
+        "pack": "Hot_Rod_Deluxe__spk__Eden",
+        "file": "amps/Hot_Rod_Deluxe__spk__Eden.txt",
         "default": false
       },
       {

@@ -3,9 +3,10 @@
   "id": "Super_Reverb_65_Amp",
   "name": "Super Reverb 65 Amp",
   "category": "Amp",
-  "blurb": "1965 blackface Super Reverb, 4x10 CTS, three studio mics, voiced for edge of breakup (TONE3000, AmalgamAudio).",
+  "blurb": "A blackface Super Reverb with four 10s: big, full and warm, sitting right at the edge of breakup with a smooth top.",
+  "pitch": "A capture of a 1965 Super Reverb, 4x10, through three studio mics, voiced for the edge of breakup. The four-speaker cab gives a wide, full low end and a smooth top that stays easy on the ears at volume. A natural platform for big clean worship parts and light drive.",
   "kind": "circuit",
-  "version": 1796920444,
+  "version": 1797013393,
   "knobs": [
     {
       "index": 0,

@@ -3,9 +3,10 @@
   "id": "VHS_Memory",
   "name": "VHS Memory",
   "category": "Lo-Fi",
-  "blurb": "Non-linear tape degradation: warble, wear and dropouts.",
+  "blurb": "A worn-out tape machine: wobbly chorus, dragging pitch, hiss and crackle, plus a looper whose loops slowly degrade like tape played to death.",
+  "pitch": "VHS Memory adds light tape saturation, a slow, wobbly chorus and random pitch dips, and every few seconds the tape slows down and drags the pitch and top end with it. Age wears the tape further, with darker highs, a mid bark, hiss, crackle and a faint ghost echo. The footswitch runs a looper that starts when you play, and each pass comes back darker, dirtier and more broken up.",
   "kind": "code",
-  "version": 1796927225,
+  "version": 1797013447,
   "knobs": [
     {
       "index": 0,
@@ -44,7 +45,7 @@
   "settings": {
     "oversample": 1,
     "input_volts": 1,
-    "output_db": 0
+    "output_db": 1.7
   },
   "amp": null,
   "look": {
@@ -62,10 +63,10 @@
   "wasm": {
     "file": "pedal.wasm",
     "abi": 1,
-    "bytes": 51548,
-    "sha256": "e6637a3c24e42278961504b63c13c8840d8fed54ed00686393f9b855965bae27",
+    "bytes": 52279,
+    "sha256": "9f19d4a4b0172a18f5e15389697f83122ed77566f3ffa70a1f7200b53990ac2c",
     "includes_amp": false,
-    "note": "Same code and settings as the Endless build, no SIMD (wasm3). Exports pl_get_param, pl_tempo."
+    "note": "Same code and settings as the Endless build. See Round 8 HANDOFF for the exports."
   },
   "look_images": {
     "background": "look/background.png",

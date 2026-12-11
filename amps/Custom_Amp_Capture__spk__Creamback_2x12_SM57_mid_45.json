@@ -1,0 +1,18 @@
+{
+  "name": "Sinai Endless + Creamback 2x12 (SM57 mid 45)",
+  "builder": "capture",
+  "model": "Custom Amp - Gain 55 (pre-speaker).nam",
+  "model_path": "/Users/zackbarker/Documents/ShofarHost/Models/Custom Amp - Gain 55 (pre-speaker).nam",
+  "cab": "Creamback 2x12 (SM57 mid 45).wav",
+  "voicing": "as recorded (own circuit capture)",
+  "edge_gain_db": 0.0,
+  "weights": 1871,
+  "cab_taps": 256,
+  "cab_filters": 3,
+  "cab_error_db": 2.94,
+  "mults_per_sample": 1999,
+  "speaker_of": "Custom_Amp_Capture",
+  "speaker_id": "cabs/Creamback 2x12 (SM57 mid 45).wav",
+  "level_trim_db": 3.66,
+  "level_method": "loudness, 4 clips"
+}

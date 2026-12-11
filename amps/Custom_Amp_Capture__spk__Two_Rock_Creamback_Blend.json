@@ -1,0 +1,18 @@
+{
+  "name": "Sinai Endless + Two-Rock + Creamback Blend",
+  "builder": "capture",
+  "model": "Custom Amp - Gain 55 (pre-speaker).nam",
+  "model_path": "/Users/zackbarker/Documents/ShofarHost/Models/Custom Amp - Gain 55 (pre-speaker).nam",
+  "cab": "Two-Rock + Creamback Blend.wav",
+  "voicing": "as recorded (own circuit capture)",
+  "edge_gain_db": 0.0,
+  "weights": 1871,
+  "cab_taps": 320,
+  "cab_filters": 3,
+  "cab_error_db": 1.62,
+  "mults_per_sample": 2063,
+  "speaker_id": "cabs/Two-Rock + Creamback Blend.wav",
+  "speaker_of": "Custom_Amp_Capture",
+  "level_method": "loudness, 4 clips",
+  "level_trim_db": 0.0
+}

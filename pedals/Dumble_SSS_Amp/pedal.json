@@ -3,9 +3,10 @@
   "id": "Dumble_SSS_Amp",
   "name": "Dumble SSS Amp",
   "category": "Amp",
-  "blurb": "Dumble Steel String Singer, clean channel: the glassy John Mayer clean (TONE3000, @wendycabs).",
+  "blurb": "The glassy Dumble clean: lean low end, crisp and sparkly. Great for clean picking parts that need to stay out of the bass player's way.",
+  "pitch": "A capture of a Dumble Steel String Singer clean channel, speaker and mic included. It is the leanest, tightest low end of the amps here, so clean arpeggios and stacked chords stay clear in a busy mix. Play softly and it stays glassy; dig in and it gains a little edge.",
   "kind": "circuit",
-  "version": 1796920436,
+  "version": 1797013385,
   "knobs": [
     {
       "index": 0,

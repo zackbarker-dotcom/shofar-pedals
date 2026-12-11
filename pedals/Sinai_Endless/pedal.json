@@ -1,0 +1,220 @@
+{
+  "format": 1,
+  "id": "Sinai_Endless",
+  "name": "Sinai Endless",
+  "category": "Amp",
+  "blurb": "Sinai, my own amp, shrunk to fit on the Endless. Same sweet edge-of-breakup sound, and Selah in front pushes it further.",
+  "pitch": "A high-accuracy neural capture of the Sinai circuit at its sweet spot, taken before the speaker so you can still choose the cab. With Drive at noon it is the captured sound; turn down to clean up, up for more breakup. It runs on the Endless with room left for a drive pedal in front, and defaults to Eden, Sinai's own speaker blend.",
+  "kind": "circuit",
+  "version": 1797013384,
+  "knobs": [
+    {
+      "index": 0,
+      "slot": "left",
+      "label": "Drive",
+      "default": 0.5,
+      "help": ""
+    },
+    {
+      "index": 1,
+      "slot": "mid",
+      "label": "Volume",
+      "default": 0.86,
+      "help": ""
+    },
+    {
+      "index": 2,
+      "slot": "right",
+      "label": "Tone",
+      "default": 0.5,
+      "help": ""
+    }
+  ],
+  "footswitch": {
+    "mode": "lift",
+    "label": "Lift",
+    "led_off": "kDimWhite",
+    "led_on": "kLightYellow"
+  },
+  "footswitch_hold": null,
+  "settings": {
+    "oversample": 1,
+    "input_volts": 1,
+    "output_db": 0
+  },
+  "amp": {
+    "pack": "Custom_Amp_Capture",
+    "file": "amps/Custom_Amp_Capture.txt",
+    "order": "after",
+    "controls": {
+      "drive": {
+        "knob": 0
+      },
+      "tone": {
+        "knob": 2
+      },
+      "volume": {
+        "knob": 1
+      }
+    },
+    "formulas": {
+      "drive_db": "k < 0.5 ? 36k - 18 : 18k - 9",
+      "tone": "k (0 dark, 0.5 preset, 1 bright)",
+      "volume_db": "-36 + 42k",
+      "note": "when drive is on a knob, volume_db -= 0.33 * drive_db"
+    },
+    "speakers": [
+      {
+        "id": "",
+        "name": "Eden",
+        "pack": "Custom_Amp_Capture",
+        "file": "amps/Custom_Amp_Capture.txt",
+        "default": true
+      },
+      {
+        "id": "cabs/Cannabis Rex (KSM32 3in).wav",
+        "name": "Cannabis Rex (KSM32 3in)",
+        "pack": "Custom_Amp_Capture__spk__Cannabis_Rex_KSM32_3in",
+        "file": "amps/Custom_Amp_Capture__spk__Cannabis_Rex_KSM32_3in.txt",
+        "default": false
+      },
+      {
+        "id": "cabs/Creamback 2x12 (SM57 edge 45).wav",
+        "name": "Creamback 2x12 (SM57 edge 45)",
+        "pack": "Custom_Amp_Capture__spk__Creamback_2x12_SM57_edge_45",
+        "file": "amps/Custom_Amp_Capture__spk__Creamback_2x12_SM57_edge_45.txt",
+        "default": false
+      },
+      {
+        "id": "cabs/Creamback 2x12 (SM57 mid 45).wav",
+        "name": "Creamback 2x12 (SM57 mid 45)",
+        "pack": "Custom_Amp_Capture__spk__Creamback_2x12_SM57_mid_45",
+        "file": "amps/Custom_Amp_Capture__spk__Creamback_2x12_SM57_mid_45.txt",
+        "default": false
+      },
+      {
+        "id": "cabs/G12-65 Heritage (M160).wav",
+        "name": "G12-65 Heritage (M160)",
+        "pack": "Custom_Amp_Capture__spk__G12_65_Heritage_M160",
+        "file": "amps/Custom_Amp_Capture__spk__G12_65_Heritage_M160.txt",
+        "default": false
+      },
+      {
+        "id": "cabs/G12-65 Heritage (MD421).wav",
+        "name": "G12-65 Heritage (MD421)",
+        "pack": "Custom_Amp_Capture__spk__G12_65_Heritage_MD421",
+        "file": "amps/Custom_Amp_Capture__spk__G12_65_Heritage_MD421.txt",
+        "default": false
+      },
+      {
+        "id": "cabs/Two-Rock + Creamback Blend.wav",
+        "name": "Two-Rock + Creamback Blend",
+        "pack": "Custom_Amp_Capture__spk__Two_Rock_Creamback_Blend",
+        "file": "amps/Custom_Amp_Capture__spk__Two_Rock_Creamback_Blend.txt",
+        "default": false
+      },
+      {
+        "id": "shofar/TF TWOROCK 2X12OB 65B - 421 U5 M160 50-50.wav",
+        "name": "TF TWOROCK 2X12OB 65B - 421 U5 M160 50-50",
+        "pack": "Custom_Amp_Capture__spk__TF_TWOROCK_2X12OB_65B_421_U5_M160_50_50",
+        "file": "amps/Custom_Amp_Capture__spk__TF_TWOROCK_2X12OB_65B_421_U5_M160_50_50.txt",
+        "default": false
+      }
+    ]
+  },
+  "look": {
+    "title": "Sinai",
+    "subtitle": "captured for the Endless",
+    "finish": "matte",
+    "knob_style": "chrome",
+    "led_color": "#ffd60a",
+    "enclosure": "#1d2a24",
+    "text_color": "#efe6cf",
+    "accent": "#c9a227",
+    "font": "script",
+    "knob_color": "#151515"
+  },
+  "program": {
+    "file": "program.txt",
+    "floats": 51
+  },
+  "look_images": {
+    "background": "look/background.png",
+    "knobs": [
+      "look/knob0.png",
+      "look/knob1.png",
+      "look/knob2.png"
+    ],
+    "thumb": "look/thumb.png",
+    "layout": {
+      "units": [
+        320,
+        500
+      ],
+      "scale": 3,
+      "enclosure": {
+        "x": 16,
+        "y": 16,
+        "w": 288,
+        "h": 468,
+        "r": 22
+      },
+      "knobs": [
+        {
+          "index": 0,
+          "x": 78,
+          "y": 92,
+          "r": 25,
+          "box": 72,
+          "label": "Drive",
+          "present": true
+        },
+        {
+          "index": 1,
+          "x": 160,
+          "y": 128,
+          "r": 25,
+          "box": 72,
+          "label": "Volume",
+          "present": true
+        },
+        {
+          "index": 2,
+          "x": 242,
+          "y": 92,
+          "r": 25,
+          "box": 72,
+          "label": "Tone",
+          "present": true
+        }
+      ],
+      "knob_rotation": {
+        "min_deg": -135,
+        "max_deg": 135
+      },
+      "led": {
+        "x": 160,
+        "y": 352,
+        "r": 6.5,
+        "glow_r": 22,
+        "on": "#ffd60a",
+        "hold": "#7fc8ff",
+        "off": "#4d4003"
+      },
+      "footswitches": [
+        {
+          "x": 96,
+          "y": 432,
+          "r": 30,
+          "does": "press = footswitch, long press = footswitch_hold"
+        },
+        {
+          "x": 224,
+          "y": 432,
+          "r": 30,
+          "does": "bypass"
+        }
+      ]
+    }
+  }
+}

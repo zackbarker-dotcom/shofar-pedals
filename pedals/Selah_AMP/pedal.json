@@ -3,9 +3,10 @@
   "id": "Selah_AMP",
   "name": "Selah AMP",
   "category": "Drive",
-  "blurb": "Comp and smooth drive into a dotted-eighth delay, lush hall reverb and a Fender '65 amp.",
+  "blurb": "Selah with an amp built in: comp, smooth drive, dotted-eighth delay and a lush hall, all through a Fender '65. Plug straight into a PA.",
+  "pitch": "Everything Selah does, plus a Fender '65-style amp and 1x12 cab voicing at the end, so it is a complete worship rig straight into the board. The hall is a modulated figure-eight tank with the sub-bass kept out of its tail, so it stays lush without getting muddy. Straight out of the box it is a ready rhythm sound with a touch of echo and room, and the Boost footswitch adds more drive and about 8 dB of level for leads.",
   "kind": "code",
-  "version": 1796927225,
+  "version": 1797013391,
   "knobs": [
     {
       "index": 0,
@@ -119,10 +120,10 @@
   "wasm": {
     "file": "pedal.wasm",
     "abi": 1,
-    "bytes": 29596,
-    "sha256": "5f50856d530d6064aca7ab8af23705bd9229afd374c5c56e190328496bcbb2aa",
+    "bytes": 29684,
+    "sha256": "e79649975bac89b55e6402b3c857b79f1367955dc133e781de42606a316e9d79",
     "includes_amp": true,
-    "note": "Same code and settings as the Endless build, no SIMD (wasm3). Exports pl_get_param, pl_tempo."
+    "note": "Same code and settings as the Endless build. See Round 8 HANDOFF for the exports."
   },
   "look_images": {
     "background": "look/background.png",

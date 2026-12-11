@@ -3,9 +3,10 @@
   "id": "Vox_AC30_Amp",
   "name": "Vox AC30 Amp",
   "category": "Amp",
-  "blurb": "'90s Vox AC30 with Greenbacks: shimmer and chime for ambient parts (TONE3000, TONE FACTOR).",
+  "blurb": "A '90s Vox AC30 with Greenbacks: mid-forward chime with a softly rolled-off top. Lovely for ambient parts.",
+  "pitch": "A capture of an AC30's Normal channel through Greenback speakers. Its midrange sits forward with a soft top, so delays and reverbs sit around it without getting harsh. A classic choice for ambient worship guitar and jangly chords.",
   "kind": "circuit",
-  "version": 1796920444,
+  "version": 1797013393,
   "knobs": [
     {
       "index": 0,
