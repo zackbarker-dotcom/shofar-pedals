@@ -12,6 +12,7 @@
   "mults_per_sample": 1999,
   "speaker_of": "Clubman_SSR_Lead",
   "speaker_id": "shofar/IR pack - Vintage Warmth & Organic Vibe/Ampeg BT25B (SM57 + MD421).wav",
-  "level_trim_db": -4.8,
-  "level_clip": "Zack Guitar Clean.wav"
+  "level_trim_db": -3.58,
+  "level_clip": "Zack Guitar Clean.wav",
+  "level_method": "loudness, 4 clips"
 }

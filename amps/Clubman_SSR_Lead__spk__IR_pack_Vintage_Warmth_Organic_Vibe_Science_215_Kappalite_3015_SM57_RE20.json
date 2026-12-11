@@ -12,6 +12,7 @@
   "mults_per_sample": 1935,
   "speaker_of": "Clubman_SSR_Lead",
   "speaker_id": "shofar/IR pack - Vintage Warmth & Organic Vibe/Science 215 Kappalite 3015 (SM57 + RE20).wav",
-  "level_trim_db": -1.23,
-  "level_clip": "Zack Guitar Clean.wav"
+  "level_trim_db": -0.69,
+  "level_clip": "Zack Guitar Clean.wav",
+  "level_method": "loudness, 4 clips"
 }

@@ -12,6 +12,7 @@
   "mults_per_sample": 1999,
   "speaker_of": "Nembrini_SLO",
   "speaker_id": "cabs/Wall (EQ).wav",
-  "level_trim_db": 0.37,
-  "level_clip": "Zack Guitar Clean.wav"
+  "level_trim_db": 0.23,
+  "level_clip": "Zack Guitar Clean.wav",
+  "level_method": "loudness, 4 clips"
 }

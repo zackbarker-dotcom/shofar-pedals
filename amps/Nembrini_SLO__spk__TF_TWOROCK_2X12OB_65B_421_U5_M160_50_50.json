@@ -12,6 +12,7 @@
   "mults_per_sample": 1999,
   "speaker_of": "Nembrini_SLO",
   "speaker_id": "shofar/TF TWOROCK 2X12OB 65B - 421 U5 M160 50-50.wav",
-  "level_trim_db": -1.67,
-  "level_clip": "Zack Guitar Clean.wav"
+  "level_trim_db": -0.98,
+  "level_clip": "Zack Guitar Clean.wav",
+  "level_method": "loudness, 4 clips"
 }

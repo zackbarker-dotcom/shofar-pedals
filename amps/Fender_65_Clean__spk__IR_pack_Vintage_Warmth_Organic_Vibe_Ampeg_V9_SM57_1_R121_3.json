@@ -12,6 +12,7 @@
   "mults_per_sample": 2063,
   "speaker_of": "Fender_65_Clean",
   "speaker_id": "shofar/IR pack - Vintage Warmth & Organic Vibe/Ampeg V9 (SM57 1 + R121 3).wav",
-  "level_trim_db": -1.94,
-  "level_clip": "Zack Guitar Clean.wav"
+  "level_trim_db": -1.7,
+  "level_clip": "Zack Guitar Clean.wav",
+  "level_method": "loudness, 4 clips"
 }

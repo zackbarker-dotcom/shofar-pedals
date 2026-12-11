@@ -12,6 +12,7 @@
   "mults_per_sample": 2063,
   "speaker_of": "Clubman_SSR_Lead",
   "speaker_id": "cabs/Floor Tom (EQ).wav",
-  "level_trim_db": -2.35,
-  "level_clip": "Zack Guitar Clean.wav"
+  "level_trim_db": -1.43,
+  "level_clip": "Zack Guitar Clean.wav",
+  "level_method": "loudness, 4 clips"
 }

@@ -12,6 +12,7 @@
   "mults_per_sample": 1935,
   "speaker_of": "Matchless_Clubman_35",
   "speaker_id": "shofar/TF TWOROCK 2X12OB 65B U87 3 - Top Boost.wav",
-  "level_trim_db": -3.14,
-  "level_clip": "Zack Guitar Clean.wav"
+  "level_trim_db": -1.78,
+  "level_clip": "Zack Guitar Clean.wav",
+  "level_method": "loudness, 4 clips"
 }

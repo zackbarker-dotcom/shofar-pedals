@@ -12,6 +12,7 @@
   "mults_per_sample": 2063,
   "speaker_of": "Matchless_Clubman_35",
   "speaker_id": "cabs/Ashiko Drum (EQ).wav",
-  "level_trim_db": -3.19,
-  "level_clip": "Zack Guitar Clean.wav"
+  "level_trim_db": -1.55,
+  "level_clip": "Zack Guitar Clean.wav",
+  "level_method": "loudness, 4 clips"
 }

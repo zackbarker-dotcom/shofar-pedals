@@ -12,6 +12,7 @@
   "mults_per_sample": 2063,
   "speaker_of": "Fender_65_Clean",
   "speaker_id": "shofar/IR pack - Vintage Warmth & Organic Vibe/Mesa Powerhouse 215 (SM57 + MD421).wav",
-  "level_trim_db": -0.84,
-  "level_clip": "Zack Guitar Clean.wav"
+  "level_trim_db": -1.06,
+  "level_clip": "Zack Guitar Clean.wav",
+  "level_method": "loudness, 4 clips"
 }

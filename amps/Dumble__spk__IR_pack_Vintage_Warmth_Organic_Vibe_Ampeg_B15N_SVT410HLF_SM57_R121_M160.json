@@ -12,6 +12,7 @@
   "mults_per_sample": 2063,
   "speaker_of": "Dumble",
   "speaker_id": "shofar/IR pack - Vintage Warmth & Organic Vibe/Ampeg B15N+SVT410HLF (SM57 + R121 + M160).wav",
-  "level_trim_db": -1.82,
-  "level_clip": "Zack Guitar Clean.wav"
+  "level_trim_db": -1.38,
+  "level_clip": "Zack Guitar Clean.wav",
+  "level_method": "loudness, 4 clips"
 }
