@@ -1,0 +1,17 @@
+{
+  "name": "Fender 65 Clean + Ampeg B15N (SM57 + R121)",
+  "preset": "Guitar Clean.shofar",
+  "model": "Fender 65.nam",
+  "cab": "Ampeg B15N (SM57 + R121).wav",
+  "voicing": "warm (presence eased, top softened)",
+  "edge_gain_db": -2.5,
+  "weights": 1871,
+  "cab_taps": 256,
+  "cab_filters": 3,
+  "cab_error_db": 2.0,
+  "mults_per_sample": 1999,
+  "speaker_of": "Fender_65_Clean",
+  "speaker_id": "shofar/IR pack - Vintage Warmth & Organic Vibe/Ampeg B15N (SM57 + R121).wav",
+  "level_trim_db": -0.59,
+  "level_clip": "Zack Guitar Clean.wav"
+}

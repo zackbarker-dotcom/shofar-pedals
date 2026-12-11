@@ -1,0 +1,17 @@
+{
+  "name": "Fender 65 Clean + Fender Bassman 410 (MD421 + R121)",
+  "preset": "Guitar Clean.shofar",
+  "model": "Fender 65.nam",
+  "cab": "Fender Bassman 410 (MD421 + R121).wav",
+  "voicing": "warm (presence eased, top softened)",
+  "edge_gain_db": -2.5,
+  "weights": 1871,
+  "cab_taps": 320,
+  "cab_filters": 3,
+  "cab_error_db": 1.21,
+  "mults_per_sample": 2063,
+  "speaker_of": "Fender_65_Clean",
+  "speaker_id": "shofar/IR pack - Vintage Warmth & Organic Vibe/Fender Bassman 410 (MD421 + R121).wav",
+  "level_trim_db": -2.25,
+  "level_clip": "Zack Guitar Clean.wav"
+}

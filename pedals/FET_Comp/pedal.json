@@ -1,0 +1,143 @@
+{
+  "format": 1,
+  "id": "FET_Comp",
+  "name": "FET Comp",
+  "category": "Compressor",
+  "blurb": "1176-style FET compressor: fast, punchy, a little attitude.",
+  "kind": "circuit",
+  "version": 1796959008,
+  "knobs": [
+    {
+      "index": 0,
+      "slot": "left",
+      "label": "Input",
+      "default": 0.5,
+      "help": ""
+    },
+    {
+      "index": 1,
+      "slot": "mid",
+      "label": "Output",
+      "default": 0.7,
+      "help": ""
+    },
+    {
+      "index": 2,
+      "slot": "right",
+      "label": "Release",
+      "default": 0.45,
+      "help": ""
+    }
+  ],
+  "footswitch": {
+    "mode": "boost",
+    "label": "Boost",
+    "boost_drive": 0,
+    "boost_db": 4.5,
+    "led_off": "kDimWhite",
+    "led_on": "kLightYellow"
+  },
+  "footswitch_hold": null,
+  "settings": {
+    "oversample": 2,
+    "input_volts": 1,
+    "output_db": 5.1
+  },
+  "amp": null,
+  "look": {
+    "title": "FET Comp",
+    "subtitle": "Limiting Amplifier",
+    "enclosure": "#202326",
+    "finish": "raw",
+    "text_color": "#e9edf2",
+    "font": "block",
+    "knob_style": "chrome",
+    "knob_color": "#cfd3da",
+    "led_color": "#4da3ff",
+    "accent": "#4da3ff",
+    "graphic": ""
+  },
+  "program": {
+    "file": "program.txt",
+    "floats": 222
+  },
+  "look_images": {
+    "background": "look/background.png",
+    "knobs": [
+      "look/knob0.png",
+      "look/knob1.png",
+      "look/knob2.png"
+    ],
+    "thumb": "look/thumb.png",
+    "layout": {
+      "units": [
+        320,
+        500
+      ],
+      "scale": 3,
+      "enclosure": {
+        "x": 16,
+        "y": 16,
+        "w": 288,
+        "h": 468,
+        "r": 22
+      },
+      "knobs": [
+        {
+          "index": 0,
+          "x": 78,
+          "y": 92,
+          "r": 25,
+          "box": 72,
+          "label": "Input",
+          "present": true
+        },
+        {
+          "index": 1,
+          "x": 160,
+          "y": 128,
+          "r": 25,
+          "box": 72,
+          "label": "Output",
+          "present": true
+        },
+        {
+          "index": 2,
+          "x": 242,
+          "y": 92,
+          "r": 25,
+          "box": 72,
+          "label": "Release",
+          "present": true
+        }
+      ],
+      "knob_rotation": {
+        "min_deg": -135,
+        "max_deg": 135
+      },
+      "led": {
+        "x": 160,
+        "y": 352,
+        "r": 6.5,
+        "glow_r": 22,
+        "on": "#4da3ff",
+        "hold": "#7fc8ff",
+        "off": "#17314d"
+      },
+      "footswitches": [
+        {
+          "x": 96,
+          "y": 432,
+          "r": 30,
+          "does": "press = footswitch, long press = footswitch_hold"
+        },
+        {
+          "x": 224,
+          "y": 432,
+          "r": 30,
+          "does": "bypass"
+        }
+      ]
+    }
+  }
+}

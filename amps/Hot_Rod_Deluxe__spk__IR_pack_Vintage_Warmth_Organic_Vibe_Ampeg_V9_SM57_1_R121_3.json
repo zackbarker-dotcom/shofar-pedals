@@ -1,0 +1,17 @@
+{
+  "name": "Hot Rod Deluxe + Ampeg V9 (SM57 1 + R121 3)",
+  "preset": "Guitar Clean.shofar",
+  "model": "15 Hot Rod Deluxe - Modern Sweet Spot.nam",
+  "cab": "Ampeg V9 (SM57 1 + R121 3).wav",
+  "voicing": "warm (presence eased, top softened), clarity matched to Fender 65.nam",
+  "edge_gain_db": -7.9,
+  "weights": 1871,
+  "cab_taps": 256,
+  "cab_filters": 3,
+  "cab_error_db": 2.17,
+  "mults_per_sample": 1999,
+  "speaker_of": "Hot_Rod_Deluxe",
+  "speaker_id": "shofar/IR pack - Vintage Warmth & Organic Vibe/Ampeg V9 (SM57 1 + R121 3).wav",
+  "level_trim_db": -2.09,
+  "level_clip": "Zack Guitar Clean.wav"
+}

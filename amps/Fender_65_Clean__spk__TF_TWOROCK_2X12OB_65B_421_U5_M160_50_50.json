@@ -1,0 +1,17 @@
+{
+  "name": "Fender 65 Clean + TF TWOROCK 2X12OB 65B - 421 U5 M160 50-50",
+  "preset": "Guitar Clean.shofar",
+  "model": "Fender 65.nam",
+  "cab": "TF TWOROCK 2X12OB 65B - 421 U5 M160 50-50.wav",
+  "voicing": "warm (presence eased, top softened)",
+  "edge_gain_db": -2.5,
+  "weights": 1871,
+  "cab_taps": 192,
+  "cab_filters": 3,
+  "cab_error_db": 2.54,
+  "mults_per_sample": 1935,
+  "speaker_of": "Fender_65_Clean",
+  "speaker_id": "shofar/TF TWOROCK 2X12OB 65B - 421 U5 M160 50-50.wav",
+  "level_trim_db": -1.87,
+  "level_clip": "Zack Guitar Clean.wav"
+}

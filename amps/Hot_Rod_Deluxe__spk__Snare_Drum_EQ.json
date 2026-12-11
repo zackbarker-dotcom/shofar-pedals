@@ -1,0 +1,17 @@
+{
+  "name": "Hot Rod Deluxe + Snare Drum (EQ)",
+  "preset": "Guitar Clean.shofar",
+  "model": "15 Hot Rod Deluxe - Modern Sweet Spot.nam",
+  "cab": "Snare Drum (EQ).wav",
+  "voicing": "warm (presence eased, top softened), clarity matched to Fender 65.nam",
+  "edge_gain_db": -7.9,
+  "weights": 1871,
+  "cab_taps": 320,
+  "cab_filters": 3,
+  "cab_error_db": 4.53,
+  "mults_per_sample": 2063,
+  "speaker_of": "Hot_Rod_Deluxe",
+  "speaker_id": "cabs/Snare Drum (EQ).wav",
+  "level_trim_db": -2.26,
+  "level_clip": "Zack Guitar Clean.wav"
+}

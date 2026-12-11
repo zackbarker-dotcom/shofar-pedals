@@ -1,0 +1,187 @@
+{
+  "format": 1,
+  "id": "Bootlegger",
+  "name": "Bootlegger",
+  "category": "",
+  "blurb": "",
+  "kind": "circuit",
+  "version": 1796920435,
+  "knobs": [
+    {
+      "index": 0,
+      "slot": "left",
+      "label": "Gain",
+      "default": 0.8,
+      "help": ""
+    },
+    {
+      "index": 1,
+      "slot": "mid",
+      "label": "Amount",
+      "default": 0.6,
+      "help": ""
+    },
+    {
+      "index": 2,
+      "slot": "right",
+      "label": "Tone",
+      "default": 1.0,
+      "help": ""
+    }
+  ],
+  "footswitch": {
+    "mode": "lift",
+    "label": "Lift",
+    "led_off": "kDimWhite",
+    "led_on": "kLightYellow"
+  },
+  "footswitch_hold": {
+    "mode": "boost",
+    "label": "Boost",
+    "boost_drive": 0.1,
+    "boost_db": 4.5,
+    "led_off": "kDimWhite",
+    "led_on": "kLightBlueColor"
+  },
+  "settings": {
+    "oversample": 2,
+    "input_volts": 1,
+    "output_db": -10.8
+  },
+  "amp": null,
+  "look": {
+    "title": "Bootlegger",
+    "subtitle": "",
+    "enclosure": "#000000",
+    "finish": "gloss",
+    "text_color": "#e9d8a6",
+    "font": "serif",
+    "knob_style": "vintage",
+    "knob_color": "#8b5f41",
+    "led_color": "#ffb000",
+    "accent": "#c8963e",
+    "graphic": "",
+    "art": {
+      "pattern": "rays",
+      "color": "#c8963e",
+      "opacity": 0.16,
+      "scale": 0.4,
+      "seed": 199,
+      "box": {
+        "x": 16,
+        "y": 16,
+        "w": 288,
+        "h": 468
+      }
+    },
+    "texts": [],
+    "images": [
+      {
+        "path": "Schematics/Screenshot_2026_12_10_at_6_43_35_AM.png",
+        "x": -9,
+        "y": 10,
+        "w": 357,
+        "h": 486,
+        "fit": "stretch",
+        "opacity": 1,
+        "rotate": 0
+      }
+    ],
+    "lines": [],
+    "knob_labels": [
+      {},
+      {},
+      {}
+    ],
+    "fs_labels": [
+      {},
+      {}
+    ],
+    "title_x": 160,
+    "title_y": 248,
+    "title_hidden": true
+  },
+  "program": {
+    "file": "program.txt",
+    "floats": 184
+  },
+  "look_images": {
+    "background": "look/background.png",
+    "knobs": [
+      "look/knob0.png",
+      "look/knob1.png",
+      "look/knob2.png"
+    ],
+    "thumb": "look/thumb.png",
+    "layout": {
+      "units": [
+        320,
+        500
+      ],
+      "scale": 3,
+      "enclosure": {
+        "x": 16,
+        "y": 16,
+        "w": 288,
+        "h": 468,
+        "r": 22
+      },
+      "knobs": [
+        {
+          "index": 0,
+          "x": 78,
+          "y": 92,
+          "r": 25,
+          "box": 72,
+          "label": "Gain",
+          "present": true
+        },
+        {
+          "index": 1,
+          "x": 160,
+          "y": 128,
+          "r": 25,
+          "box": 72,
+          "label": "Amount",
+          "present": true
+        },
+        {
+          "index": 2,
+          "x": 242,
+          "y": 92,
+          "r": 25,
+          "box": 72,
+          "label": "Tone",
+          "present": true
+        }
+      ],
+      "knob_rotation": {
+        "min_deg": -135,
+        "max_deg": 135
+      },
+      "led": {
+        "x": 160,
+        "y": 352,
+        "r": 6.5,
+        "glow_r": 22,
+        "on": "#ffb000",
+        "hold": "#7fc8ff",
+        "off": "#4d3500"
+      },
+      "footswitches": [
+        {
+          "x": 96,
+          "y": 432,
+          "r": 30,
+          "does": "press = footswitch, long press = footswitch_hold"
+        },
+        {
+          "x": 224,
+          "y": 432,
+          "r": 30,
+          "does": "bypass"
+        }
+      ]
+    }
+  }
+}

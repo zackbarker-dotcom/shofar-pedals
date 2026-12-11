@@ -1,0 +1,17 @@
+{
+  "name": "Hot Rod Deluxe + Wall (EQ)",
+  "preset": "Guitar Clean.shofar",
+  "model": "15 Hot Rod Deluxe - Modern Sweet Spot.nam",
+  "cab": "Wall (EQ).wav",
+  "voicing": "warm (presence eased, top softened), clarity matched to Fender 65.nam",
+  "edge_gain_db": -7.9,
+  "weights": 1871,
+  "cab_taps": 256,
+  "cab_filters": 3,
+  "cab_error_db": 5.39,
+  "mults_per_sample": 1999,
+  "speaker_of": "Hot_Rod_Deluxe",
+  "speaker_id": "cabs/Wall (EQ).wav",
+  "level_trim_db": 0.29,
+  "level_clip": "Zack Guitar Clean.wav"
+}

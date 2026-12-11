@@ -1,0 +1,206 @@
+{
+  "format": 1,
+  "id": "Selah_AMP",
+  "name": "Selah AMP",
+  "category": "Drive",
+  "blurb": "Comp and smooth drive into a dotted-eighth delay, lush hall reverb and a Fender '65 amp.",
+  "kind": "code",
+  "version": 1796927225,
+  "knobs": [
+    {
+      "index": 0,
+      "slot": "left",
+      "label": "Drive",
+      "default": 0.5,
+      "help": "Sets how hard the overdrive is pushed, from almost clean to warm and hairy."
+    },
+    {
+      "index": 1,
+      "slot": "mid",
+      "label": "Repeats",
+      "default": 0.45,
+      "help": "Turns up the dotted-eighth delay, raising both the echo level and how many repeats you hear."
+    },
+    {
+      "index": 2,
+      "slot": "right",
+      "label": "Reverb",
+      "default": 0.5,
+      "help": "Sets the hall reverb level, from off to double the normal amount at full."
+    }
+  ],
+  "footswitch": {
+    "mode": "code",
+    "label": "Boost",
+    "help": "Toggles a lead boost that pushes the drive harder and adds about 8 dB of volume (LED turns yellow).",
+    "led_off": "kDimWhite",
+    "led_on": "kLightYellow"
+  },
+  "footswitch_hold": null,
+  "settings": {
+    "oversample": 1,
+    "input_volts": 1,
+    "output_db": 0
+  },
+  "amp": {
+    "pack": "Fender_65_Clean",
+    "file": "amps/Fender_65_Clean.txt",
+    "order": "after",
+    "controls": {
+      "drive": {
+        "fixed": 0.0
+      },
+      "tone": {
+        "fixed": 0.5
+      },
+      "volume": {
+        "fixed": 0.0
+      }
+    },
+    "formulas": {
+      "drive_db": "k < 0.5 ? 36k - 18 : 18k - 9",
+      "tone": "k (0 dark, 0.5 preset, 1 bright)",
+      "volume_db": "-36 + 42k",
+      "note": "when drive is on a knob, volume_db -= 0.33 * drive_db"
+    }
+  },
+  "look": {
+    "enclosure": "#e8d6ab",
+    "text_color": "#3a2a1a",
+    "knob_color": "#3a2a1a",
+    "title": "Selah",
+    "subtitle": "65 Deluxe Reverb",
+    "font": "block",
+    "art": {
+      "pattern": "rays",
+      "color": "#3a2a1a",
+      "opacity": 0.22,
+      "scale": 1,
+      "seed": 598,
+      "box": {
+        "x": 16,
+        "y": 16,
+        "w": 288,
+        "h": 468
+      }
+    },
+    "texts": [
+      {
+        "text": "HAND WIRED OVERDRIVE",
+        "x": 160,
+        "y": 474,
+        "size": 8,
+        "color": "#3a2a1a",
+        "font": "sans",
+        "weight": 700,
+        "spacing": 2.5,
+        "rotate": 0,
+        "opacity": 0.6
+      }
+    ],
+    "images": [],
+    "lines": [
+      {
+        "x1": 60,
+        "y1": 302,
+        "x2": 260,
+        "y2": 302,
+        "color": "#b3261e",
+        "width": 2,
+        "opacity": 0.7
+      }
+    ],
+    "title_hidden": false
+  },
+  "code": {
+    "builtin": true,
+    "note": "Sound is built into the app; this pack carries the look and controls."
+  },
+  "wasm": {
+    "file": "pedal.wasm",
+    "abi": 1,
+    "bytes": 29596,
+    "sha256": "5f50856d530d6064aca7ab8af23705bd9229afd374c5c56e190328496bcbb2aa",
+    "includes_amp": true,
+    "note": "Same code and settings as the Endless build, no SIMD (wasm3). Exports pl_get_param, pl_tempo."
+  },
+  "look_images": {
+    "background": "look/background.png",
+    "knobs": [
+      "look/knob0.png",
+      "look/knob1.png",
+      "look/knob2.png"
+    ],
+    "thumb": "look/thumb.png",
+    "layout": {
+      "units": [
+        320,
+        500
+      ],
+      "scale": 3,
+      "enclosure": {
+        "x": 16,
+        "y": 16,
+        "w": 288,
+        "h": 468,
+        "r": 22
+      },
+      "knobs": [
+        {
+          "index": 0,
+          "x": 78,
+          "y": 92,
+          "r": 25,
+          "box": 72,
+          "label": "Drive",
+          "present": true
+        },
+        {
+          "index": 1,
+          "x": 160,
+          "y": 128,
+          "r": 25,
+          "box": 72,
+          "label": "Repeats",
+          "present": true
+        },
+        {
+          "index": 2,
+          "x": 242,
+          "y": 92,
+          "r": 25,
+          "box": 72,
+          "label": "Reverb",
+          "present": true
+        }
+      ],
+      "knob_rotation": {
+        "min_deg": -135,
+        "max_deg": 135
+      },
+      "led": {
+        "x": 160,
+        "y": 352,
+        "r": 6.5,
+        "glow_r": 22,
+        "on": "#ff3b30",
+        "hold": "#7fc8ff",
+        "off": "#4d120e"
+      },
+      "footswitches": [
+        {
+          "x": 96,
+          "y": 432,
+          "r": 30,
+          "does": "press = footswitch, long press = footswitch_hold"
+        },
+        {
+          "x": 224,
+          "y": 432,
+          "r": 30,
+          "does": "bypass"
+        }
+      ]
+    }
+  }
+}

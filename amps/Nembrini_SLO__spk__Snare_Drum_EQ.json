@@ -1,0 +1,17 @@
+{
+  "name": "Nembrini SLO + Snare Drum (EQ)",
+  "preset": "Guitar Clean.shofar",
+  "model": "Nembrini SLO 1.nam",
+  "cab": "Snare Drum (EQ).wav",
+  "voicing": "warm (presence eased, top softened), clarity matched to Fender 65.nam",
+  "edge_gain_db": -27.5,
+  "weights": 1871,
+  "cab_taps": 320,
+  "cab_filters": 3,
+  "cab_error_db": 5.51,
+  "mults_per_sample": 2063,
+  "speaker_of": "Nembrini_SLO",
+  "speaker_id": "cabs/Snare Drum (EQ).wav",
+  "level_trim_db": -2.06,
+  "level_clip": "Zack Guitar Clean.wav"
+}

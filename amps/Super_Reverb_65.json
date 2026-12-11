@@ -1,0 +1,13 @@
+{
+  "name": "Super Reverb 65",
+  "preset": "Guitar Clean.shofar",
+  "model": "FNDR BFSR VB Edge WRM2 CAB FREE.nam",
+  "cab": "included in the capture",
+  "voicing": "as captured",
+  "edge_gain_db": -5.8,
+  "weights": 1871,
+  "cab_taps": 0,
+  "cab_filters": 1,
+  "cab_error_db": 0.0,
+  "mults_per_sample": 1733
+}

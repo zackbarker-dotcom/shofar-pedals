@@ -1,0 +1,180 @@
+{
+  "format": 1,
+  "id": "Event_Horizon",
+  "name": "Event Horizon",
+  "category": "Delay",
+  "blurb": "A delay where each repeat is damaged in a different way: crushed, reversed, octave up, then pulled into the dark.",
+  "kind": "circuit",
+  "version": 1796920436,
+  "knobs": [
+    {
+      "index": 0,
+      "slot": "left",
+      "label": "Time",
+      "default": 0.0,
+      "help": ""
+    },
+    {
+      "index": 1,
+      "slot": "mid",
+      "label": "Mix",
+      "default": 0.54,
+      "help": ""
+    },
+    {
+      "index": 2,
+      "slot": "right",
+      "label": "Gravity",
+      "default": 1.0,
+      "help": ""
+    }
+  ],
+  "footswitch": {
+    "mode": "tap",
+    "label": "Tap",
+    "division": 1,
+    "led_off": "kDimWhite",
+    "led_on": "kLightYellow"
+  },
+  "footswitch_hold": {
+    "mode": "none"
+  },
+  "settings": {
+    "oversample": 2,
+    "input_volts": 1,
+    "output_db": 0
+  },
+  "amp": null,
+  "look": {
+    "title": "Event Horizon",
+    "subtitle": "Memory Collapse Delay",
+    "enclosure": "#07060b",
+    "finish": "gloss",
+    "text_color": "#b79766",
+    "font": "block",
+    "knob_style": "speed",
+    "knob_color": "#1a1622",
+    "led_color": "#ff7a1a",
+    "accent": "#ff7a1a",
+    "graphic": "",
+    "art": {
+      "pattern": "rays",
+      "color": "#ff7a1a",
+      "opacity": 0.18,
+      "scale": 1.3,
+      "box": {
+        "x": 16,
+        "y": 190,
+        "w": 288,
+        "h": 210
+      }
+    },
+    "texts": [],
+    "images": [
+      {
+        "path": "Schematics/Gemini_Generated_Image_jczi0vjczi0vjczi.png",
+        "x": -25,
+        "y": -31,
+        "w": 370,
+        "h": 540,
+        "fit": "stretch",
+        "opacity": 1,
+        "rotate": 0
+      }
+    ],
+    "lines": [
+      {
+        "x1": 60,
+        "y1": 302,
+        "x2": 260,
+        "y2": 302,
+        "color": "#ff7a1a",
+        "width": 2,
+        "opacity": 0.7
+      }
+    ]
+  },
+  "program": {
+    "file": "program.txt",
+    "floats": 284
+  },
+  "look_images": {
+    "background": "look/background.png",
+    "knobs": [
+      "look/knob0.png",
+      "look/knob1.png",
+      "look/knob2.png"
+    ],
+    "thumb": "look/thumb.png",
+    "layout": {
+      "units": [
+        320,
+        500
+      ],
+      "scale": 3,
+      "enclosure": {
+        "x": 16,
+        "y": 16,
+        "w": 288,
+        "h": 468,
+        "r": 22
+      },
+      "knobs": [
+        {
+          "index": 0,
+          "x": 78,
+          "y": 92,
+          "r": 25,
+          "box": 72,
+          "label": "Time",
+          "present": true
+        },
+        {
+          "index": 1,
+          "x": 160,
+          "y": 128,
+          "r": 25,
+          "box": 72,
+          "label": "Mix",
+          "present": true
+        },
+        {
+          "index": 2,
+          "x": 242,
+          "y": 92,
+          "r": 25,
+          "box": 72,
+          "label": "Gravity",
+          "present": true
+        }
+      ],
+      "knob_rotation": {
+        "min_deg": -135,
+        "max_deg": 135
+      },
+      "led": {
+        "x": 160,
+        "y": 352,
+        "r": 6.5,
+        "glow_r": 22,
+        "on": "#ff7a1a",
+        "hold": "#7fc8ff",
+        "off": "#4d2508"
+      },
+      "footswitches": [
+        {
+          "x": 96,
+          "y": 432,
+          "r": 30,
+          "does": "press = footswitch, long press = footswitch_hold"
+        },
+        {
+          "x": 224,
+          "y": 432,
+          "r": 30,
+          "does": "bypass"
+        }
+      ]
+    }
+  }
+}

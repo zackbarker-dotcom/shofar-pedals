@@ -1,0 +1,149 @@
+{
+  "format": 1,
+  "id": "Cloud_Reverb_Bass",
+  "name": "Cloud Reverb Bass",
+  "category": "Reverb",
+  "blurb": "Cloud Reverb tuned for bass.",
+  "kind": "code",
+  "version": 1796927225,
+  "knobs": [
+    {
+      "index": 0,
+      "slot": "left",
+      "label": "Size",
+      "default": 0.5,
+      "help": "Makes the room bigger, with a longer gap (20 to 70 ms) before the reverb starts."
+    },
+    {
+      "index": 1,
+      "slot": "mid",
+      "label": "Decay",
+      "default": 0.5,
+      "help": "Sets how long the tail rings, from a short fraction of a second up to a near-endless wash at the top."
+    },
+    {
+      "index": 2,
+      "slot": "right",
+      "label": "Tone",
+      "default": 0.55,
+      "help": "Darkens or brightens the reverb tail; turn it down for a softer, darker wash."
+    }
+  ],
+  "footswitch": {
+    "mode": "code",
+    "label": "Big",
+    "help": "Toggles between Normal and Big, which smoothly turns the reverb up for a bigger, louder wash.",
+    "led_off": "kDimWhite",
+    "led_on": "kLightYellow"
+  },
+  "footswitch_hold": {
+    "mode": "code",
+    "label": "Freeze",
+    "help": "Freezes the current tail so it sustains forever, and sends what you play through a second small reverb on top; hold again to release."
+  },
+  "settings": {
+    "oversample": 1,
+    "input_volts": 1,
+    "output_db": 0
+  },
+  "amp": null,
+  "look": {
+    "enclosure": "#c9d4df",
+    "text_color": "#1d2b3d",
+    "knob_color": "#1d2b3d",
+    "title": "Cloud Reverb Bass",
+    "subtitle": "",
+    "font": "block"
+  },
+  "code": {
+    "builtin": true,
+    "note": "Sound is built into the app; this pack carries the look and controls."
+  },
+  "wasm": {
+    "file": "pedal.wasm",
+    "abi": 1,
+    "bytes": 22787,
+    "sha256": "13b069d806d7c72248fc290b215788cae79149527325b427784413f1f0982bcd",
+    "includes_amp": false,
+    "note": "Same code and settings as the Endless build, no SIMD (wasm3). Exports pl_get_param, pl_tempo."
+  },
+  "look_images": {
+    "background": "look/background.png",
+    "knobs": [
+      "look/knob0.png",
+      "look/knob1.png",
+      "look/knob2.png"
+    ],
+    "thumb": "look/thumb.png",
+    "layout": {
+      "units": [
+        320,
+        500
+      ],
+      "scale": 3,
+      "enclosure": {
+        "x": 16,
+        "y": 16,
+        "w": 288,
+        "h": 468,
+        "r": 22
+      },
+      "knobs": [
+        {
+          "index": 0,
+          "x": 78,
+          "y": 92,
+          "r": 25,
+          "box": 72,
+          "label": "Size",
+          "present": true
+        },
+        {
+          "index": 1,
+          "x": 160,
+          "y": 128,
+          "r": 25,
+          "box": 72,
+          "label": "Decay",
+          "present": true
+        },
+        {
+          "index": 2,
+          "x": 242,
+          "y": 92,
+          "r": 25,
+          "box": 72,
+          "label": "Tone",
+          "present": true
+        }
+      ],
+      "knob_rotation": {
+        "min_deg": -135,
+        "max_deg": 135
+      },
+      "led": {
+        "x": 160,
+        "y": 352,
+        "r": 6.5,
+        "glow_r": 22,
+        "on": "#ff3b30",
+        "hold": "#7fc8ff",
+        "off": "#4d120e"
+      },
+      "footswitches": [
+        {
+          "x": 96,
+          "y": 432,
+          "r": 30,
+          "does": "press = footswitch, long press = footswitch_hold"
+        },
+        {
+          "x": 224,
+          "y": 432,
+          "r": 30,
+          "does": "bypass"
+        }
+      ]
+    }
+  }
+}

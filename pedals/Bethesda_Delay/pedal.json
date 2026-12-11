@@ -1,0 +1,149 @@
+{
+  "format": 1,
+  "id": "Bethesda_Delay",
+  "name": "Bethesda Delay",
+  "category": "Delay",
+  "blurb": "Stereo BBD delay with pitch-sequenced repeats.",
+  "kind": "code",
+  "version": 1796927225,
+  "knobs": [
+    {
+      "index": 0,
+      "slot": "left",
+      "label": "Interval",
+      "default": 0.25,
+      "help": "Blends from a plain delay at zero to repeats layered with a fifth and an octave above at full."
+    },
+    {
+      "index": 1,
+      "slot": "mid",
+      "label": "Repeats",
+      "default": 0.45,
+      "help": "Sets how much of the echo feeds back, from a single repeat up to long, blooming trails."
+    },
+    {
+      "index": 2,
+      "slot": "right",
+      "label": "Tone",
+      "default": 0.72,
+      "help": "Darkens or brightens the repeats, with most of the darkening in the lower part of the travel."
+    }
+  ],
+  "footswitch": {
+    "mode": "code",
+    "label": "Tap",
+    "help": "Tap twice to set the delay time to the gap between your taps (60 ms to 2 s).",
+    "led_off": "kDimWhite",
+    "led_on": "kLightYellow"
+  },
+  "footswitch_hold": {
+    "mode": "code",
+    "label": "Reverse",
+    "help": "Toggles reverse mode, playing all repeats backwards; the LED turns amber when reversed."
+  },
+  "settings": {
+    "oversample": 1,
+    "input_volts": 1,
+    "output_db": 0
+  },
+  "amp": null,
+  "look": {
+    "enclosure": "#1d3b4a",
+    "text_color": "#f3ead2",
+    "knob_color": "#c9a45c",
+    "title": "Bethesda Delay",
+    "subtitle": "",
+    "font": "block"
+  },
+  "code": {
+    "builtin": true,
+    "note": "Sound is built into the app; this pack carries the look and controls."
+  },
+  "wasm": {
+    "file": "pedal.wasm",
+    "abi": 1,
+    "bytes": 8563,
+    "sha256": "4dd78fefa8fe93817a9ca789a7dd1419b16663aa13ac1457bc2d7c64e9e3886c",
+    "includes_amp": false,
+    "note": "Same code and settings as the Endless build, no SIMD (wasm3). Exports pl_get_param, pl_tempo."
+  },
+  "look_images": {
+    "background": "look/background.png",
+    "knobs": [
+      "look/knob0.png",
+      "look/knob1.png",
+      "look/knob2.png"
+    ],
+    "thumb": "look/thumb.png",
+    "layout": {
+      "units": [
+        320,
+        500
+      ],
+      "scale": 3,
+      "enclosure": {
+        "x": 16,
+        "y": 16,
+        "w": 288,
+        "h": 468,
+        "r": 22
+      },
+      "knobs": [
+        {
+          "index": 0,
+          "x": 78,
+          "y": 92,
+          "r": 25,
+          "box": 72,
+          "label": "Interval",
+          "present": true
+        },
+        {
+          "index": 1,
+          "x": 160,
+          "y": 128,
+          "r": 25,
+          "box": 72,
+          "label": "Repeats",
+          "present": true
+        },
+        {
+          "index": 2,
+          "x": 242,
+          "y": 92,
+          "r": 25,
+          "box": 72,
+          "label": "Tone",
+          "present": true
+        }
+      ],
+      "knob_rotation": {
+        "min_deg": -135,
+        "max_deg": 135
+      },
+      "led": {
+        "x": 160,
+        "y": 352,
+        "r": 6.5,
+        "glow_r": 22,
+        "on": "#ff3b30",
+        "hold": "#7fc8ff",
+        "off": "#4d120e"
+      },
+      "footswitches": [
+        {
+          "x": 96,
+          "y": 432,
+          "r": 30,
+          "does": "press = footswitch, long press = footswitch_hold"
+        },
+        {
+          "x": 224,
+          "y": 432,
+          "r": 30,
+          "does": "bypass"
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "name": "Clubman SSR Lead + Science 215 Kappalite 3015 (SM57 + RE20)",
+  "preset": "Guitar Clean.shofar",
+  "model": "Clubman SSR Lead 2 Hi v03 b10  t12 br10 ma12.nam",
+  "cab": "Science 215 Kappalite 3015 (SM57 + RE20).wav",
+  "voicing": "warm (presence eased, top softened), clarity matched to Fender 65.nam",
+  "edge_gain_db": -33.8,
+  "weights": 1871,
+  "cab_taps": 192,
+  "cab_filters": 3,
+  "cab_error_db": 3.09,
+  "mults_per_sample": 1935,
+  "speaker_of": "Clubman_SSR_Lead",
+  "speaker_id": "shofar/IR pack - Vintage Warmth & Organic Vibe/Science 215 Kappalite 3015 (SM57 + RE20).wav",
+  "level_trim_db": -1.23,
+  "level_clip": "Zack Guitar Clean.wav"
+}

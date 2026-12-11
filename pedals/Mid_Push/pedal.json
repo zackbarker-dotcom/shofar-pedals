@@ -1,0 +1,143 @@
+{
+  "format": 1,
+  "id": "Mid_Push",
+  "name": "Mid Push",
+  "category": "EQ",
+  "blurb": "Sweepable mid boost/cut: push a solo forward or scoop the mud.",
+  "kind": "circuit",
+  "version": 1796959009,
+  "knobs": [
+    {
+      "index": 0,
+      "slot": "left",
+      "label": "Freq",
+      "default": 0.5,
+      "help": ""
+    },
+    {
+      "index": 1,
+      "slot": "mid",
+      "label": "Level",
+      "default": 0.75,
+      "help": ""
+    },
+    {
+      "index": 2,
+      "slot": "right",
+      "label": "Boost/Cut",
+      "default": 0.5,
+      "help": ""
+    }
+  ],
+  "footswitch": {
+    "mode": "boost",
+    "label": "Boost",
+    "boost_drive": 0,
+    "boost_db": 4.5,
+    "led_off": "kDimWhite",
+    "led_on": "kLightYellow"
+  },
+  "footswitch_hold": null,
+  "settings": {
+    "oversample": 2,
+    "input_volts": 1,
+    "output_db": 10.2
+  },
+  "amp": null,
+  "look": {
+    "title": "Mid Push",
+    "subtitle": "Parametric Mid",
+    "enclosure": "#2b2f36",
+    "finish": "matte",
+    "text_color": "#ffd166",
+    "font": "block",
+    "knob_style": "chrome",
+    "knob_color": "#cfd3da",
+    "led_color": "#ffd166",
+    "accent": "#ffd166",
+    "graphic": ""
+  },
+  "program": {
+    "file": "program.txt",
+    "floats": 204
+  },
+  "look_images": {
+    "background": "look/background.png",
+    "knobs": [
+      "look/knob0.png",
+      "look/knob1.png",
+      "look/knob2.png"
+    ],
+    "thumb": "look/thumb.png",
+    "layout": {
+      "units": [
+        320,
+        500
+      ],
+      "scale": 3,
+      "enclosure": {
+        "x": 16,
+        "y": 16,
+        "w": 288,
+        "h": 468,
+        "r": 22
+      },
+      "knobs": [
+        {
+          "index": 0,
+          "x": 78,
+          "y": 92,
+          "r": 25,
+          "box": 72,
+          "label": "Freq",
+          "present": true
+        },
+        {
+          "index": 1,
+          "x": 160,
+          "y": 128,
+          "r": 25,
+          "box": 72,
+          "label": "Level",
+          "present": true
+        },
+        {
+          "index": 2,
+          "x": 242,
+          "y": 92,
+          "r": 25,
+          "box": 72,
+          "label": "Boost/Cut",
+          "present": true
+        }
+      ],
+      "knob_rotation": {
+        "min_deg": -135,
+        "max_deg": 135
+      },
+      "led": {
+        "x": 160,
+        "y": 352,
+        "r": 6.5,
+        "glow_r": 22,
+        "on": "#ffd166",
+        "hold": "#7fc8ff",
+        "off": "#4d3f1f"
+      },
+      "footswitches": [
+        {
+          "x": 96,
+          "y": 432,
+          "r": 30,
+          "does": "press = footswitch, long press = footswitch_hold"
+        },
+        {
+          "x": 224,
+          "y": 432,
+          "r": 30,
+          "does": "bypass"
+        }
+      ]
+    }
+  }
+}

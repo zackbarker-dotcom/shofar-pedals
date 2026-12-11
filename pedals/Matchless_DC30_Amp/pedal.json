@@ -1,0 +1,168 @@
+{
+  "format": 1,
+  "id": "Matchless_DC30_Amp",
+  "name": "Matchless DC30 Amp",
+  "category": "Amp",
+  "blurb": "1993 Matchless DC-30, 12AX7 channel, Top Boost: chime and bloom (TONE3000, TONE FACTOR).",
+  "kind": "circuit",
+  "version": 1796920437,
+  "knobs": [
+    {
+      "index": 0,
+      "slot": "left",
+      "label": "Drive",
+      "default": 0.5,
+      "help": ""
+    },
+    {
+      "index": 1,
+      "slot": "mid",
+      "label": "Volume",
+      "default": 0.85,
+      "help": ""
+    },
+    {
+      "index": 2,
+      "slot": "right",
+      "label": "Tone",
+      "default": 0.5,
+      "help": ""
+    }
+  ],
+  "footswitch": {
+    "mode": "lift",
+    "label": "Lift",
+    "led_off": "kDimWhite",
+    "led_on": "kLightYellow"
+  },
+  "footswitch_hold": {
+    "mode": "boost",
+    "label": "Boost",
+    "boost_drive": 0,
+    "boost_db": 4.5,
+    "led_off": "kDimWhite",
+    "led_on": "kLightBlueColor"
+  },
+  "settings": {
+    "oversample": 1,
+    "input_volts": 1,
+    "output_db": 0.3
+  },
+  "amp": {
+    "pack": "Matchless_DC30",
+    "file": "amps/Matchless_DC30.txt",
+    "order": "after",
+    "controls": {
+      "drive": {
+        "knob": 0
+      },
+      "tone": {
+        "knob": 2
+      },
+      "volume": {
+        "knob": 1
+      }
+    },
+    "formulas": {
+      "drive_db": "k < 0.5 ? 36k - 18 : 18k - 9",
+      "tone": "k (0 dark, 0.5 preset, 1 bright)",
+      "volume_db": "-36 + 42k",
+      "note": "when drive is on a knob, volume_db -= 0.33 * drive_db"
+    }
+  },
+  "look": {
+    "title": "DC-30",
+    "subtitle": "Amp",
+    "finish": "matte",
+    "knob_style": "chrome",
+    "led_color": "#ff3b30",
+    "enclosure": "#e6e2d8",
+    "text_color": "#1b1d22",
+    "accent": "#7a1f1f",
+    "font": "serif",
+    "knob_color": "#151515"
+  },
+  "program": {
+    "file": "program.txt",
+    "floats": 51
+  },
+  "look_images": {
+    "background": "look/background.png",
+    "knobs": [
+      "look/knob0.png",
+      "look/knob1.png",
+      "look/knob2.png"
+    ],
+    "thumb": "look/thumb.png",
+    "layout": {
+      "units": [
+        320,
+        500
+      ],
+      "scale": 3,
+      "enclosure": {
+        "x": 16,
+        "y": 16,
+        "w": 288,
+        "h": 468,
+        "r": 22
+      },
+      "knobs": [
+        {
+          "index": 0,
+          "x": 78,
+          "y": 92,
+          "r": 25,
+          "box": 72,
+          "label": "Drive",
+          "present": true
+        },
+        {
+          "index": 1,
+          "x": 160,
+          "y": 128,
+          "r": 25,
+          "box": 72,
+          "label": "Volume",
+          "present": true
+        },
+        {
+          "index": 2,
+          "x": 242,
+          "y": 92,
+          "r": 25,
+          "box": 72,
+          "label": "Tone",
+          "present": true
+        }
+      ],
+      "knob_rotation": {
+        "min_deg": -135,
+        "max_deg": 135
+      },
+      "led": {
+        "x": 160,
+        "y": 352,
+        "r": 6.5,
+        "glow_r": 22,
+        "on": "#ff3b30",
+        "hold": "#7fc8ff",
+        "off": "#4d120e"
+      },
+      "footswitches": [
+        {
+          "x": 96,
+          "y": 432,
+          "r": 30,
+          "does": "press = footswitch, long press = footswitch_hold"
+        },
+        {
+          "x": 224,
+          "y": 432,
+          "r": 30,
+          "does": "bypass"
+        }
+      ]
+    }
+  }
+}

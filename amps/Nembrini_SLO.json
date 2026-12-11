@@ -1,0 +1,13 @@
+{
+  "name": "Nembrini SLO",
+  "preset": "Guitar Clean.shofar",
+  "model": "Nembrini SLO 1.nam",
+  "cab": "Vibrolux Jensen P10R Alnico 10\".wav",
+  "voicing": "warm (presence eased, top softened), clarity matched to Fender 65.nam",
+  "edge_gain_db": -27.5,
+  "weights": 1871,
+  "cab_taps": 256,
+  "cab_filters": 3,
+  "cab_error_db": 2.38,
+  "mults_per_sample": 1999
+}

@@ -1,0 +1,17 @@
+{
+  "name": "Hot Rod Deluxe + Science 215 Kappalite 3015 (SM57 + RE20)",
+  "preset": "Guitar Clean.shofar",
+  "model": "15 Hot Rod Deluxe - Modern Sweet Spot.nam",
+  "cab": "Science 215 Kappalite 3015 (SM57 + RE20).wav",
+  "voicing": "warm (presence eased, top softened), clarity matched to Fender 65.nam",
+  "edge_gain_db": -7.9,
+  "weights": 1871,
+  "cab_taps": 192,
+  "cab_filters": 3,
+  "cab_error_db": 2.62,
+  "mults_per_sample": 1935,
+  "speaker_of": "Hot_Rod_Deluxe",
+  "speaker_id": "shofar/IR pack - Vintage Warmth & Organic Vibe/Science 215 Kappalite 3015 (SM57 + RE20).wav",
+  "level_trim_db": -0.34,
+  "level_clip": "Zack Guitar Clean.wav"
+}

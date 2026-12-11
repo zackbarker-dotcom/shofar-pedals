@@ -1,0 +1,17 @@
+{
+  "name": "Dumble + TF TWOROCK 2X12OB 65B 545 4 - Enhanced",
+  "preset": "Guitar Clean.shofar",
+  "model": "Dumble - John Mayer.nam",
+  "cab": "TF TWOROCK 2X12OB 65B 545 4 - Enhanced.wav",
+  "voicing": "warm (presence eased, top softened), clarity matched to Fender 65.nam",
+  "edge_gain_db": 9.8,
+  "weights": 1871,
+  "cab_taps": 256,
+  "cab_filters": 3,
+  "cab_error_db": 3.34,
+  "mults_per_sample": 1999,
+  "speaker_of": "Dumble",
+  "speaker_id": "shofar/TF TWOROCK 2X12OB 65B 545 4 - Enhanced.wav",
+  "level_trim_db": -2.74,
+  "level_clip": "Zack Guitar Clean.wav"
+}

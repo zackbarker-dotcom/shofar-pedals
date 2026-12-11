@@ -1,0 +1,141 @@
+{
+  "format": 1,
+  "id": "Shimmer_Hall",
+  "name": "Shimmer Hall",
+  "category": "Ambient",
+  "blurb": "Huge hall with an octave-up shimmer that climbs into the sky.",
+  "kind": "circuit",
+  "version": 1796959010,
+  "knobs": [
+    {
+      "index": 0,
+      "slot": "left",
+      "label": "Decay",
+      "default": 0.6,
+      "help": ""
+    },
+    {
+      "index": 1,
+      "slot": "mid",
+      "label": "Mix",
+      "default": 0.5,
+      "help": ""
+    },
+    {
+      "index": 2,
+      "slot": "right",
+      "label": "Shimmer",
+      "default": 0.5,
+      "help": ""
+    }
+  ],
+  "footswitch": {
+    "mode": "freeze",
+    "label": "Freeze",
+    "led_off": "kDimWhite",
+    "led_on": "kLightBlueColor"
+  },
+  "footswitch_hold": null,
+  "settings": {
+    "oversample": 2,
+    "input_volts": 1,
+    "output_db": 1.6
+  },
+  "amp": null,
+  "look": {
+    "title": "Shimmer Hall",
+    "subtitle": "Shimmer Reverb",
+    "enclosure": "#f2f4fb",
+    "finish": "sparkle",
+    "text_color": "#2b3a67",
+    "font": "serif",
+    "knob_style": "chrome",
+    "knob_color": "#cfd3da",
+    "led_color": "#9ec5ff",
+    "accent": "#9ec5ff",
+    "graphic": ""
+  },
+  "program": {
+    "file": "program.txt",
+    "floats": 161
+  },
+  "look_images": {
+    "background": "look/background.png",
+    "knobs": [
+      "look/knob0.png",
+      "look/knob1.png",
+      "look/knob2.png"
+    ],
+    "thumb": "look/thumb.png",
+    "layout": {
+      "units": [
+        320,
+        500
+      ],
+      "scale": 3,
+      "enclosure": {
+        "x": 16,
+        "y": 16,
+        "w": 288,
+        "h": 468,
+        "r": 22
+      },
+      "knobs": [
+        {
+          "index": 0,
+          "x": 78,
+          "y": 92,
+          "r": 25,
+          "box": 72,
+          "label": "Decay",
+          "present": true
+        },
+        {
+          "index": 1,
+          "x": 160,
+          "y": 128,
+          "r": 25,
+          "box": 72,
+          "label": "Mix",
+          "present": true
+        },
+        {
+          "index": 2,
+          "x": 242,
+          "y": 92,
+          "r": 25,
+          "box": 72,
+          "label": "Shimmer",
+          "present": true
+        }
+      ],
+      "knob_rotation": {
+        "min_deg": -135,
+        "max_deg": 135
+      },
+      "led": {
+        "x": 160,
+        "y": 352,
+        "r": 6.5,
+        "glow_r": 22,
+        "on": "#9ec5ff",
+        "hold": "#7fc8ff",
+        "off": "#2f3b4d"
+      },
+      "footswitches": [
+        {
+          "x": 96,
+          "y": 432,
+          "r": 30,
+          "does": "press = footswitch, long press = footswitch_hold"
+        },
+        {
+          "x": 224,
+          "y": 432,
+          "r": 30,
+          "does": "bypass"
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "name": "Nembrini SLO + Tool Box (EQ)",
+  "preset": "Guitar Clean.shofar",
+  "model": "Nembrini SLO 1.nam",
+  "cab": "Tool Box (EQ).wav",
+  "voicing": "warm (presence eased, top softened), clarity matched to Fender 65.nam",
+  "edge_gain_db": -27.5,
+  "weights": 1871,
+  "cab_taps": 256,
+  "cab_filters": 3,
+  "cab_error_db": 5.86,
+  "mults_per_sample": 1999,
+  "speaker_of": "Nembrini_SLO",
+  "speaker_id": "cabs/Tool Box (EQ).wav",
+  "level_trim_db": -0.25,
+  "level_clip": "Zack Guitar Clean.wav"
+}

@@ -1,0 +1,17 @@
+{
+  "name": "Matchless Clubman 35 + TF TWOROCK 2X12OB 65B 545 4 - Enhance",
+  "preset": "Guitar Mid.shofar",
+  "model": "Matchless Clubman 35.nam",
+  "cab": "TF TWOROCK 2X12OB 65B 545 4 - Enhanced.wav",
+  "voicing": "warm (presence eased, top softened)",
+  "edge_gain_db": -4.5,
+  "weights": 1871,
+  "cab_taps": 192,
+  "cab_filters": 3,
+  "cab_error_db": 2.2,
+  "mults_per_sample": 1935,
+  "speaker_of": "Matchless_Clubman_35",
+  "speaker_id": "shofar/TF TWOROCK 2X12OB 65B 545 4 - Enhanced.wav",
+  "level_trim_db": -3.35,
+  "level_clip": "Zack Guitar Clean.wav"
+}

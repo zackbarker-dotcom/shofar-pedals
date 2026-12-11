@@ -1,0 +1,145 @@
+{
+  "format": 1,
+  "id": "Trinity",
+  "name": "Trinity",
+  "category": "Modulation",
+  "blurb": "Three-voice chorus.",
+  "kind": "code",
+  "version": 1796927225,
+  "knobs": [
+    {
+      "index": 0,
+      "slot": "left",
+      "label": "Rate",
+      "default": 0.25,
+      "help": "Speed of the wobble, from a slow 0.1 Hz drift up to a quick 2.5 Hz shimmer."
+    },
+    {
+      "index": 1,
+      "slot": "mid",
+      "label": "Depth",
+      "default": 0.35,
+      "help": "How far the voices sweep in pitch, from barely-there thickening to a strong warble."
+    },
+    {
+      "index": 2,
+      "slot": "right",
+      "label": "Spread",
+      "default": 0.75,
+      "help": "Stereo width: at zero all voices sit in the centre, at full they fan out hard left, centre and hard right."
+    }
+  ],
+  "footswitch": {
+    "mode": "code",
+    "label": "Solo/Duo/Trio",
+    "help": "Cycles the voice count: Solo (one centre voice), Duo (left and right voices), Trio (all three).",
+    "led_off": "kDimWhite",
+    "led_on": "kLightYellow"
+  },
+  "footswitch_hold": null,
+  "settings": {
+    "oversample": 1,
+    "input_volts": 1,
+    "output_db": 0
+  },
+  "amp": null,
+  "look": {
+    "enclosure": "#5b3a6e",
+    "text_color": "#f6e7ff",
+    "knob_color": "#111",
+    "title": "Trinity",
+    "subtitle": "",
+    "font": "block"
+  },
+  "code": {
+    "builtin": true,
+    "note": "Sound is built into the app; this pack carries the look and controls."
+  },
+  "wasm": {
+    "file": "pedal.wasm",
+    "abi": 1,
+    "bytes": 12762,
+    "sha256": "f59bfd099125817dd5ba40f5fe16ad1709b92fbbd05aa557bbbc5fb0071a9573",
+    "includes_amp": false,
+    "note": "Same code and settings as the Endless build, no SIMD (wasm3). Exports pl_get_param, pl_tempo."
+  },
+  "look_images": {
+    "background": "look/background.png",
+    "knobs": [
+      "look/knob0.png",
+      "look/knob1.png",
+      "look/knob2.png"
+    ],
+    "thumb": "look/thumb.png",
+    "layout": {
+      "units": [
+        320,
+        500
+      ],
+      "scale": 3,
+      "enclosure": {
+        "x": 16,
+        "y": 16,
+        "w": 288,
+        "h": 468,
+        "r": 22
+      },
+      "knobs": [
+        {
+          "index": 0,
+          "x": 78,
+          "y": 92,
+          "r": 25,
+          "box": 72,
+          "label": "Rate",
+          "present": true
+        },
+        {
+          "index": 1,
+          "x": 160,
+          "y": 128,
+          "r": 25,
+          "box": 72,
+          "label": "Depth",
+          "present": true
+        },
+        {
+          "index": 2,
+          "x": 242,
+          "y": 92,
+          "r": 25,
+          "box": 72,
+          "label": "Spread",
+          "present": true
+        }
+      ],
+      "knob_rotation": {
+        "min_deg": -135,
+        "max_deg": 135
+      },
+      "led": {
+        "x": 160,
+        "y": 352,
+        "r": 6.5,
+        "glow_r": 22,
+        "on": "#ff3b30",
+        "hold": "#7fc8ff",
+        "off": "#4d120e"
+      },
+      "footswitches": [
+        {
+          "x": 96,
+          "y": 432,
+          "r": 30,
+          "does": "press = footswitch, long press = footswitch_hold"
+        },
+        {
+          "x": 224,
+          "y": 432,
+          "r": 30,
+          "does": "bypass"
+        }
+      ]
+    }
+  }
+}

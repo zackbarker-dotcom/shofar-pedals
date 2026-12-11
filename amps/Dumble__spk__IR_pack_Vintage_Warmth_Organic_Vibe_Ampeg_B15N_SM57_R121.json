@@ -1,0 +1,17 @@
+{
+  "name": "Dumble + Ampeg B15N (SM57 + R121)",
+  "preset": "Guitar Clean.shofar",
+  "model": "Dumble - John Mayer.nam",
+  "cab": "Ampeg B15N (SM57 + R121).wav",
+  "voicing": "warm (presence eased, top softened), clarity matched to Fender 65.nam",
+  "edge_gain_db": 9.8,
+  "weights": 1871,
+  "cab_taps": 192,
+  "cab_filters": 3,
+  "cab_error_db": 4.3,
+  "mults_per_sample": 1935,
+  "speaker_of": "Dumble",
+  "speaker_id": "shofar/IR pack - Vintage Warmth & Organic Vibe/Ampeg B15N (SM57 + R121).wav",
+  "level_trim_db": 0.0,
+  "level_clip": "Zack Guitar Clean.wav"
+}

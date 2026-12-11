@@ -1,0 +1,17 @@
+{
+  "name": "Matchless Clubman 35 + Double Bass (EQ)",
+  "preset": "Guitar Mid.shofar",
+  "model": "Matchless Clubman 35.nam",
+  "cab": "Double Bass (EQ).wav",
+  "voicing": "warm (presence eased, top softened)",
+  "edge_gain_db": -4.5,
+  "weights": 1871,
+  "cab_taps": 320,
+  "cab_filters": 3,
+  "cab_error_db": 6.35,
+  "mults_per_sample": 2063,
+  "speaker_of": "Matchless_Clubman_35",
+  "speaker_id": "cabs/Double Bass (EQ).wav",
+  "level_trim_db": 0.0,
+  "level_clip": "Zack Guitar Clean.wav"
+}

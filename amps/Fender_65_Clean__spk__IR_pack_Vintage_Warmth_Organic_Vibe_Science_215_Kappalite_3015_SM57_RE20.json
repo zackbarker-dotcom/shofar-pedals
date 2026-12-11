@@ -1,0 +1,17 @@
+{
+  "name": "Fender 65 Clean + Science 215 Kappalite 3015 (SM57 + RE20)",
+  "preset": "Guitar Clean.shofar",
+  "model": "Fender 65.nam",
+  "cab": "Science 215 Kappalite 3015 (SM57 + RE20).wav",
+  "voicing": "warm (presence eased, top softened)",
+  "edge_gain_db": -2.5,
+  "weights": 1871,
+  "cab_taps": 320,
+  "cab_filters": 3,
+  "cab_error_db": 0.73,
+  "mults_per_sample": 2063,
+  "speaker_of": "Fender_65_Clean",
+  "speaker_id": "shofar/IR pack - Vintage Warmth & Organic Vibe/Science 215 Kappalite 3015 (SM57 + RE20).wav",
+  "level_trim_db": 0.0,
+  "level_clip": "Zack Guitar Clean.wav"
+}

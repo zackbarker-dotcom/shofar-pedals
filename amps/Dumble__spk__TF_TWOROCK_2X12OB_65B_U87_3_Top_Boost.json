@@ -1,0 +1,17 @@
+{
+  "name": "Dumble + TF TWOROCK 2X12OB 65B U87 3 - Top Boost",
+  "preset": "Guitar Clean.shofar",
+  "model": "Dumble - John Mayer.nam",
+  "cab": "TF TWOROCK 2X12OB 65B U87 3 - Top Boost.wav",
+  "voicing": "warm (presence eased, top softened), clarity matched to Fender 65.nam",
+  "edge_gain_db": 9.8,
+  "weights": 1871,
+  "cab_taps": 320,
+  "cab_filters": 3,
+  "cab_error_db": 3.31,
+  "mults_per_sample": 2063,
+  "speaker_of": "Dumble",
+  "speaker_id": "shofar/TF TWOROCK 2X12OB 65B U87 3 - Top Boost.wav",
+  "level_trim_db": -2.36,
+  "level_clip": "Zack Guitar Clean.wav"
+}

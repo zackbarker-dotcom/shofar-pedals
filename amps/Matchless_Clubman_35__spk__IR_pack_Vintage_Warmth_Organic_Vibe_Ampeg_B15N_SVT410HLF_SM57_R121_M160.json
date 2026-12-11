@@ -1,0 +1,17 @@
+{
+  "name": "Matchless Clubman 35 + Ampeg B15N+SVT410HLF (SM57 + R121 + M",
+  "preset": "Guitar Mid.shofar",
+  "model": "Matchless Clubman 35.nam",
+  "cab": "Ampeg B15N+SVT410HLF (SM57 + R121 + M160).wav",
+  "voicing": "warm (presence eased, top softened)",
+  "edge_gain_db": -4.5,
+  "weights": 1871,
+  "cab_taps": 320,
+  "cab_filters": 3,
+  "cab_error_db": 1.33,
+  "mults_per_sample": 2063,
+  "speaker_of": "Matchless_Clubman_35",
+  "speaker_id": "shofar/IR pack - Vintage Warmth & Organic Vibe/Ampeg B15N+SVT410HLF (SM57 + R121 + M160).wav",
+  "level_trim_db": -1.97,
+  "level_clip": "Zack Guitar Clean.wav"
+}

@@ -1,0 +1,142 @@
+{
+  "format": 1,
+  "id": "Rotary_Box",
+  "name": "Rotary Box",
+  "category": "Modulation",
+  "blurb": "Leslie-style rotary: horn and drum spinning at their own speeds.",
+  "kind": "circuit",
+  "version": 1796959010,
+  "knobs": [
+    {
+      "index": 0,
+      "slot": "left",
+      "label": "Speed",
+      "default": 0.5,
+      "help": ""
+    },
+    {
+      "index": 1,
+      "slot": "mid",
+      "label": "Balance",
+      "default": 0.5,
+      "help": ""
+    },
+    {
+      "index": 2,
+      "slot": "right",
+      "label": "Horn depth",
+      "default": 0.56,
+      "help": ""
+    }
+  ],
+  "footswitch": {
+    "mode": "speed",
+    "label": "Fast",
+    "fast": 7.5,
+    "led_off": "kBeige",
+    "led_on": "kRed"
+  },
+  "footswitch_hold": null,
+  "settings": {
+    "oversample": 2,
+    "input_volts": 1,
+    "output_db": 7.9
+  },
+  "amp": null,
+  "look": {
+    "title": "Rotary Box",
+    "subtitle": "Rotary",
+    "enclosure": "#6b3e26",
+    "finish": "gloss",
+    "text_color": "#f3e6cc",
+    "font": "serif",
+    "knob_style": "vintage",
+    "knob_color": "#2a1d14",
+    "led_color": "#ff3b30",
+    "accent": "#f3e6cc",
+    "graphic": ""
+  },
+  "program": {
+    "file": "program.txt",
+    "floats": 292
+  },
+  "look_images": {
+    "background": "look/background.png",
+    "knobs": [
+      "look/knob0.png",
+      "look/knob1.png",
+      "look/knob2.png"
+    ],
+    "thumb": "look/thumb.png",
+    "layout": {
+      "units": [
+        320,
+        500
+      ],
+      "scale": 3,
+      "enclosure": {
+        "x": 16,
+        "y": 16,
+        "w": 288,
+        "h": 468,
+        "r": 22
+      },
+      "knobs": [
+        {
+          "index": 0,
+          "x": 78,
+          "y": 92,
+          "r": 25,
+          "box": 72,
+          "label": "Speed",
+          "present": true
+        },
+        {
+          "index": 1,
+          "x": 160,
+          "y": 128,
+          "r": 25,
+          "box": 72,
+          "label": "Balance",
+          "present": true
+        },
+        {
+          "index": 2,
+          "x": 242,
+          "y": 92,
+          "r": 25,
+          "box": 72,
+          "label": "Horn depth",
+          "present": true
+        }
+      ],
+      "knob_rotation": {
+        "min_deg": -135,
+        "max_deg": 135
+      },
+      "led": {
+        "x": 160,
+        "y": 352,
+        "r": 6.5,
+        "glow_r": 22,
+        "on": "#ff3b30",
+        "hold": "#7fc8ff",
+        "off": "#4d120e"
+      },
+      "footswitches": [
+        {
+          "x": 96,
+          "y": 432,
+          "r": 30,
+          "does": "press = footswitch, long press = footswitch_hold"
+        },
+        {
+          "x": 224,
+          "y": 432,
+          "r": 30,
+          "does": "bypass"
+        }
+      ]
+    }
+  }
+}

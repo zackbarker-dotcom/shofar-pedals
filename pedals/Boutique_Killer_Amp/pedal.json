@@ -1,0 +1,318 @@
+{
+  "format": 1,
+  "id": "Boutique_Killer_Amp",
+  "name": "Boutique Killer Amp",
+  "category": "",
+  "blurb": "",
+  "kind": "circuit",
+  "version": 1796945521,
+  "knobs": [
+    {
+      "index": 0,
+      "slot": "left",
+      "label": "Drive",
+      "default": 0.5,
+      "help": ""
+    },
+    {
+      "index": 1,
+      "slot": "mid",
+      "label": "Volume",
+      "default": 0.7,
+      "help": ""
+    },
+    {
+      "index": 2,
+      "slot": "right",
+      "label": "Tone",
+      "default": 0.5,
+      "help": ""
+    }
+  ],
+  "footswitch": {
+    "mode": "lift",
+    "label": "Lift",
+    "led_off": "kDimWhite",
+    "led_on": "kLightYellow"
+  },
+  "footswitch_hold": {
+    "mode": "boost",
+    "label": "Boost",
+    "boost_drive": 0.1,
+    "boost_db": 4.5,
+    "led_off": "kDimWhite",
+    "led_on": "kLightBlueColor"
+  },
+  "settings": {
+    "oversample": 2,
+    "input_volts": 1,
+    "output_db": 6
+  },
+  "amp": {
+    "pack": "Fender_65_Clean",
+    "file": "amps/Fender_65_Clean.txt",
+    "order": "after",
+    "controls": {
+      "drive": {
+        "fixed": 0.0
+      },
+      "tone": {
+        "fixed": 0.5
+      },
+      "volume": {
+        "fixed": 0.0
+      }
+    },
+    "formulas": {
+      "drive_db": "k < 0.5 ? 36k - 18 : 18k - 9",
+      "tone": "k (0 dark, 0.5 preset, 1 bright)",
+      "volume_db": "-36 + 42k",
+      "note": "when drive is on a knob, volume_db -= 0.33 * drive_db"
+    },
+    "speakers": [
+      {
+        "id": "",
+        "name": "Vibrolux Jensen P10R Alnico 10\"",
+        "pack": "Fender_65_Clean",
+        "file": "amps/Fender_65_Clean.txt",
+        "default": true
+      },
+      {
+        "id": "cabs/Ashiko Drum (EQ).wav",
+        "name": "Ashiko Drum (EQ)",
+        "pack": "Fender_65_Clean__spk__Ashiko_Drum_EQ",
+        "file": "amps/Fender_65_Clean__spk__Ashiko_Drum_EQ.txt",
+        "default": false
+      },
+      {
+        "id": "cabs/Cajon Blend.wav",
+        "name": "Cajon Blend",
+        "pack": "Fender_65_Clean__spk__Cajon_Blend",
+        "file": "amps/Fender_65_Clean__spk__Cajon_Blend.txt",
+        "default": false
+      },
+      {
+        "id": "cabs/Double Bass (EQ).wav",
+        "name": "Double Bass (EQ)",
+        "pack": "Fender_65_Clean__spk__Double_Bass_EQ",
+        "file": "amps/Fender_65_Clean__spk__Double_Bass_EQ.txt",
+        "default": false
+      },
+      {
+        "id": "cabs/Floor Tom (EQ).wav",
+        "name": "Floor Tom (EQ)",
+        "pack": "Fender_65_Clean__spk__Floor_Tom_EQ",
+        "file": "amps/Fender_65_Clean__spk__Floor_Tom_EQ.txt",
+        "default": false
+      },
+      {
+        "id": "cabs/Snare Drum (EQ).wav",
+        "name": "Snare Drum (EQ)",
+        "pack": "Fender_65_Clean__spk__Snare_Drum_EQ",
+        "file": "amps/Fender_65_Clean__spk__Snare_Drum_EQ.txt",
+        "default": false
+      },
+      {
+        "id": "cabs/Tool Box (EQ).wav",
+        "name": "Tool Box (EQ)",
+        "pack": "Fender_65_Clean__spk__Tool_Box_EQ",
+        "file": "amps/Fender_65_Clean__spk__Tool_Box_EQ.txt",
+        "default": false
+      },
+      {
+        "id": "cabs/Wall (EQ).wav",
+        "name": "Wall (EQ)",
+        "pack": "Fender_65_Clean__spk__Wall_EQ",
+        "file": "amps/Fender_65_Clean__spk__Wall_EQ.txt",
+        "default": false
+      },
+      {
+        "id": "shofar/IR pack - Vintage Warmth & Organic Vibe/Ampeg B15N (SM57 + R121).wav",
+        "name": "Ampeg B15N (SM57 + R121)",
+        "pack": "Fender_65_Clean__spk__IR_pack_Vintage_Warmth_Organic_Vibe_Ampeg_B15N_SM57_R121",
+        "file": "amps/Fender_65_Clean__spk__IR_pack_Vintage_Warmth_Organic_Vibe_Ampeg_B15N_SM57_R121.txt",
+        "default": false
+      },
+      {
+        "id": "shofar/IR pack - Vintage Warmth & Organic Vibe/Ampeg B15N+SVT410HLF (SM57 + R121 + M160).wav",
+        "name": "Ampeg B15N+SVT410HLF (SM57 + R121 + M160)",
+        "pack": "Fender_65_Clean__spk__IR_pack_Vintage_Warmth_Organic_Vibe_Ampeg_B15N_SVT410HLF_SM57_R121_M160",
+        "file": "amps/Fender_65_Clean__spk__IR_pack_Vintage_Warmth_Organic_Vibe_Ampeg_B15N_SVT410HLF_SM57_R121_M160.txt",
+        "default": false
+      },
+      {
+        "id": "shofar/IR pack - Vintage Warmth & Organic Vibe/Ampeg BT25B (SM57 + MD421).wav",
+        "name": "Ampeg BT25B (SM57 + MD421)",
+        "pack": "Fender_65_Clean__spk__IR_pack_Vintage_Warmth_Organic_Vibe_Ampeg_BT25B_SM57_MD421",
+        "file": "amps/Fender_65_Clean__spk__IR_pack_Vintage_Warmth_Organic_Vibe_Ampeg_BT25B_SM57_MD421.txt",
+        "default": false
+      },
+      {
+        "id": "shofar/IR pack - Vintage Warmth & Organic Vibe/Ampeg V9 (SM57 1 + R121 3).wav",
+        "name": "Ampeg V9 (SM57 1 + R121 3)",
+        "pack": "Fender_65_Clean__spk__IR_pack_Vintage_Warmth_Organic_Vibe_Ampeg_V9_SM57_1_R121_3",
+        "file": "amps/Fender_65_Clean__spk__IR_pack_Vintage_Warmth_Organic_Vibe_Ampeg_V9_SM57_1_R121_3.txt",
+        "default": false
+      },
+      {
+        "id": "shofar/IR pack - Vintage Warmth & Organic Vibe/Ashdown ABM BP1510 (Se4400a + BD300).wav",
+        "name": "Ashdown ABM BP1510 (Se4400a + BD300)",
+        "pack": "Fender_65_Clean__spk__IR_pack_Vintage_Warmth_Organic_Vibe_Ashdown_ABM_BP1510_Se4400a_BD300",
+        "file": "amps/Fender_65_Clean__spk__IR_pack_Vintage_Warmth_Organic_Vibe_Ashdown_ABM_BP1510_Se4400a_BD300.txt",
+        "default": false
+      },
+      {
+        "id": "shofar/IR pack - Vintage Warmth & Organic Vibe/Fender Bassman 410 (MD421 + R121).wav",
+        "name": "Fender Bassman 410 (MD421 + R121)",
+        "pack": "Fender_65_Clean__spk__IR_pack_Vintage_Warmth_Organic_Vibe_Fender_Bassman_410_MD421_R121",
+        "file": "amps/Fender_65_Clean__spk__IR_pack_Vintage_Warmth_Organic_Vibe_Fender_Bassman_410_MD421_R121.txt",
+        "default": false
+      },
+      {
+        "id": "shofar/IR pack - Vintage Warmth & Organic Vibe/Mesa Powerhouse 215 (SM57 + MD421).wav",
+        "name": "Mesa Powerhouse 215 (SM57 + MD421)",
+        "pack": "Fender_65_Clean__spk__IR_pack_Vintage_Warmth_Organic_Vibe_Mesa_Powerhouse_215_SM57_MD421",
+        "file": "amps/Fender_65_Clean__spk__IR_pack_Vintage_Warmth_Organic_Vibe_Mesa_Powerhouse_215_SM57_MD421.txt",
+        "default": false
+      },
+      {
+        "id": "shofar/IR pack - Vintage Warmth & Organic Vibe/Peavey 115BX (BD300 + D11L).wav",
+        "name": "Peavey 115BX (BD300 + D11L)",
+        "pack": "Fender_65_Clean__spk__IR_pack_Vintage_Warmth_Organic_Vibe_Peavey_115BX_BD300_D11L",
+        "file": "amps/Fender_65_Clean__spk__IR_pack_Vintage_Warmth_Organic_Vibe_Peavey_115BX_BD300_D11L.txt",
+        "default": false
+      },
+      {
+        "id": "shofar/IR pack - Vintage Warmth & Organic Vibe/Peavey 215 BW (Se4400a).wav",
+        "name": "Peavey 215 BW (Se4400a)",
+        "pack": "Fender_65_Clean__spk__IR_pack_Vintage_Warmth_Organic_Vibe_Peavey_215_BW_Se4400a",
+        "file": "amps/Fender_65_Clean__spk__IR_pack_Vintage_Warmth_Organic_Vibe_Peavey_215_BW_Se4400a.txt",
+        "default": false
+      },
+      {
+        "id": "shofar/IR pack - Vintage Warmth & Organic Vibe/Science 215 Kappalite 3015 (SM57 + RE20).wav",
+        "name": "Science 215 Kappalite 3015 (SM57 + RE20)",
+        "pack": "Fender_65_Clean__spk__IR_pack_Vintage_Warmth_Organic_Vibe_Science_215_Kappalite_3015_SM57_RE20",
+        "file": "amps/Fender_65_Clean__spk__IR_pack_Vintage_Warmth_Organic_Vibe_Science_215_Kappalite_3015_SM57_RE20.txt",
+        "default": false
+      },
+      {
+        "id": "shofar/TF TWOROCK 2X12OB 65B - 421 U5 M160 50-50.wav",
+        "name": "TF TWOROCK 2X12OB 65B - 421 U5 M160 50-50",
+        "pack": "Fender_65_Clean__spk__TF_TWOROCK_2X12OB_65B_421_U5_M160_50_50",
+        "file": "amps/Fender_65_Clean__spk__TF_TWOROCK_2X12OB_65B_421_U5_M160_50_50.txt",
+        "default": false
+      },
+      {
+        "id": "shofar/TF TWOROCK 2X12OB 65B 545 4 - Enhanced.wav",
+        "name": "TF TWOROCK 2X12OB 65B 545 4 - Enhanced",
+        "pack": "Fender_65_Clean__spk__TF_TWOROCK_2X12OB_65B_545_4_Enhanced",
+        "file": "amps/Fender_65_Clean__spk__TF_TWOROCK_2X12OB_65B_545_4_Enhanced.txt",
+        "default": false
+      },
+      {
+        "id": "shofar/TF TWOROCK 2X12OB 65B U87 3 - Top Boost.wav",
+        "name": "TF TWOROCK 2X12OB 65B U87 3 - Top Boost",
+        "pack": "Fender_65_Clean__spk__TF_TWOROCK_2X12OB_65B_U87_3_Top_Boost",
+        "file": "amps/Fender_65_Clean__spk__TF_TWOROCK_2X12OB_65B_U87_3_Top_Boost.txt",
+        "default": false
+      }
+    ]
+  },
+  "look": {
+    "title": "Boutique Killer",
+    "subtitle": "LM386 Drive",
+    "enclosure": "#e8e0cc",
+    "finish": "gloss",
+    "text_color": "#1c1a17",
+    "font": "script",
+    "knob_style": "chicken",
+    "knob_color": "#151515",
+    "led_color": "#ff3b30",
+    "accent": "#b3261e",
+    "graphic": ""
+  },
+  "program": {
+    "file": "program.txt",
+    "floats": 146
+  },
+  "look_images": {
+    "background": "look/background.png",
+    "knobs": [
+      "look/knob0.png",
+      "look/knob1.png",
+      "look/knob2.png"
+    ],
+    "thumb": "look/thumb.png",
+    "layout": {
+      "units": [
+        320,
+        500
+      ],
+      "scale": 3,
+      "enclosure": {
+        "x": 16,
+        "y": 16,
+        "w": 288,
+        "h": 468,
+        "r": 22
+      },
+      "knobs": [
+        {
+          "index": 0,
+          "x": 78,
+          "y": 92,
+          "r": 25,
+          "box": 72,
+          "label": "Drive",
+          "present": true
+        },
+        {
+          "index": 1,
+          "x": 160,
+          "y": 128,
+          "r": 25,
+          "box": 72,
+          "label": "Volume",
+          "present": true
+        },
+        {
+          "index": 2,
+          "x": 242,
+          "y": 92,
+          "r": 25,
+          "box": 72,
+          "label": "Tone",
+          "present": true
+        }
+      ],
+      "knob_rotation": {
+        "min_deg": -135,
+        "max_deg": 135
+      },
+      "led": {
+        "x": 160,
+        "y": 352,
+        "r": 6.5,
+        "glow_r": 22,
+        "on": "#ff3b30",
+        "hold": "#7fc8ff",
+        "off": "#4d120e"
+      },
+      "footswitches": [
+        {
+          "x": 96,
+          "y": 432,
+          "r": 30,
+          "does": "press = footswitch, long press = footswitch_hold"
+        },
+        {
+          "x": 224,
+          "y": 432,
+          "r": 30,
+          "does": "bypass"
+        }
+      ]
+    }
+  }
+}

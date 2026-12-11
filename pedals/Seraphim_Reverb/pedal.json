@@ -1,0 +1,149 @@
+{
+  "format": 1,
+  "id": "Seraphim_Reverb",
+  "name": "Seraphim Reverb",
+  "category": "Reverb",
+  "blurb": "Angelic cathedral reverb with shimmer.",
+  "kind": "code",
+  "version": 1796927225,
+  "knobs": [
+    {
+      "index": 0,
+      "slot": "left",
+      "label": "Size",
+      "default": 0.5,
+      "help": "Sets how big the room is, from a small chamber to a huge cathedral, and lengthens the pre-delay with it."
+    },
+    {
+      "index": 1,
+      "slot": "mid",
+      "label": "Decay",
+      "default": 0.5,
+      "help": "Sets how long the reverb tail rings out, from a short splash to a very long wash."
+    },
+    {
+      "index": 2,
+      "slot": "right",
+      "label": "Shimmer",
+      "default": 0.0,
+      "help": "Blends in the octave-up shimmer that builds inside the reverb tail; fully down is a plain reverb."
+    }
+  ],
+  "footswitch": {
+    "mode": "code",
+    "label": "Sub Oct",
+    "help": "Turns the warm octave-down voice on or off, mixed under your playing.",
+    "led_off": "kDimWhite",
+    "led_on": "kLightYellow"
+  },
+  "footswitch_hold": {
+    "mode": "code",
+    "label": "Infinite",
+    "help": "Toggles infinite mode, which pushes the decay to near-endless so the tail hangs and swells."
+  },
+  "settings": {
+    "oversample": 1,
+    "input_volts": 1,
+    "output_db": 0
+  },
+  "amp": null,
+  "look": {
+    "enclosure": "#f4efe2",
+    "text_color": "#8a6d2b",
+    "knob_color": "#8a6d2b",
+    "title": "Seraphim Reverb",
+    "subtitle": "",
+    "font": "block"
+  },
+  "code": {
+    "builtin": true,
+    "note": "Sound is built into the app; this pack carries the look and controls."
+  },
+  "wasm": {
+    "file": "pedal.wasm",
+    "abi": 1,
+    "bytes": 350546,
+    "sha256": "3cf9a75716e909bcc054b747f7f4992bf0aaa05b7df682c3afd86532a434ca94",
+    "includes_amp": false,
+    "note": "Same code and settings as the Endless build, no SIMD (wasm3). Exports pl_get_param, pl_tempo."
+  },
+  "look_images": {
+    "background": "look/background.png",
+    "knobs": [
+      "look/knob0.png",
+      "look/knob1.png",
+      "look/knob2.png"
+    ],
+    "thumb": "look/thumb.png",
+    "layout": {
+      "units": [
+        320,
+        500
+      ],
+      "scale": 3,
+      "enclosure": {
+        "x": 16,
+        "y": 16,
+        "w": 288,
+        "h": 468,
+        "r": 22
+      },
+      "knobs": [
+        {
+          "index": 0,
+          "x": 78,
+          "y": 92,
+          "r": 25,
+          "box": 72,
+          "label": "Size",
+          "present": true
+        },
+        {
+          "index": 1,
+          "x": 160,
+          "y": 128,
+          "r": 25,
+          "box": 72,
+          "label": "Decay",
+          "present": true
+        },
+        {
+          "index": 2,
+          "x": 242,
+          "y": 92,
+          "r": 25,
+          "box": 72,
+          "label": "Shimmer",
+          "present": true
+        }
+      ],
+      "knob_rotation": {
+        "min_deg": -135,
+        "max_deg": 135
+      },
+      "led": {
+        "x": 160,
+        "y": 352,
+        "r": 6.5,
+        "glow_r": 22,
+        "on": "#ff3b30",
+        "hold": "#7fc8ff",
+        "off": "#4d120e"
+      },
+      "footswitches": [
+        {
+          "x": 96,
+          "y": 432,
+          "r": 30,
+          "does": "press = footswitch, long press = footswitch_hold"
+        },
+        {
+          "x": 224,
+          "y": 432,
+          "r": 30,
+          "does": "bypass"
+        }
+      ]
+    }
+  }
+}

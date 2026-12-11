@@ -1,0 +1,17 @@
+{
+  "name": "Nembrini SLO + Cajon Blend",
+  "preset": "Guitar Clean.shofar",
+  "model": "Nembrini SLO 1.nam",
+  "cab": "Cajon Blend.wav",
+  "voicing": "warm (presence eased, top softened), clarity matched to Fender 65.nam",
+  "edge_gain_db": -27.5,
+  "weights": 1871,
+  "cab_taps": 320,
+  "cab_filters": 3,
+  "cab_error_db": 5.06,
+  "mults_per_sample": 2063,
+  "speaker_of": "Nembrini_SLO",
+  "speaker_id": "cabs/Cajon Blend.wav",
+  "level_trim_db": 0.0,
+  "level_clip": "Zack Guitar Clean.wav"
+}

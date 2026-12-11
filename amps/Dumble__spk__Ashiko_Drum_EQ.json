@@ -1,0 +1,17 @@
+{
+  "name": "Dumble + Ashiko Drum (EQ)",
+  "preset": "Guitar Clean.shofar",
+  "model": "Dumble - John Mayer.nam",
+  "cab": "Ashiko Drum (EQ).wav",
+  "voicing": "warm (presence eased, top softened), clarity matched to Fender 65.nam",
+  "edge_gain_db": 9.8,
+  "weights": 1871,
+  "cab_taps": 256,
+  "cab_filters": 3,
+  "cab_error_db": 5.72,
+  "mults_per_sample": 1999,
+  "speaker_of": "Dumble",
+  "speaker_id": "cabs/Ashiko Drum (EQ).wav",
+  "level_trim_db": -2.21,
+  "level_clip": "Zack Guitar Clean.wav"
+}

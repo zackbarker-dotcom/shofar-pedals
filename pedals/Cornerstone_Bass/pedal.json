@@ -1,0 +1,149 @@
+{
+  "format": 1,
+  "id": "Cornerstone_Bass",
+  "name": "Cornerstone Bass",
+  "category": "Compressor",
+  "blurb": "Adaptive EQ + boutique compressor, bass edition.",
+  "kind": "code",
+  "version": 1796944081,
+  "knobs": [
+    {
+      "index": 0,
+      "slot": "left",
+      "label": "Correction",
+      "default": 0.5,
+      "help": "How strongly the learned EQ correction is applied, from off to double strength."
+    },
+    {
+      "index": 1,
+      "slot": "mid",
+      "label": "Tone",
+      "default": 0.5,
+      "help": "Tilts the sound darker to the left or brighter to the right, flat in the middle."
+    },
+    {
+      "index": 2,
+      "slot": "right",
+      "label": "Profile",
+      "default": 0.0,
+      "help": "Picks the voicing and compressor setting: Jazz, P Bass or Double (upright)."
+    }
+  ],
+  "footswitch": {
+    "mode": "code",
+    "label": "Profile",
+    "help": "Steps to the next voicing (Jazz, P Bass, Double), each with its own compressor setting and saved learned EQ; during learning it cancels the learn instead.",
+    "led_off": "kDimWhite",
+    "led_on": "kLightYellow"
+  },
+  "footswitch_hold": {
+    "mode": "code",
+    "label": "Learn",
+    "help": "Starts learning: play your open E and let it ring for about two seconds to set the correction EQ; holding again while learning clears this profile's learned EQ."
+  },
+  "settings": {
+    "oversample": 1,
+    "input_volts": 1,
+    "output_db": 0
+  },
+  "amp": null,
+  "look": {
+    "enclosure": "#3b3b3b",
+    "text_color": "#e8c170",
+    "knob_color": "#111",
+    "title": "Cornerstone Bass",
+    "subtitle": "",
+    "font": "block"
+  },
+  "code": {
+    "builtin": true,
+    "note": "Sound is built into the app; this pack carries the look and controls."
+  },
+  "wasm": {
+    "file": "pedal.wasm",
+    "abi": 1,
+    "bytes": 38443,
+    "sha256": "57b0e1c67dcd4d25574c8cabba3e3f1add1837fefb140bcb2458b2ff62fb36c3",
+    "includes_amp": false,
+    "note": "Same code and settings as the Endless build, no SIMD (wasm3). Exports pl_get_param, pl_tempo."
+  },
+  "look_images": {
+    "background": "look/background.png",
+    "knobs": [
+      "look/knob0.png",
+      "look/knob1.png",
+      "look/knob2.png"
+    ],
+    "thumb": "look/thumb.png",
+    "layout": {
+      "units": [
+        320,
+        500
+      ],
+      "scale": 3,
+      "enclosure": {
+        "x": 16,
+        "y": 16,
+        "w": 288,
+        "h": 468,
+        "r": 22
+      },
+      "knobs": [
+        {
+          "index": 0,
+          "x": 78,
+          "y": 92,
+          "r": 25,
+          "box": 72,
+          "label": "Correction",
+          "present": true
+        },
+        {
+          "index": 1,
+          "x": 160,
+          "y": 128,
+          "r": 25,
+          "box": 72,
+          "label": "Tone",
+          "present": true
+        },
+        {
+          "index": 2,
+          "x": 242,
+          "y": 92,
+          "r": 25,
+          "box": 72,
+          "label": "Profile",
+          "present": true
+        }
+      ],
+      "knob_rotation": {
+        "min_deg": -135,
+        "max_deg": 135
+      },
+      "led": {
+        "x": 160,
+        "y": 352,
+        "r": 6.5,
+        "glow_r": 22,
+        "on": "#ff3b30",
+        "hold": "#7fc8ff",
+        "off": "#4d120e"
+      },
+      "footswitches": [
+        {
+          "x": 96,
+          "y": 432,
+          "r": 30,
+          "does": "press = footswitch, long press = footswitch_hold"
+        },
+        {
+          "x": 224,
+          "y": 432,
+          "r": 30,
+          "does": "bypass"
+        }
+      ]
+    }
+  }
+}

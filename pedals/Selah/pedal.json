@@ -1,0 +1,199 @@
+{
+  "format": 1,
+  "id": "Selah",
+  "name": "Selah",
+  "category": "Drive",
+  "blurb": "Tele EQ + comp into a smooth drive.",
+  "kind": "code",
+  "version": 1796927225,
+  "knobs": [
+    {
+      "index": 0,
+      "slot": "left",
+      "label": "Drive",
+      "default": 0.379,
+      "help": "Sets how hard the overdrive is pushed, from clean at zero to a more aggressive drive at full."
+    },
+    {
+      "index": 1,
+      "slot": "mid",
+      "label": "Repeats",
+      "default": 0.389,
+      "help": "Turns up the dotted-eighth delay, raising both the echo level and how many clean, undarkened repeats you hear; fully left means no delay at all."
+    },
+    {
+      "index": 2,
+      "slot": "right",
+      "label": "Reverb",
+      "default": 0.259,
+      "help": "Fully left is no reverb; turning up to noon gradually fades in a 3-second Shimmer Hall (starting very subtle), and turning past noon stretches it up to a 25-second wash."
+    }
+  ],
+  "footswitch": {
+    "mode": "code",
+    "label": "Boost",
+    "help": "Toggles a boost that adds a little more drive on top of the Drive knob and about 6 dB of volume (LED turns yellow).",
+    "led_off": "kDimWhite",
+    "led_on": "kLightYellow"
+  },
+  "footswitch_hold": {
+    "mode": "none"
+  },
+  "settings": {
+    "oversample": 1,
+    "input_volts": 1,
+    "output_db": 0
+  },
+  "amp": null,
+  "look": {
+    "enclosure": "#e9e1cf",
+    "text_color": "#3a2a1a",
+    "knob_color": "#3a2a1a",
+    "title": "Selah",
+    "subtitle": "",
+    "font": "block",
+    "art": {
+      "pattern": "rays",
+      "color": "#3a2a1a",
+      "opacity": 0.22,
+      "scale": 1,
+      "seed": 598,
+      "box": {
+        "x": 16,
+        "y": 16,
+        "w": 288,
+        "h": 468
+      }
+    },
+    "texts": [
+      {
+        "text": "HAND WIRED OVERDRIVE",
+        "x": 160,
+        "y": 474,
+        "size": 8,
+        "color": "#3a2a1a",
+        "font": "sans",
+        "weight": 700,
+        "spacing": 2.5,
+        "rotate": 0,
+        "opacity": 0.6
+      }
+    ],
+    "images": [
+      {
+        "path": "Schematics/Gemini_Generated_Image_v3vlt8v3vlt8v3vl.png",
+        "x": -86,
+        "y": -31,
+        "w": 492,
+        "h": 719,
+        "fit": "stretch",
+        "opacity": 1,
+        "rotate": 0
+      }
+    ],
+    "lines": [],
+    "knob_labels": [
+      {},
+      {},
+      {}
+    ],
+    "fs_labels": [
+      {},
+      {}
+    ],
+    "title_x": 160,
+    "title_y": 275,
+    "title_hidden": true
+  },
+  "code": {
+    "builtin": true,
+    "note": "Sound is built into the app; this pack carries the look and controls."
+  },
+  "wasm": {
+    "file": "pedal.wasm",
+    "abi": 1,
+    "bytes": 24846,
+    "sha256": "c1b815605900bb99537e21c1ded0ed39c2792ebfc9e3ff737d3f988efc1b9a9d",
+    "includes_amp": false,
+    "note": "Same code and settings as the Endless build, no SIMD (wasm3). Exports pl_get_param, pl_tempo."
+  },
+  "look_images": {
+    "background": "look/background.png",
+    "knobs": [
+      "look/knob0.png",
+      "look/knob1.png",
+      "look/knob2.png"
+    ],
+    "thumb": "look/thumb.png",
+    "layout": {
+      "units": [
+        320,
+        500
+      ],
+      "scale": 3,
+      "enclosure": {
+        "x": 16,
+        "y": 16,
+        "w": 288,
+        "h": 468,
+        "r": 22
+      },
+      "knobs": [
+        {
+          "index": 0,
+          "x": 78,
+          "y": 92,
+          "r": 25,
+          "box": 72,
+          "label": "Drive",
+          "present": true
+        },
+        {
+          "index": 1,
+          "x": 160,
+          "y": 128,
+          "r": 25,
+          "box": 72,
+          "label": "Repeats",
+          "present": true
+        },
+        {
+          "index": 2,
+          "x": 242,
+          "y": 92,
+          "r": 25,
+          "box": 72,
+          "label": "Reverb",
+          "present": true
+        }
+      ],
+      "knob_rotation": {
+        "min_deg": -135,
+        "max_deg": 135
+      },
+      "led": {
+        "x": 160,
+        "y": 352,
+        "r": 6.5,
+        "glow_r": 22,
+        "on": "#ff3b30",
+        "hold": "#7fc8ff",
+        "off": "#4d120e"
+      },
+      "footswitches": [
+        {
+          "x": 96,
+          "y": 432,
+          "r": 30,
+          "does": "press = footswitch, long press = footswitch_hold"
+        },
+        {
+          "x": 224,
+          "y": 432,
+          "r": 30,
+          "does": "bypass"
+        }
+      ]
+    }
+  }
+}

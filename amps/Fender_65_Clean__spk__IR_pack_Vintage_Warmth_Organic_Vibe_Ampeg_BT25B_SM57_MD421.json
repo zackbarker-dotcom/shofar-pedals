@@ -1,0 +1,17 @@
+{
+  "name": "Fender 65 Clean + Ampeg BT25B (SM57 + MD421)",
+  "preset": "Guitar Clean.shofar",
+  "model": "Fender 65.nam",
+  "cab": "Ampeg BT25B (SM57 + MD421).wav",
+  "voicing": "warm (presence eased, top softened)",
+  "edge_gain_db": -2.5,
+  "weights": 1871,
+  "cab_taps": 320,
+  "cab_filters": 3,
+  "cab_error_db": 2.11,
+  "mults_per_sample": 2063,
+  "speaker_of": "Fender_65_Clean",
+  "speaker_id": "shofar/IR pack - Vintage Warmth & Organic Vibe/Ampeg BT25B (SM57 + MD421).wav",
+  "level_trim_db": -3.89,
+  "level_clip": "Zack Guitar Clean.wav"
+}

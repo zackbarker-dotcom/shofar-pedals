@@ -1,0 +1,17 @@
+{
+  "name": "Fender 65 Clean + Peavey 215 BW (Se4400a)",
+  "preset": "Guitar Clean.shofar",
+  "model": "Fender 65.nam",
+  "cab": "Peavey 215 BW (Se4400a).wav",
+  "voicing": "warm (presence eased, top softened)",
+  "edge_gain_db": -2.5,
+  "weights": 1871,
+  "cab_taps": 256,
+  "cab_filters": 3,
+  "cab_error_db": 1.92,
+  "mults_per_sample": 1999,
+  "speaker_of": "Fender_65_Clean",
+  "speaker_id": "shofar/IR pack - Vintage Warmth & Organic Vibe/Peavey 215 BW (Se4400a).wav",
+  "level_trim_db": -1.41,
+  "level_clip": "Zack Guitar Clean.wav"
+}

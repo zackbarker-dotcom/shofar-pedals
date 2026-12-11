@@ -1,0 +1,13 @@
+{
+  "name": "Matchless Clubman 35",
+  "preset": "Guitar Mid.shofar",
+  "model": "Matchless Clubman 35.nam",
+  "cab": "Vibrolux Jensen P10R Alnico 10\".wav",
+  "voicing": "warm (presence eased, top softened)",
+  "edge_gain_db": -4.5,
+  "weights": 1871,
+  "cab_taps": 192,
+  "cab_filters": 3,
+  "cab_error_db": 1.14,
+  "mults_per_sample": 1935
+}

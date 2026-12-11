@@ -1,0 +1,13 @@
+{
+  "name": "Hot Rod Deluxe",
+  "preset": "Guitar Clean.shofar",
+  "model": "15 Hot Rod Deluxe - Modern Sweet Spot.nam",
+  "cab": "Vibrolux Jensen P10R Alnico 10\".wav",
+  "voicing": "warm (presence eased, top softened), clarity matched to Fender 65.nam",
+  "edge_gain_db": -7.9,
+  "weights": 1871,
+  "cab_taps": 0,
+  "cab_filters": 12,
+  "cab_error_db": 1.49,
+  "mults_per_sample": 1788
+}

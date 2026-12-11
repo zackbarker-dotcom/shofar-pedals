@@ -1,0 +1,17 @@
+{
+  "name": "Clubman SSR Lead + Tool Box (EQ)",
+  "preset": "Guitar Clean.shofar",
+  "model": "Clubman SSR Lead 2 Hi v03 b10  t12 br10 ma12.nam",
+  "cab": "Tool Box (EQ).wav",
+  "voicing": "warm (presence eased, top softened), clarity matched to Fender 65.nam",
+  "edge_gain_db": -33.8,
+  "weights": 1871,
+  "cab_taps": 320,
+  "cab_filters": 3,
+  "cab_error_db": 4.96,
+  "mults_per_sample": 2063,
+  "speaker_of": "Clubman_SSR_Lead",
+  "speaker_id": "cabs/Tool Box (EQ).wav",
+  "level_trim_db": 0.0,
+  "level_clip": "Zack Guitar Clean.wav"
+}

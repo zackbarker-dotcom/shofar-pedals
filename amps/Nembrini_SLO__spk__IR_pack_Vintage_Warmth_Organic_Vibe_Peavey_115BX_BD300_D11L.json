@@ -1,0 +1,17 @@
+{
+  "name": "Nembrini SLO + Peavey 115BX (BD300 + D11L)",
+  "preset": "Guitar Clean.shofar",
+  "model": "Nembrini SLO 1.nam",
+  "cab": "Peavey 115BX (BD300 + D11L).wav",
+  "voicing": "warm (presence eased, top softened), clarity matched to Fender 65.nam",
+  "edge_gain_db": -27.5,
+  "weights": 1871,
+  "cab_taps": 256,
+  "cab_filters": 3,
+  "cab_error_db": 4.93,
+  "mults_per_sample": 1999,
+  "speaker_of": "Nembrini_SLO",
+  "speaker_id": "shofar/IR pack - Vintage Warmth & Organic Vibe/Peavey 115BX (BD300 + D11L).wav",
+  "level_trim_db": -1.09,
+  "level_clip": "Zack Guitar Clean.wav"
+}

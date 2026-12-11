@@ -1,0 +1,13 @@
+{
+  "name": "Blues Junior",
+  "preset": "Guitar Clean.shofar",
+  "model": "Fender Blues Junior - Full Rig Edge.nam",
+  "cab": "included in the capture",
+  "voicing": "as captured",
+  "edge_gain_db": -8.3,
+  "weights": 1871,
+  "cab_taps": 0,
+  "cab_filters": 1,
+  "cab_error_db": 0.0,
+  "mults_per_sample": 1733
+}

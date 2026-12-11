@@ -1,0 +1,17 @@
+{
+  "name": "Dumble + Snare Drum (EQ)",
+  "preset": "Guitar Clean.shofar",
+  "model": "Dumble - John Mayer.nam",
+  "cab": "Snare Drum (EQ).wav",
+  "voicing": "warm (presence eased, top softened), clarity matched to Fender 65.nam",
+  "edge_gain_db": 9.8,
+  "weights": 1871,
+  "cab_taps": 192,
+  "cab_filters": 3,
+  "cab_error_db": 6.42,
+  "mults_per_sample": 1935,
+  "speaker_of": "Dumble",
+  "speaker_id": "cabs/Snare Drum (EQ).wav",
+  "level_trim_db": -1.85,
+  "level_clip": "Zack Guitar Clean.wav"
+}

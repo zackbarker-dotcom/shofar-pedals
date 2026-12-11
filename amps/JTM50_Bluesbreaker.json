@@ -1,0 +1,13 @@
+{
+  "name": "JTM50 Bluesbreaker",
+  "preset": "Guitar Clean.shofar",
+  "model": "TF JTM50 3 - Normal.nam",
+  "cab": "included in the capture",
+  "voicing": "as captured",
+  "edge_gain_db": -18.7,
+  "weights": 1871,
+  "cab_taps": 0,
+  "cab_filters": 1,
+  "cab_error_db": 0.0,
+  "mults_per_sample": 1733
+}

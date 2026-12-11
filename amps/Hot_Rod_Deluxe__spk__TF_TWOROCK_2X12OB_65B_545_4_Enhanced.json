@@ -1,0 +1,17 @@
+{
+  "name": "Hot Rod Deluxe + TF TWOROCK 2X12OB 65B 545 4 - Enhanced",
+  "preset": "Guitar Clean.shofar",
+  "model": "15 Hot Rod Deluxe - Modern Sweet Spot.nam",
+  "cab": "TF TWOROCK 2X12OB 65B 545 4 - Enhanced.wav",
+  "voicing": "warm (presence eased, top softened), clarity matched to Fender 65.nam",
+  "edge_gain_db": -7.9,
+  "weights": 1871,
+  "cab_taps": 192,
+  "cab_filters": 3,
+  "cab_error_db": 2.75,
+  "mults_per_sample": 1935,
+  "speaker_of": "Hot_Rod_Deluxe",
+  "speaker_id": "shofar/TF TWOROCK 2X12OB 65B 545 4 - Enhanced.wav",
+  "level_trim_db": -3.49,
+  "level_clip": "Zack Guitar Clean.wav"
+}

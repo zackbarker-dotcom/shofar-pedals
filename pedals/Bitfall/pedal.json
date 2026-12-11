@@ -1,0 +1,149 @@
+{
+  "format": 1,
+  "id": "Bitfall",
+  "name": "Bitfall",
+  "category": "Lo-Fi",
+  "blurb": "Blooming bitcrusher.",
+  "kind": "code",
+  "version": 1796927225,
+  "knobs": [
+    {
+      "index": 0,
+      "slot": "left",
+      "label": "Crush",
+      "default": 0.0,
+      "help": "Lowers the bit depth from clean 16-bit down to a gritty 4-bit."
+    },
+    {
+      "index": 1,
+      "slot": "mid",
+      "label": "Rate",
+      "default": 0.0,
+      "help": "Lowers the sample rate, from clean down to 16 times lower, for a buzzy, aliased sound."
+    },
+    {
+      "index": 2,
+      "slot": "right",
+      "label": "Mix",
+      "default": 0.5,
+      "help": "Blends from fully dry to fully crushed."
+    }
+  ],
+  "footswitch": {
+    "mode": "code",
+    "label": "Bloom",
+    "help": "Resets the bloom to clean; the crush then builds back up over about half a second while you play.",
+    "led_off": "kDimWhite",
+    "led_on": "kLightYellow"
+  },
+  "footswitch_hold": {
+    "mode": "code",
+    "label": "Freeze",
+    "help": "Freezes the bloom at its current level so the crush amount stops following your playing; hold again to release it."
+  },
+  "settings": {
+    "oversample": 1,
+    "input_volts": 1,
+    "output_db": 0
+  },
+  "amp": null,
+  "look": {
+    "enclosure": "#4a1f2e",
+    "text_color": "#ffd6e0",
+    "knob_color": "#111",
+    "title": "Bitfall",
+    "subtitle": "",
+    "font": "block"
+  },
+  "code": {
+    "builtin": true,
+    "note": "Sound is built into the app; this pack carries the look and controls."
+  },
+  "wasm": {
+    "file": "pedal.wasm",
+    "abi": 1,
+    "bytes": 5068,
+    "sha256": "c7be06a0db56d17400356e5eaa07816d2040ebb2363b642c4abefb402a70781d",
+    "includes_amp": false,
+    "note": "Same code and settings as the Endless build, no SIMD (wasm3). Exports pl_get_param, pl_tempo."
+  },
+  "look_images": {
+    "background": "look/background.png",
+    "knobs": [
+      "look/knob0.png",
+      "look/knob1.png",
+      "look/knob2.png"
+    ],
+    "thumb": "look/thumb.png",
+    "layout": {
+      "units": [
+        320,
+        500
+      ],
+      "scale": 3,
+      "enclosure": {
+        "x": 16,
+        "y": 16,
+        "w": 288,
+        "h": 468,
+        "r": 22
+      },
+      "knobs": [
+        {
+          "index": 0,
+          "x": 78,
+          "y": 92,
+          "r": 25,
+          "box": 72,
+          "label": "Crush",
+          "present": true
+        },
+        {
+          "index": 1,
+          "x": 160,
+          "y": 128,
+          "r": 25,
+          "box": 72,
+          "label": "Rate",
+          "present": true
+        },
+        {
+          "index": 2,
+          "x": 242,
+          "y": 92,
+          "r": 25,
+          "box": 72,
+          "label": "Mix",
+          "present": true
+        }
+      ],
+      "knob_rotation": {
+        "min_deg": -135,
+        "max_deg": 135
+      },
+      "led": {
+        "x": 160,
+        "y": 352,
+        "r": 6.5,
+        "glow_r": 22,
+        "on": "#ff3b30",
+        "hold": "#7fc8ff",
+        "off": "#4d120e"
+      },
+      "footswitches": [
+        {
+          "x": 96,
+          "y": 432,
+          "r": 30,
+          "does": "press = footswitch, long press = footswitch_hold"
+        },
+        {
+          "x": 224,
+          "y": 432,
+          "r": 30,
+          "does": "bypass"
+        }
+      ]
+    }
+  }
+}

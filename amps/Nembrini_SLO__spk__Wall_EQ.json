@@ -1,0 +1,17 @@
+{
+  "name": "Nembrini SLO + Wall (EQ)",
+  "preset": "Guitar Clean.shofar",
+  "model": "Nembrini SLO 1.nam",
+  "cab": "Wall (EQ).wav",
+  "voicing": "warm (presence eased, top softened), clarity matched to Fender 65.nam",
+  "edge_gain_db": -27.5,
+  "weights": 1871,
+  "cab_taps": 256,
+  "cab_filters": 3,
+  "cab_error_db": 6.15,
+  "mults_per_sample": 1999,
+  "speaker_of": "Nembrini_SLO",
+  "speaker_id": "cabs/Wall (EQ).wav",
+  "level_trim_db": 0.37,
+  "level_clip": "Zack Guitar Clean.wav"
+}

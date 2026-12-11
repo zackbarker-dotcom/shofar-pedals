@@ -1,0 +1,17 @@
+{
+  "name": "Fender 65 Clean + Floor Tom (EQ)",
+  "preset": "Guitar Clean.shofar",
+  "model": "Fender 65.nam",
+  "cab": "Floor Tom (EQ).wav",
+  "voicing": "warm (presence eased, top softened)",
+  "edge_gain_db": -2.5,
+  "weights": 1871,
+  "cab_taps": 320,
+  "cab_filters": 3,
+  "cab_error_db": 2.98,
+  "mults_per_sample": 2063,
+  "speaker_of": "Fender_65_Clean",
+  "speaker_id": "cabs/Floor Tom (EQ).wav",
+  "level_trim_db": -2.83,
+  "level_clip": "Zack Guitar Clean.wav"
+}

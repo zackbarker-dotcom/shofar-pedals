@@ -1,0 +1,149 @@
+{
+  "format": 1,
+  "id": "BitVerb",
+  "name": "BitVerb",
+  "category": "Reverb",
+  "blurb": "Shekinah reverb run through a bitcrusher.",
+  "kind": "code",
+  "version": 1796927225,
+  "knobs": [
+    {
+      "index": 0,
+      "slot": "left",
+      "label": "Size",
+      "default": 0.5,
+      "help": "Sets how big the room is, making the reverb longer-spaced and the pre-delay later as you turn it up."
+    },
+    {
+      "index": 1,
+      "slot": "mid",
+      "label": "Decay",
+      "default": 0.5,
+      "help": "Sets how long the reverb tail rings out, from a short splash up to a near-endless wash at the top."
+    },
+    {
+      "index": 2,
+      "slot": "right",
+      "label": "Blend",
+      "default": 0.5,
+      "help": "Mixes between the clean reverb and the bitcrushed reverb, fully crushed at the top."
+    }
+  ],
+  "footswitch": {
+    "mode": "code",
+    "label": "Crush Dry",
+    "help": "Press to toggle bitcrushing on your dry guitar signal as well as the reverb.",
+    "led_off": "kDimWhite",
+    "led_on": "kLightYellow"
+  },
+  "footswitch_hold": {
+    "mode": "code",
+    "label": "Freeze",
+    "help": "Hold to toggle freeze, which holds the current reverb as an endless pad while new playing gets its own smaller reverb on top."
+  },
+  "settings": {
+    "oversample": 1,
+    "input_volts": 1,
+    "output_db": 0
+  },
+  "amp": null,
+  "look": {
+    "enclosure": "#3a2f2a",
+    "text_color": "#f7c66b",
+    "knob_color": "#111",
+    "title": "BitVerb",
+    "subtitle": "",
+    "font": "block"
+  },
+  "code": {
+    "builtin": true,
+    "note": "Sound is built into the app; this pack carries the look and controls."
+  },
+  "wasm": {
+    "file": "pedal.wasm",
+    "abi": 1,
+    "bytes": 23168,
+    "sha256": "04e975385f9e81f14c014af83d7f8b719bcc31ffa6aab8b68d8412c8b5654b85",
+    "includes_amp": false,
+    "note": "Same code and settings as the Endless build, no SIMD (wasm3). Exports pl_get_param, pl_tempo."
+  },
+  "look_images": {
+    "background": "look/background.png",
+    "knobs": [
+      "look/knob0.png",
+      "look/knob1.png",
+      "look/knob2.png"
+    ],
+    "thumb": "look/thumb.png",
+    "layout": {
+      "units": [
+        320,
+        500
+      ],
+      "scale": 3,
+      "enclosure": {
+        "x": 16,
+        "y": 16,
+        "w": 288,
+        "h": 468,
+        "r": 22
+      },
+      "knobs": [
+        {
+          "index": 0,
+          "x": 78,
+          "y": 92,
+          "r": 25,
+          "box": 72,
+          "label": "Size",
+          "present": true
+        },
+        {
+          "index": 1,
+          "x": 160,
+          "y": 128,
+          "r": 25,
+          "box": 72,
+          "label": "Decay",
+          "present": true
+        },
+        {
+          "index": 2,
+          "x": 242,
+          "y": 92,
+          "r": 25,
+          "box": 72,
+          "label": "Blend",
+          "present": true
+        }
+      ],
+      "knob_rotation": {
+        "min_deg": -135,
+        "max_deg": 135
+      },
+      "led": {
+        "x": 160,
+        "y": 352,
+        "r": 6.5,
+        "glow_r": 22,
+        "on": "#ff3b30",
+        "hold": "#7fc8ff",
+        "off": "#4d120e"
+      },
+      "footswitches": [
+        {
+          "x": 96,
+          "y": 432,
+          "r": 30,
+          "does": "press = footswitch, long press = footswitch_hold"
+        },
+        {
+          "x": 224,
+          "y": 432,
+          "r": 30,
+          "does": "bypass"
+        }
+      ]
+    }
+  }
+}

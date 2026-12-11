@@ -1,0 +1,17 @@
+{
+  "name": "Matchless Clubman 35 + Snare Drum (EQ)",
+  "preset": "Guitar Mid.shofar",
+  "model": "Matchless Clubman 35.nam",
+  "cab": "Snare Drum (EQ).wav",
+  "voicing": "warm (presence eased, top softened)",
+  "edge_gain_db": -4.5,
+  "weights": 1871,
+  "cab_taps": 320,
+  "cab_filters": 3,
+  "cab_error_db": 3.74,
+  "mults_per_sample": 2063,
+  "speaker_of": "Matchless_Clubman_35",
+  "speaker_id": "cabs/Snare Drum (EQ).wav",
+  "level_trim_db": -2.35,
+  "level_clip": "Zack Guitar Clean.wav"
+}

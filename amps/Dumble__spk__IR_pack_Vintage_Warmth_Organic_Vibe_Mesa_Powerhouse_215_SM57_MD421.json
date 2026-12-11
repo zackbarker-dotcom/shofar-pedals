@@ -1,0 +1,17 @@
+{
+  "name": "Dumble + Mesa Powerhouse 215 (SM57 + MD421)",
+  "preset": "Guitar Clean.shofar",
+  "model": "Dumble - John Mayer.nam",
+  "cab": "Mesa Powerhouse 215 (SM57 + MD421).wav",
+  "voicing": "warm (presence eased, top softened), clarity matched to Fender 65.nam",
+  "edge_gain_db": 9.8,
+  "weights": 1871,
+  "cab_taps": 192,
+  "cab_filters": 3,
+  "cab_error_db": 4.64,
+  "mults_per_sample": 1935,
+  "speaker_of": "Dumble",
+  "speaker_id": "shofar/IR pack - Vintage Warmth & Organic Vibe/Mesa Powerhouse 215 (SM57 + MD421).wav",
+  "level_trim_db": -0.4,
+  "level_clip": "Zack Guitar Clean.wav"
+}

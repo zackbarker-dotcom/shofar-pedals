@@ -1,0 +1,13 @@
+{
+  "name": "Fender 65 Clean",
+  "preset": "Guitar Clean.shofar",
+  "model": "Fender 65.nam",
+  "cab": "Vibrolux Jensen P10R Alnico 10\".wav",
+  "voicing": "warm (presence eased, top softened)",
+  "edge_gain_db": -2.5,
+  "weights": 1871,
+  "cab_taps": 0,
+  "cab_filters": 12,
+  "cab_error_db": 1.49,
+  "mults_per_sample": 1788
+}

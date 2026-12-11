@@ -1,0 +1,17 @@
+{
+  "name": "Hot Rod Deluxe + Ashiko Drum (EQ)",
+  "preset": "Guitar Clean.shofar",
+  "model": "15 Hot Rod Deluxe - Modern Sweet Spot.nam",
+  "cab": "Ashiko Drum (EQ).wav",
+  "voicing": "warm (presence eased, top softened), clarity matched to Fender 65.nam",
+  "edge_gain_db": -7.9,
+  "weights": 1871,
+  "cab_taps": 256,
+  "cab_filters": 3,
+  "cab_error_db": 5.06,
+  "mults_per_sample": 1999,
+  "speaker_of": "Hot_Rod_Deluxe",
+  "speaker_id": "cabs/Ashiko Drum (EQ).wav",
+  "level_trim_db": -2.86,
+  "level_clip": "Zack Guitar Clean.wav"
+}

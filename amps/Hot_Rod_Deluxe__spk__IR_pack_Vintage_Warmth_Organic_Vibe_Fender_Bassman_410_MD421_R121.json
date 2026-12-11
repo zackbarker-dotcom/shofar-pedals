@@ -1,0 +1,17 @@
+{
+  "name": "Hot Rod Deluxe + Fender Bassman 410 (MD421 + R121)",
+  "preset": "Guitar Clean.shofar",
+  "model": "15 Hot Rod Deluxe - Modern Sweet Spot.nam",
+  "cab": "Fender Bassman 410 (MD421 + R121).wav",
+  "voicing": "warm (presence eased, top softened), clarity matched to Fender 65.nam",
+  "edge_gain_db": -7.9,
+  "weights": 1871,
+  "cab_taps": 320,
+  "cab_filters": 3,
+  "cab_error_db": 2.1,
+  "mults_per_sample": 2063,
+  "speaker_of": "Hot_Rod_Deluxe",
+  "speaker_id": "shofar/IR pack - Vintage Warmth & Organic Vibe/Fender Bassman 410 (MD421 + R121).wav",
+  "level_trim_db": -2.53,
+  "level_clip": "Zack Guitar Clean.wav"
+}

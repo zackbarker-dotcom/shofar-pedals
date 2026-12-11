@@ -1,0 +1,13 @@
+{
+  "name": "Vox AC30",
+  "preset": "Guitar Clean.shofar",
+  "model": "TF AC30 G12M 5 - NORMAL.nam",
+  "cab": "included in the capture",
+  "voicing": "as captured",
+  "edge_gain_db": -27.8,
+  "weights": 1871,
+  "cab_taps": 0,
+  "cab_filters": 1,
+  "cab_error_db": 0.0,
+  "mults_per_sample": 1733
+}

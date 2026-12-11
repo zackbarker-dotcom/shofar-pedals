@@ -1,0 +1,148 @@
+{
+  "format": 1,
+  "id": "Synth_Fuzz",
+  "name": "Synth Fuzz",
+  "category": "Octave",
+  "blurb": "Octave-down square fuzz into an envelope filter: monophonic synth sounds.",
+  "kind": "circuit",
+  "version": 1796959010,
+  "knobs": [
+    {
+      "index": 0,
+      "slot": "left",
+      "label": "Sub",
+      "default": 0.67,
+      "help": ""
+    },
+    {
+      "index": 1,
+      "slot": "mid",
+      "label": "Volume",
+      "default": 0.6,
+      "help": ""
+    },
+    {
+      "index": 2,
+      "slot": "right",
+      "label": "Filter",
+      "default": 0.4,
+      "help": ""
+    }
+  ],
+  "footswitch": {
+    "mode": "lift",
+    "label": "Lift",
+    "led_off": "kDimWhite",
+    "led_on": "kLightYellow"
+  },
+  "footswitch_hold": {
+    "mode": "boost",
+    "label": "Boost",
+    "boost_drive": 0,
+    "boost_db": 4.5,
+    "led_off": "kDimWhite",
+    "led_on": "kLightBlueColor"
+  },
+  "settings": {
+    "oversample": 2,
+    "input_volts": 1,
+    "output_db": -8.8
+  },
+  "amp": null,
+  "look": {
+    "title": "Synth Fuzz",
+    "subtitle": "Octave Synth",
+    "enclosure": "#0f2a2e",
+    "finish": "matte",
+    "text_color": "#5ef2d6",
+    "font": "mono",
+    "knob_style": "speed",
+    "knob_color": "#1a1a1a",
+    "led_color": "#5ef2d6",
+    "accent": "#5ef2d6",
+    "graphic": ""
+  },
+  "program": {
+    "file": "program.txt",
+    "floats": 224
+  },
+  "look_images": {
+    "background": "look/background.png",
+    "knobs": [
+      "look/knob0.png",
+      "look/knob1.png",
+      "look/knob2.png"
+    ],
+    "thumb": "look/thumb.png",
+    "layout": {
+      "units": [
+        320,
+        500
+      ],
+      "scale": 3,
+      "enclosure": {
+        "x": 16,
+        "y": 16,
+        "w": 288,
+        "h": 468,
+        "r": 22
+      },
+      "knobs": [
+        {
+          "index": 0,
+          "x": 78,
+          "y": 92,
+          "r": 25,
+          "box": 72,
+          "label": "Sub",
+          "present": true
+        },
+        {
+          "index": 1,
+          "x": 160,
+          "y": 128,
+          "r": 25,
+          "box": 72,
+          "label": "Volume",
+          "present": true
+        },
+        {
+          "index": 2,
+          "x": 242,
+          "y": 92,
+          "r": 25,
+          "box": 72,
+          "label": "Filter",
+          "present": true
+        }
+      ],
+      "knob_rotation": {
+        "min_deg": -135,
+        "max_deg": 135
+      },
+      "led": {
+        "x": 160,
+        "y": 352,
+        "r": 6.5,
+        "glow_r": 22,
+        "on": "#5ef2d6",
+        "hold": "#7fc8ff",
+        "off": "#1c4940"
+      },
+      "footswitches": [
+        {
+          "x": 96,
+          "y": 432,
+          "r": 30,
+          "does": "press = footswitch, long press = footswitch_hold"
+        },
+        {
+          "x": 224,
+          "y": 432,
+          "r": 30,
+          "does": "bypass"
+        }
+      ]
+    }
+  }
+}
