@@ -1,0 +1,14 @@
+{
+  "name": "Two-Rock 2x12 (421 + M160)",
+  "kind": "speaker only",
+  "cab": "Two-Rock 2x12 (421 + M160).wav",
+  "voicing": "as recorded",
+  "cab_taps": 192,
+  "cab_filters": 3,
+  "cab_error_db": 2.66,
+  "mults_per_sample": 207,
+  "level_trim_db": 14.72,
+  "speaker_of": "Zack_Custom_Amp",
+  "speaker_id": "shofar/TF TWOROCK 2X12OB 65B - 421 U5 M160 50-50.wav",
+  "level_method": "loudness, 4 clips"
+}

@@ -6,7 +6,7 @@
   "blurb": "A simple fix-the-room EQ for live bass: kills the boomy note, keeps the warmth and softens the harsh top.",
   "pitch": "Three fixed bands, each tuned for a boomy room: a narrow cut at about 77 Hz removes the room's resonant note, a gentle 200 Hz bump keeps the body, and a shelf above 3.3 kHz rolls off string noise and harshness. Each knob fades its correction in from flat, so it's quick to dial in at soundcheck.",
   "kind": "code",
-  "version": 1797013397,
+  "version": 1797265625,
   "knobs": [
     {
       "index": 0,

@@ -6,7 +6,7 @@
   "blurb": "A Matchless Clubman: chimey, harmonically rich breakup with plenty of sparkle up top.",
   "pitch": "Your Matchless Clubman 35 capture, set up the way your Guitar Mid preset has it, with the presence eased so the chime never stings. Rich harmonics and a lively top end make chords shimmer and single notes ring. The speaker is separate and swappable, with Lift and Boost on the footswitch.",
   "kind": "circuit",
-  "version": 1797013386,
+  "version": 1797265619,
   "knobs": [
     {
       "index": 0,
@@ -93,6 +93,27 @@
         "default": false
       },
       {
+        "id": "cabs/Cannabis Rex (KSM32 3in).wav",
+        "name": "Cannabis Rex (KSM32 3in)",
+        "pack": "Matchless_Clubman_35__spk__Cannabis_Rex_KSM32_3in",
+        "file": "amps/Matchless_Clubman_35__spk__Cannabis_Rex_KSM32_3in.txt",
+        "default": false
+      },
+      {
+        "id": "cabs/Creamback 2x12 (SM57 edge 45).wav",
+        "name": "Creamback 2x12 (SM57 edge 45)",
+        "pack": "Matchless_Clubman_35__spk__Creamback_2x12_SM57_edge_45",
+        "file": "amps/Matchless_Clubman_35__spk__Creamback_2x12_SM57_edge_45.txt",
+        "default": false
+      },
+      {
+        "id": "cabs/Creamback 2x12 (SM57 mid 45).wav",
+        "name": "Creamback 2x12 (SM57 mid 45)",
+        "pack": "Matchless_Clubman_35__spk__Creamback_2x12_SM57_mid_45",
+        "file": "amps/Matchless_Clubman_35__spk__Creamback_2x12_SM57_mid_45.txt",
+        "default": false
+      },
+      {
         "id": "cabs/Double Bass (EQ).wav",
         "name": "Double Bass (EQ)",
         "pack": "Matchless_Clubman_35__spk__Double_Bass_EQ",
@@ -114,6 +135,20 @@
         "default": false
       },
       {
+        "id": "cabs/G12-65 Heritage (M160).wav",
+        "name": "G12-65 Heritage (M160)",
+        "pack": "Matchless_Clubman_35__spk__G12_65_Heritage_M160",
+        "file": "amps/Matchless_Clubman_35__spk__G12_65_Heritage_M160.txt",
+        "default": false
+      },
+      {
+        "id": "cabs/G12-65 Heritage (MD421).wav",
+        "name": "G12-65 Heritage (MD421)",
+        "pack": "Matchless_Clubman_35__spk__G12_65_Heritage_MD421",
+        "file": "amps/Matchless_Clubman_35__spk__G12_65_Heritage_MD421.txt",
+        "default": false
+      },
+      {
         "id": "cabs/Snare Drum (EQ).wav",
         "name": "Snare Drum (EQ)",
         "pack": "Matchless_Clubman_35__spk__Snare_Drum_EQ",
@@ -125,6 +160,13 @@
         "name": "Tool Box (EQ)",
         "pack": "Matchless_Clubman_35__spk__Tool_Box_EQ",
         "file": "amps/Matchless_Clubman_35__spk__Tool_Box_EQ.txt",
+        "default": false
+      },
+      {
+        "id": "cabs/Two-Rock + Creamback Blend.wav",
+        "name": "Two-Rock + Creamback Blend",
+        "pack": "Matchless_Clubman_35__spk__Two_Rock_Creamback_Blend",
+        "file": "amps/Matchless_Clubman_35__spk__Two_Rock_Creamback_Blend.txt",
         "default": false
       },
       {

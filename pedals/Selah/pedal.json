@@ -3,39 +3,39 @@
   "id": "Selah",
   "name": "Selah",
   "category": "Drive",
-  "blurb": "My always-on worship pedal: Tele-voiced compression into a smooth drive, a dotted-eighth delay and a big hall. Plug in and you're ready for Sunday.",
-  "pitch": "Selah is a whole worship rig on one pedal: a Telecaster-tuned compressor and soft saturation, a three-band smooth overdrive that cleans up when you play softly, a tempo-synced dotted-eighth delay with clear, full-range repeats, and a hall reverb. Half the output is your clean, compressed guitar with a little sparkle on top, so the pick attack stays clear while the drive and ambience fill out behind it. The Reverb knob fades the hall in up to noon, then stretches it from 3 seconds to a 25-second wash, and the footswitch adds a boost for leads.",
+  "blurb": "My always-on worship pedal: Tele-voiced compression into a smooth, touch-sensitive drive, a dotted-eighth delay and a big hall. Noon is my everyday sound; turn up for more gain.",
+  "pitch": "Selah is a whole worship rig on one pedal: a Telecaster-tuned compressor and soft saturation, a three-band smooth overdrive, a tempo-synced dotted-eighth delay with clear, full-range repeats, and a hall reverb. Half the output is your clean, compressed guitar with a little sparkle on top, so the pick attack stays clear while the drive and ambience fill out behind it. The drive is voiced smooth rather than fizzy and follows your hands: play softly and it cleans up, dig in and it breaks up. Noon is a gentle edge into the amp, with more gain and sustain above. The Reverb knob fades the hall in up to noon, then stretches it from 3 seconds to a 25-second wash, and the footswitch adds a boost for leads.",
   "kind": "code",
-  "version": 1797013387,
+  "version": 1797265621,
   "knobs": [
     {
       "index": 0,
       "slot": "left",
       "label": "Drive",
-      "default": 0.379,
-      "help": "Sets how hard the overdrive is pushed, from clean at zero to a more aggressive drive at full."
+      "default": 0.44,
+      "help": "Halfway between 11 and noon is the everyday setting: smooth drive that cleans up when you play softly. Turn up for more gain and sustain, down toward clean."
     },
     {
       "index": 1,
       "slot": "mid",
       "label": "Repeats",
-      "default": 0.389,
+      "default": 0.18,
       "help": "Turns up the dotted-eighth delay, raising both the echo level and how many clean, undarkened repeats you hear; fully left means no delay at all."
     },
     {
       "index": 2,
       "slot": "right",
       "label": "Reverb",
-      "default": 0.259,
+      "default": 0.55,
       "help": "Fully left is no reverb; turning up to noon gradually fades in a 3-second Shimmer Hall (starting very subtle), and turning past noon stretches it up to a 25-second wash."
     }
   ],
   "footswitch": {
     "mode": "code",
     "label": "Boost",
-    "help": "Toggles a boost that adds a little more drive on top of the Drive knob and about 6 dB of volume (LED turns yellow).",
-    "led_off": "kDimWhite",
-    "led_on": "kLightYellow"
+    "help": "Toggles the chorus boost: a gritty, saturated drive at a little more volume (LED turns red; blue when off).",
+    "led_off": "kBlue",
+    "led_on": "kRed"
   },
   "footswitch_hold": {
     "mode": "none"
@@ -43,7 +43,7 @@
   "settings": {
     "oversample": 1,
     "input_volts": 1,
-    "output_db": 0
+    "output_db": -5.72
   },
   "amp": null,
   "look": {
@@ -113,8 +113,8 @@
   "wasm": {
     "file": "pedal.wasm",
     "abi": 1,
-    "bytes": 24846,
-    "sha256": "c1b815605900bb99537e21c1ded0ed39c2792ebfc9e3ff737d3f988efc1b9a9d",
+    "bytes": 25392,
+    "sha256": "8859bdbcf9d9e78ec8f8f30844af97d123902d8fab934a7d5b65654e26f01b90",
     "includes_amp": false,
     "note": "Same code and settings as the Endless build. See Round 8 HANDOFF for the exports."
   },

@@ -6,7 +6,7 @@
   "blurb": "A delay where every repeat gets wrecked in a different way: crushed, reversed and pitched up an octave, then pulled into a dark, degrading analog loop.",
   "pitch": "Three different repeats come from your clean signal: a starved, bit-crushed analog echo, a reversed slice and an octave-up voice, set to a triplet against your tapped beat. They all feed an 8192-stage bucket-brigade loop that gets darker, noisier and more smeared on every pass, so the repeats collapse together. Your dry signal never goes through the wreckage, so your playing stays clean on top. Time, Mix and Gravity (the regen) are all you need, and the footswitch is tap tempo.",
   "kind": "circuit",
-  "version": 1797013385,
+  "version": 1797265618,
   "knobs": [
     {
       "index": 0,

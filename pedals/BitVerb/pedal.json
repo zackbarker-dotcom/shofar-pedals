@@ -6,7 +6,7 @@
   "blurb": "A big, lush stereo reverb with a bitcrusher on its tail: lo-fi grit in the wash while your guitar stays clean.",
   "pitch": "BitVerb runs a wide hall reverb's tail through a bitcrusher that wakes up when you play and fades back to clean a second or two after you stop, so the texture moves with you. The Blend knob goes from pure reverb to fully crushed, the footswitch can crush your dry signal too, and holding it freezes the reverb into an endless pad you can play over.",
   "kind": "code",
-  "version": 1797013450,
+  "version": 1797265624,
   "knobs": [
     {
       "index": 0,

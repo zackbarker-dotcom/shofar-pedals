@@ -1,0 +1,14 @@
+{
+  "name": "Ashiko Drum (EQ)",
+  "kind": "speaker only",
+  "cab": "Ashiko Drum (EQ).wav",
+  "voicing": "as recorded",
+  "cab_taps": 320,
+  "cab_filters": 3,
+  "cab_error_db": 3.46,
+  "mults_per_sample": 335,
+  "speaker_of": "Zack_Custom_Amp",
+  "speaker_id": "cabs/Ashiko Drum (EQ).wav",
+  "level_trim_db": 15.85,
+  "level_method": "loudness, 4 clips"
+}

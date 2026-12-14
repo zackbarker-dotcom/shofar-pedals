@@ -1,0 +1,14 @@
+{
+  "name": "TF TWOROCK 2X12OB 65B U87 3 - Top Boost",
+  "kind": "speaker only",
+  "cab": "TF TWOROCK 2X12OB 65B U87 3 - Top Boost.wav",
+  "voicing": "as recorded",
+  "cab_taps": 192,
+  "cab_filters": 3,
+  "cab_error_db": 2.76,
+  "mults_per_sample": 207,
+  "speaker_of": "Zack_Custom_Amp",
+  "speaker_id": "shofar/TF TWOROCK 2X12OB 65B U87 3 - Top Boost.wav",
+  "level_trim_db": 14.61,
+  "level_method": "loudness, 4 clips"
+}

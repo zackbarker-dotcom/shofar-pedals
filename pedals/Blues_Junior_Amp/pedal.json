@@ -6,7 +6,7 @@
   "blurb": "My actual Blues Junior, captured at my edge-of-breakup settings, speaker and mic included. Warm, a little gritty, with that upper-mid bite.",
   "pitch": "Not a generic model: this is your own amp, captured through its own speaker and mic at the settings you actually use. The capture is very close to the real amp, so it plays and cleans up like the amp in the room. Drive at noon is your edge-of-breakup setting, Lift thickens what goes in, and holding the switch gives a lead push.",
   "kind": "circuit",
-  "version": 1797013382,
+  "version": 1797265609,
   "knobs": [
     {
       "index": 0,
@@ -81,7 +81,55 @@
     "text_color": "#e7e2d6",
     "accent": "#c0c0c0",
     "font": "script",
-    "knob_color": "#151515"
+    "knob_color": "#151515",
+    "art": {
+      "pattern": "stars",
+      "color": "#c0c0c0",
+      "opacity": 0.22,
+      "scale": 1,
+      "seed": 353,
+      "box": {
+        "x": 16,
+        "y": 16,
+        "w": 288,
+        "h": 468
+      }
+    },
+    "texts": [
+      {
+        "text": "PEDAL LAB",
+        "x": 160,
+        "y": 474,
+        "size": 8,
+        "color": "#e7e2d6",
+        "font": "sans",
+        "weight": 700,
+        "spacing": 2.5,
+        "rotate": 0,
+        "opacity": 0.6
+      }
+    ],
+    "images": [],
+    "lines": [
+      {
+        "x1": 60,
+        "y1": 302,
+        "x2": 260,
+        "y2": 302,
+        "color": "#c0c0c0",
+        "width": 2,
+        "opacity": 0.7
+      }
+    ],
+    "knob_labels": [
+      {},
+      {},
+      {}
+    ],
+    "fs_labels": [
+      {},
+      {}
+    ]
   },
   "program": {
     "file": "program.txt",

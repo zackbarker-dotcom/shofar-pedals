@@ -6,13 +6,13 @@
   "blurb": "Sinai, my own amp, shrunk to fit on the Endless. Same sweet edge-of-breakup sound, and Selah in front pushes it further.",
   "pitch": "A high-accuracy neural capture of the Sinai circuit at its sweet spot, taken before the speaker so you can still choose the cab. With Drive at noon it is the captured sound; turn down to clean up, up for more breakup. It runs on the Endless with room left for a drive pedal in front, and defaults to Eden, Sinai's own speaker blend.",
   "kind": "circuit",
-  "version": 1797013384,
+  "version": 1797265616,
   "knobs": [
     {
       "index": 0,
       "slot": "left",
       "label": "Drive",
-      "default": 0.5,
+      "default": 0.45,
       "help": ""
     },
     {
@@ -72,6 +72,20 @@
         "default": true
       },
       {
+        "id": "cabs/Ashiko Drum (EQ).wav",
+        "name": "Ashiko Drum (EQ)",
+        "pack": "Custom_Amp_Capture__spk__Ashiko_Drum_EQ",
+        "file": "amps/Custom_Amp_Capture__spk__Ashiko_Drum_EQ.txt",
+        "default": false
+      },
+      {
+        "id": "cabs/Cajon Blend.wav",
+        "name": "Cajon Blend",
+        "pack": "Custom_Amp_Capture__spk__Cajon_Blend",
+        "file": "amps/Custom_Amp_Capture__spk__Cajon_Blend.txt",
+        "default": false
+      },
+      {
         "id": "cabs/Cannabis Rex (KSM32 3in).wav",
         "name": "Cannabis Rex (KSM32 3in)",
         "pack": "Custom_Amp_Capture__spk__Cannabis_Rex_KSM32_3in",
@@ -93,6 +107,20 @@
         "default": false
       },
       {
+        "id": "cabs/Double Bass (EQ).wav",
+        "name": "Double Bass (EQ)",
+        "pack": "Custom_Amp_Capture__spk__Double_Bass_EQ",
+        "file": "amps/Custom_Amp_Capture__spk__Double_Bass_EQ.txt",
+        "default": false
+      },
+      {
+        "id": "cabs/Floor Tom (EQ).wav",
+        "name": "Floor Tom (EQ)",
+        "pack": "Custom_Amp_Capture__spk__Floor_Tom_EQ",
+        "file": "amps/Custom_Amp_Capture__spk__Floor_Tom_EQ.txt",
+        "default": false
+      },
+      {
         "id": "cabs/G12-65 Heritage (M160).wav",
         "name": "G12-65 Heritage (M160)",
         "pack": "Custom_Amp_Capture__spk__G12_65_Heritage_M160",
@@ -107,10 +135,101 @@
         "default": false
       },
       {
+        "id": "cabs/Snare Drum (EQ).wav",
+        "name": "Snare Drum (EQ)",
+        "pack": "Custom_Amp_Capture__spk__Snare_Drum_EQ",
+        "file": "amps/Custom_Amp_Capture__spk__Snare_Drum_EQ.txt",
+        "default": false
+      },
+      {
+        "id": "cabs/Tool Box (EQ).wav",
+        "name": "Tool Box (EQ)",
+        "pack": "Custom_Amp_Capture__spk__Tool_Box_EQ",
+        "file": "amps/Custom_Amp_Capture__spk__Tool_Box_EQ.txt",
+        "default": false
+      },
+      {
         "id": "cabs/Two-Rock + Creamback Blend.wav",
         "name": "Two-Rock + Creamback Blend",
         "pack": "Custom_Amp_Capture__spk__Two_Rock_Creamback_Blend",
         "file": "amps/Custom_Amp_Capture__spk__Two_Rock_Creamback_Blend.txt",
+        "default": false
+      },
+      {
+        "id": "cabs/Wall (EQ).wav",
+        "name": "Wall (EQ)",
+        "pack": "Custom_Amp_Capture__spk__Wall_EQ",
+        "file": "amps/Custom_Amp_Capture__spk__Wall_EQ.txt",
+        "default": false
+      },
+      {
+        "id": "shofar/IR pack - Vintage Warmth & Organic Vibe/Ampeg B15N (SM57 + R121).wav",
+        "name": "Ampeg B15N (SM57 + R121)",
+        "pack": "Custom_Amp_Capture__spk__IR_pack_Vintage_Warmth_Organic_Vibe_Ampeg_B15N_SM57_R121",
+        "file": "amps/Custom_Amp_Capture__spk__IR_pack_Vintage_Warmth_Organic_Vibe_Ampeg_B15N_SM57_R121.txt",
+        "default": false
+      },
+      {
+        "id": "shofar/IR pack - Vintage Warmth & Organic Vibe/Ampeg B15N+SVT410HLF (SM57 + R121 + M160).wav",
+        "name": "Ampeg B15N+SVT410HLF (SM57 + R121 + M160)",
+        "pack": "Custom_Amp_Capture__spk__IR_pack_Vintage_Warmth_Organic_Vibe_Ampeg_B15N_SVT410HLF_SM57_R121_M160",
+        "file": "amps/Custom_Amp_Capture__spk__IR_pack_Vintage_Warmth_Organic_Vibe_Ampeg_B15N_SVT410HLF_SM57_R121_M160.txt",
+        "default": false
+      },
+      {
+        "id": "shofar/IR pack - Vintage Warmth & Organic Vibe/Ampeg BT25B (SM57 + MD421).wav",
+        "name": "Ampeg BT25B (SM57 + MD421)",
+        "pack": "Custom_Amp_Capture__spk__IR_pack_Vintage_Warmth_Organic_Vibe_Ampeg_BT25B_SM57_MD421",
+        "file": "amps/Custom_Amp_Capture__spk__IR_pack_Vintage_Warmth_Organic_Vibe_Ampeg_BT25B_SM57_MD421.txt",
+        "default": false
+      },
+      {
+        "id": "shofar/IR pack - Vintage Warmth & Organic Vibe/Ampeg V9 (SM57 1 + R121 3).wav",
+        "name": "Ampeg V9 (SM57 1 + R121 3)",
+        "pack": "Custom_Amp_Capture__spk__IR_pack_Vintage_Warmth_Organic_Vibe_Ampeg_V9_SM57_1_R121_3",
+        "file": "amps/Custom_Amp_Capture__spk__IR_pack_Vintage_Warmth_Organic_Vibe_Ampeg_V9_SM57_1_R121_3.txt",
+        "default": false
+      },
+      {
+        "id": "shofar/IR pack - Vintage Warmth & Organic Vibe/Ashdown ABM BP1510 (Se4400a + BD300).wav",
+        "name": "Ashdown ABM BP1510 (Se4400a + BD300)",
+        "pack": "Custom_Amp_Capture__spk__IR_pack_Vintage_Warmth_Organic_Vibe_Ashdown_ABM_BP1510_Se4400a_BD300",
+        "file": "amps/Custom_Amp_Capture__spk__IR_pack_Vintage_Warmth_Organic_Vibe_Ashdown_ABM_BP1510_Se4400a_BD300.txt",
+        "default": false
+      },
+      {
+        "id": "shofar/IR pack - Vintage Warmth & Organic Vibe/Fender Bassman 410 (MD421 + R121).wav",
+        "name": "Fender Bassman 410 (MD421 + R121)",
+        "pack": "Custom_Amp_Capture__spk__IR_pack_Vintage_Warmth_Organic_Vibe_Fender_Bassman_410_MD421_R121",
+        "file": "amps/Custom_Amp_Capture__spk__IR_pack_Vintage_Warmth_Organic_Vibe_Fender_Bassman_410_MD421_R121.txt",
+        "default": false
+      },
+      {
+        "id": "shofar/IR pack - Vintage Warmth & Organic Vibe/Mesa Powerhouse 215 (SM57 + MD421).wav",
+        "name": "Mesa Powerhouse 215 (SM57 + MD421)",
+        "pack": "Custom_Amp_Capture__spk__IR_pack_Vintage_Warmth_Organic_Vibe_Mesa_Powerhouse_215_SM57_MD421",
+        "file": "amps/Custom_Amp_Capture__spk__IR_pack_Vintage_Warmth_Organic_Vibe_Mesa_Powerhouse_215_SM57_MD421.txt",
+        "default": false
+      },
+      {
+        "id": "shofar/IR pack - Vintage Warmth & Organic Vibe/Peavey 115BX (BD300 + D11L).wav",
+        "name": "Peavey 115BX (BD300 + D11L)",
+        "pack": "Custom_Amp_Capture__spk__IR_pack_Vintage_Warmth_Organic_Vibe_Peavey_115BX_BD300_D11L",
+        "file": "amps/Custom_Amp_Capture__spk__IR_pack_Vintage_Warmth_Organic_Vibe_Peavey_115BX_BD300_D11L.txt",
+        "default": false
+      },
+      {
+        "id": "shofar/IR pack - Vintage Warmth & Organic Vibe/Peavey 215 BW (Se4400a).wav",
+        "name": "Peavey 215 BW (Se4400a)",
+        "pack": "Custom_Amp_Capture__spk__IR_pack_Vintage_Warmth_Organic_Vibe_Peavey_215_BW_Se4400a",
+        "file": "amps/Custom_Amp_Capture__spk__IR_pack_Vintage_Warmth_Organic_Vibe_Peavey_215_BW_Se4400a.txt",
+        "default": false
+      },
+      {
+        "id": "shofar/IR pack - Vintage Warmth & Organic Vibe/Science 215 Kappalite 3015 (SM57 + RE20).wav",
+        "name": "Science 215 Kappalite 3015 (SM57 + RE20)",
+        "pack": "Custom_Amp_Capture__spk__IR_pack_Vintage_Warmth_Organic_Vibe_Science_215_Kappalite_3015_SM57_RE20",
+        "file": "amps/Custom_Amp_Capture__spk__IR_pack_Vintage_Warmth_Organic_Vibe_Science_215_Kappalite_3015_SM57_RE20.txt",
         "default": false
       },
       {
@@ -119,20 +238,85 @@
         "pack": "Custom_Amp_Capture__spk__TF_TWOROCK_2X12OB_65B_421_U5_M160_50_50",
         "file": "amps/Custom_Amp_Capture__spk__TF_TWOROCK_2X12OB_65B_421_U5_M160_50_50.txt",
         "default": false
+      },
+      {
+        "id": "shofar/TF TWOROCK 2X12OB 65B 545 4 - Enhanced.wav",
+        "name": "TF TWOROCK 2X12OB 65B 545 4 - Enhanced",
+        "pack": "Custom_Amp_Capture__spk__TF_TWOROCK_2X12OB_65B_545_4_Enhanced",
+        "file": "amps/Custom_Amp_Capture__spk__TF_TWOROCK_2X12OB_65B_545_4_Enhanced.txt",
+        "default": false
+      },
+      {
+        "id": "shofar/TF TWOROCK 2X12OB 65B U87 3 - Top Boost.wav",
+        "name": "TF TWOROCK 2X12OB 65B U87 3 - Top Boost",
+        "pack": "Custom_Amp_Capture__spk__TF_TWOROCK_2X12OB_65B_U87_3_Top_Boost",
+        "file": "amps/Custom_Amp_Capture__spk__TF_TWOROCK_2X12OB_65B_U87_3_Top_Boost.txt",
+        "default": false
+      },
+      {
+        "id": "shofar/Vibrolux Jensen P10R Alnico 10\".wav",
+        "name": "Vibrolux Jensen P10R Alnico 10\"",
+        "pack": "Custom_Amp_Capture__spk__Vibrolux_Jensen_P10R_Alnico_10",
+        "file": "amps/Custom_Amp_Capture__spk__Vibrolux_Jensen_P10R_Alnico_10.txt",
+        "default": false
       }
     ]
   },
   "look": {
     "title": "Sinai",
-    "subtitle": "captured for the Endless",
+    "subtitle": "",
     "finish": "matte",
     "knob_style": "chrome",
     "led_color": "#ffd60a",
     "enclosure": "#1d2a24",
-    "text_color": "#efe6cf",
+    "text_color": "#000000",
     "accent": "#c9a227",
     "font": "script",
-    "knob_color": "#151515"
+    "knob_color": "#151515",
+    "art": {
+      "pattern": "rays",
+      "color": "#c9a227",
+      "opacity": 0.22,
+      "scale": 1,
+      "seed": 511,
+      "box": {
+        "x": 16,
+        "y": 16,
+        "w": 288,
+        "h": 468
+      }
+    },
+    "texts": [],
+    "images": [
+      {
+        "path": "Schematics/Sania.png",
+        "x": -26,
+        "y": 16,
+        "w": 373,
+        "h": 500,
+        "fit": "stretch",
+        "opacity": 1,
+        "rotate": 0
+      }
+    ],
+    "lines": [],
+    "knob_labels": [
+      {},
+      {},
+      {}
+    ],
+    "fs_labels": [
+      {
+        "x": 96,
+        "y": 474
+      },
+      {
+        "x": 223,
+        "y": 473
+      }
+    ],
+    "title_x": 160,
+    "title_y": 73
   },
   "program": {
     "file": "program.txt",

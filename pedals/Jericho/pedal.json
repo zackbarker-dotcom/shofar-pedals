@@ -6,7 +6,7 @@
   "blurb": "A Tele-voiced distortion that stays edge-of-breakup at low gain and gets thick and saturated when you turn it up. It squashes a little harder when you dig in, like an amp.",
   "pitch": "Jericho puts a Telecaster-tuned EQ and gentle compressor in front of a two-stage asymmetric distortion with amp-like sag. The Gain knob also blends in more of the distorted signal as you turn it up, so it goes from a mostly clean edge to full saturation on one knob. A resonant Tone sweep and an upper-mid Presence control shape the bite, and a built-in noise gate keeps the gaps quiet.",
   "kind": "code",
-  "version": 1797013445,
+  "version": 1797265633,
   "knobs": [
     {
       "index": 0,

@@ -7,12 +7,12 @@
   "voicing": "as recorded (own circuit capture)",
   "edge_gain_db": 0.0,
   "weights": 1871,
-  "cab_taps": 192,
-  "cab_filters": 3,
-  "cab_error_db": 3.53,
-  "mults_per_sample": 1935,
+  "cab_taps": 0,
+  "cab_filters": 12,
+  "cab_error_db": 3.36,
+  "mults_per_sample": 1788,
   "speaker_of": "Custom_Amp_Capture",
   "speaker_id": "cabs/Creamback 2x12 (SM57 edge 45).wav",
-  "level_trim_db": 2.99,
+  "level_trim_db": 2.24,
   "level_method": "loudness, 4 clips"
 }

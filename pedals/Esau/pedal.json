@@ -6,7 +6,7 @@
   "blurb": "A big, buzzy silicon fuzz with a Tele-voiced compressor in front and an optional octave-up layer, but your notes stay defined because half of it is clean.",
   "pitch": "Esau blends a hard-clipping, asymmetric silicon fuzz 50/50 with your clean, compressed signal, so chords keep their definition even at full gain. Bring in the Octave knob for a ringing upper voice above the fuzz, sweep the Tone from dark to bright, and let the built-in gate keep the hiss down between phrases. The footswitch pushes the fuzz harder and louder for solos.",
   "kind": "code",
-  "version": 1797013444,
+  "version": 1797265630,
   "knobs": [
     {
       "index": 0,

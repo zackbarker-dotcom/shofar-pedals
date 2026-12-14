@@ -6,7 +6,7 @@
   "blurb": "A bitcrusher that's fully crushed while you play, then blooms back to clean after you stop.",
   "pitch": "Bitfall lowers the bit depth and sample rate for anything from gritty lo-fi texture to harsh digital fizz, with a smoothing filter that takes the edge off the worst aliasing. The crush follows your playing, full on while you play and fading back to clean over about a second and a half after you stop. Tap to reset the bloom, or hold to freeze it at the current amount.",
   "kind": "code",
-  "version": 1797013397,
+  "version": 1797265625,
   "knobs": [
     {
       "index": 0,

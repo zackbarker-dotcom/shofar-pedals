@@ -6,7 +6,7 @@
   "blurb": "A granular looper that replays random slices of the last few seconds you played: anything from a tight stutter to a drifting, shimmering cloud.",
   "pitch": "Babel is always recording the last 4 seconds and playing back randomly picked grains, each with a smooth fade, with the left and right channels choosing their own grains for natural stereo width. Feedback builds the layers over time, and Kaleidoscope mode adds reversed and octave-shifted grains as you turn up Chaos. Hold to freeze what's captured and play over it. It outputs only the grains, so blend in your dry signal with the Mix knob.",
   "kind": "code",
-  "version": 1797013447,
+  "version": 1797265622,
   "knobs": [
     {
       "index": 0,

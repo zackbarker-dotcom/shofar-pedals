@@ -1,0 +1,14 @@
+{
+  "name": "Snare Drum (EQ)",
+  "kind": "speaker only",
+  "cab": "Snare Drum (EQ).wav",
+  "voicing": "as recorded",
+  "cab_taps": 320,
+  "cab_filters": 3,
+  "cab_error_db": 3.95,
+  "mults_per_sample": 335,
+  "speaker_of": "Zack_Custom_Amp",
+  "speaker_id": "cabs/Snare Drum (EQ).wav",
+  "level_trim_db": 15.68,
+  "level_method": "loudness, 4 clips"
+}

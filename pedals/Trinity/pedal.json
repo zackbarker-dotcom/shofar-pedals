@@ -6,7 +6,7 @@
   "blurb": "A three-voice stereo chorus, from gentle ensemble thickening to a warm, obvious 80s pitch sweep.",
   "pitch": "Three chorus voices on 10, 15 and 20 ms delays, each swept a third of a cycle apart so they never cancel. Spread fans them hard left, centre and right for a wide shimmer, or folds them to the middle for a mono rig, and the footswitch picks one, two or all three voices.",
   "kind": "code",
-  "version": 1797013448,
+  "version": 1797265634,
   "knobs": [
     {
       "index": 0,

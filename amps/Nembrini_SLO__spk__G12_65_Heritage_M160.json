@@ -1,0 +1,17 @@
+{
+  "name": "Nembrini SLO + G12-65 Heritage (M160)",
+  "preset": "Guitar Clean.shofar",
+  "model": "Nembrini SLO 1.nam",
+  "cab": "G12-65 Heritage (M160).wav",
+  "voicing": "warm (presence eased, top softened), clarity matched to Fender 65.nam",
+  "edge_gain_db": -27.5,
+  "weights": 1871,
+  "cab_taps": 320,
+  "cab_filters": 3,
+  "cab_error_db": 2.42,
+  "mults_per_sample": 2063,
+  "speaker_of": "Nembrini_SLO",
+  "speaker_id": "cabs/G12-65 Heritage (M160).wav",
+  "level_trim_db": -0.8,
+  "level_method": "loudness, 4 clips"
+}

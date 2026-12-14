@@ -4,13 +4,13 @@
   "model": "Custom Amp - Gain 55 (pre-speaker).nam",
   "model_path": "/Users/zackbarker/Documents/ShofarHost/Models/Custom Amp - Gain 55 (pre-speaker).nam",
   "cab": "Eden.wav",
-  "voicing": "as recorded (own circuit capture)",
+  "voicing": "Sinai warm voicing (2026-12-11): +3.5 dB low shelf 140 Hz, -3 dB @3.6 kHz, -1 dB @1.9 kHz on the speaker",
   "edge_gain_db": 0.0,
   "weights": 1871,
-  "cab_taps": 192,
-  "cab_filters": 3,
-  "cab_error_db": 3.31,
-  "mults_per_sample": 1935,
+  "cab_taps": 0,
+  "cab_filters": 12,
+  "cab_error_db": 3.2,
+  "mults_per_sample": 1788,
   "speaker_id": "cabs/Eden.wav",
-  "level_note": "default speaker = Eden, chosen 2026-12-11 (clip 57)"
+  "level_note": "default speaker = Eden, Sinai warm voicing"
 }

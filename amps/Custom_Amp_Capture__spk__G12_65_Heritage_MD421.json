@@ -7,12 +7,12 @@
   "voicing": "as recorded (own circuit capture)",
   "edge_gain_db": 0.0,
   "weights": 1871,
-  "cab_taps": 256,
+  "cab_taps": 192,
   "cab_filters": 3,
-  "cab_error_db": 0.98,
-  "mults_per_sample": 1999,
+  "cab_error_db": 1.06,
+  "mults_per_sample": 1935,
   "speaker_of": "Custom_Amp_Capture",
   "speaker_id": "cabs/G12-65 Heritage (MD421).wav",
-  "level_trim_db": 2.51,
+  "level_trim_db": 1.82,
   "level_method": "loudness, 4 clips"
 }

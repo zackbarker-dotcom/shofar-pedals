@@ -1,0 +1,18 @@
+{
+  "name": "Sinai Endless + TF TWOROCK 2X12OB 65B U87 3 - Top Boost",
+  "builder": "capture",
+  "model": "Custom Amp - Gain 55 (pre-speaker).nam",
+  "model_path": "/Users/zackbarker/Documents/ShofarHost/Models/Custom Amp - Gain 55 (pre-speaker).nam",
+  "cab": "TF TWOROCK 2X12OB 65B U87 3 - Top Boost.wav",
+  "voicing": "as recorded (own circuit capture)",
+  "edge_gain_db": 0.0,
+  "weights": 1871,
+  "cab_taps": 192,
+  "cab_filters": 3,
+  "cab_error_db": 2.76,
+  "mults_per_sample": 1935,
+  "speaker_of": "Custom_Amp_Capture",
+  "speaker_id": "shofar/TF TWOROCK 2X12OB 65B U87 3 - Top Boost.wav",
+  "level_trim_db": 1.94,
+  "level_method": "loudness, 4 clips"
+}

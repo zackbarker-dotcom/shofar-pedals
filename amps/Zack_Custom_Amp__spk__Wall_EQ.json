@@ -1,0 +1,14 @@
+{
+  "name": "Wall (EQ)",
+  "kind": "speaker only",
+  "cab": "Wall (EQ).wav",
+  "voicing": "as recorded",
+  "cab_taps": 256,
+  "cab_filters": 3,
+  "cab_error_db": 6.0,
+  "mults_per_sample": 271,
+  "speaker_of": "Zack_Custom_Amp",
+  "speaker_id": "cabs/Wall (EQ).wav",
+  "level_trim_db": 16.1,
+  "level_method": "loudness, 4 clips"
+}

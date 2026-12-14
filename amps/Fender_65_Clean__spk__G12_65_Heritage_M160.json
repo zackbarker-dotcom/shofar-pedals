@@ -1,0 +1,17 @@
+{
+  "name": "Fender 65 Clean + G12-65 Heritage (M160)",
+  "preset": "Guitar Clean.shofar",
+  "model": "Fender 65.nam",
+  "cab": "G12-65 Heritage (M160).wav",
+  "voicing": "warm (presence eased, top softened)",
+  "edge_gain_db": -2.5,
+  "weights": 1871,
+  "cab_taps": 256,
+  "cab_filters": 3,
+  "cab_error_db": 0.95,
+  "mults_per_sample": 1999,
+  "speaker_of": "Fender_65_Clean",
+  "speaker_id": "cabs/G12-65 Heritage (M160).wav",
+  "level_trim_db": -0.93,
+  "level_method": "loudness, 4 clips"
+}

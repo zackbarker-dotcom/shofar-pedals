@@ -6,7 +6,7 @@
   "blurb": "A warm, analog-style stereo delay that can blossom each echo into a chord with a fifth and an octave above.",
   "pitch": "Bethesda blends plain repeats with repeats pitched up a fifth and an octave, so each echo blooms into a shimmering chord. Each of the three voices drifts slowly and independently between left and right for a wide, moving stereo field. High feedback softly compresses and darkens instead of clipping, there's tap tempo on the footswitch, and holding it flips every repeat into reverse.",
   "kind": "code",
-  "version": 1797013449,
+  "version": 1797265623,
   "knobs": [
     {
       "index": 0,

@@ -9,10 +9,10 @@
   "weights": 1871,
   "cab_taps": 320,
   "cab_filters": 3,
-  "cab_error_db": 1.62,
+  "cab_error_db": 1.81,
   "mults_per_sample": 2063,
-  "speaker_id": "cabs/Two-Rock + Creamback Blend.wav",
   "speaker_of": "Custom_Amp_Capture",
-  "level_method": "loudness, 4 clips",
-  "level_trim_db": 0.0
+  "speaker_id": "cabs/Two-Rock + Creamback Blend.wav",
+  "level_trim_db": 2.43,
+  "level_method": "loudness, 4 clips"
 }

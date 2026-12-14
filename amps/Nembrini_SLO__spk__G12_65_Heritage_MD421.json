@@ -1,0 +1,17 @@
+{
+  "name": "Nembrini SLO + G12-65 Heritage (MD421)",
+  "preset": "Guitar Clean.shofar",
+  "model": "Nembrini SLO 1.nam",
+  "cab": "G12-65 Heritage (MD421).wav",
+  "voicing": "warm (presence eased, top softened), clarity matched to Fender 65.nam",
+  "edge_gain_db": -27.5,
+  "weights": 1871,
+  "cab_taps": 0,
+  "cab_filters": 12,
+  "cab_error_db": 3.68,
+  "mults_per_sample": 1788,
+  "speaker_of": "Nembrini_SLO",
+  "speaker_id": "cabs/G12-65 Heritage (MD421).wav",
+  "level_trim_db": -0.96,
+  "level_method": "loudness, 4 clips"
+}

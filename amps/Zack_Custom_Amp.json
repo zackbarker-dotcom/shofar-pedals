@@ -1,0 +1,14 @@
+{
+  "name": "Eden",
+  "kind": "speaker only",
+  "cab": "Eden.wav",
+  "voicing": "as recorded",
+  "cab_taps": 192,
+  "cab_filters": 3,
+  "cab_error_db": 3.31,
+  "mults_per_sample": 207,
+  "speaker_id": null,
+  "level_trim_db": 15.43,
+  "level_method": "loudness, 4 clips",
+  "level_note": "default speaker = Eden (chosen 2026-12-11); old Two-Rock default kept as Zack_Custom_Amp__spk__Two_Rock_2x12_421_M160"
+}

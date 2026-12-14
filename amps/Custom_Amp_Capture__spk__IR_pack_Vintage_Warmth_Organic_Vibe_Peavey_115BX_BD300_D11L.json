@@ -1,0 +1,18 @@
+{
+  "name": "Sinai Endless + Peavey 115BX (BD300 + D11L)",
+  "builder": "capture",
+  "model": "Custom Amp - Gain 55 (pre-speaker).nam",
+  "model_path": "/Users/zackbarker/Documents/ShofarHost/Models/Custom Amp - Gain 55 (pre-speaker).nam",
+  "cab": "Peavey 115BX (BD300 + D11L).wav",
+  "voicing": "as recorded (own circuit capture)",
+  "edge_gain_db": 0.0,
+  "weights": 1871,
+  "cab_taps": 320,
+  "cab_filters": 3,
+  "cab_error_db": 4.02,
+  "mults_per_sample": 2063,
+  "speaker_of": "Custom_Amp_Capture",
+  "speaker_id": "shofar/IR pack - Vintage Warmth & Organic Vibe/Peavey 115BX (BD300 + D11L).wav",
+  "level_trim_db": 3.16,
+  "level_method": "loudness, 4 clips"
+}

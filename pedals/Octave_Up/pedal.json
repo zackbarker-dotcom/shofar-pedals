@@ -6,7 +6,7 @@
   "blurb": "A polyphonic octave pedal: mix an octave down, your dry signal and an octave up, and it tracks full chords.",
   "pitch": "Three level knobs (Sub, Dry and Oct) let you stack an octave below and above what you play, from a subtle organ-like thickening to a full three-octave sound. It tracks chords as well as single notes and follows your playing closely, with only a slight grain on the lowest notes. It starts with only the dry signal on.",
   "kind": "code",
-  "version": 1797013405,
+  "version": 1797265631,
   "knobs": [
     {
       "index": 0,

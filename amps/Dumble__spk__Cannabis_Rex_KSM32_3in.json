@@ -1,0 +1,17 @@
+{
+  "name": "Dumble + Cannabis Rex (KSM32 3in)",
+  "preset": "Guitar Clean.shofar",
+  "model": "Dumble - John Mayer.nam",
+  "cab": "Cannabis Rex (KSM32 3in).wav",
+  "voicing": "warm (presence eased, top softened), clarity matched to Fender 65.nam",
+  "edge_gain_db": 9.8,
+  "weights": 1871,
+  "cab_taps": 0,
+  "cab_filters": 12,
+  "cab_error_db": 4.64,
+  "mults_per_sample": 1788,
+  "speaker_of": "Dumble",
+  "speaker_id": "cabs/Cannabis Rex (KSM32 3in).wav",
+  "level_trim_db": 2.22,
+  "level_method": "loudness, 4 clips"
+}
