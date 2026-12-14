@@ -1,0 +1,209 @@
+{
+  "format": 1,
+  "id": "Ruach",
+  "name": "Ruach",
+  "category": "Ambient",
+  "blurb": "A breath-soft auto swell: every note rises out of true silence, and the last note fades quickly away instead of being cut off.",
+  "pitch": "Ruach fades each note in from silence, like a slow breath or a bowed string. When you play a new note, the old one doesn't stop dead. A short, dark release tail fades it out in about a third of a second while the new note blooms underneath. The detector is set so it only restarts on real new notes, not on the wobble of a ringing string. Swell sets how slowly notes bloom, Mix blends the swell against your dry guitar, and Tone softens the top end for warmer pads.",
+  "kind": "circuit",
+  "version": 1797287790,
+  "knobs": [
+    {
+      "index": 0,
+      "slot": "left",
+      "label": "Swell",
+      "default": 0.5,
+      "help": ""
+    },
+    {
+      "index": 1,
+      "slot": "mid",
+      "label": "Mix",
+      "default": 1.0,
+      "help": ""
+    },
+    {
+      "index": 2,
+      "slot": "right",
+      "label": "Tone",
+      "default": 0.6,
+      "help": ""
+    }
+  ],
+  "footswitch": {
+    "mode": "boost",
+    "label": "Boost",
+    "boost_drive": 0,
+    "boost_db": 4.5,
+    "led_off": "kDimWhite",
+    "led_on": "kLightYellow"
+  },
+  "footswitch_hold": null,
+  "settings": {
+    "oversample": 2,
+    "input_volts": 1,
+    "output_db": 11.6
+  },
+  "amp": null,
+  "look": {
+    "title": "Ruach",
+    "subtitle": "",
+    "enclosure": "#e4ecf1",
+    "finish": "matte",
+    "text_color": "#ffffff",
+    "font": "serif",
+    "knob_style": "davies",
+    "knob_color": "#835c01",
+    "led_color": "#8fc7ff",
+    "accent": "#c9a85c",
+    "art": {
+      "pattern": "waves",
+      "color": "#7fa3bf",
+      "opacity": 0.18,
+      "scale": 1.2,
+      "box": {
+        "x": 16,
+        "y": 190,
+        "w": 288,
+        "h": 140
+      }
+    },
+    "knob_labels": [
+      {
+        "text": "SWELL"
+      },
+      {
+        "text": "MIX"
+      },
+      {
+        "text": "TONE"
+      }
+    ],
+    "fs_labels": [
+      {
+        "text": "BOOST",
+        "x": 97,
+        "y": 475
+      },
+      {
+        "x": 227,
+        "y": 475
+      }
+    ],
+    "texts": [
+      {
+        "text": "\u05e8\u05d5\u05bc\u05d7\u05b7",
+        "x": 160,
+        "y": 474,
+        "size": 10,
+        "color": "#22364a",
+        "font": "serif",
+        "weight": 400,
+        "spacing": 2,
+        "opacity": 0.5
+      }
+    ],
+    "graphic": "",
+    "images": [
+      {
+        "path": "Schematics/Ruach.png",
+        "x": -41,
+        "y": -45,
+        "w": 421,
+        "h": 561,
+        "fit": "stretch",
+        "opacity": 1,
+        "rotate": 0
+      }
+    ],
+    "lines": [],
+    "title_x": 160,
+    "title_y": 290,
+    "title_hidden": true
+  },
+  "program": {
+    "file": "program.txt",
+    "floats": 258
+  },
+  "look_images": {
+    "background": "look/background.png",
+    "knobs": [
+      "look/knob0.png",
+      "look/knob1.png",
+      "look/knob2.png"
+    ],
+    "thumb": "look/thumb.png",
+    "layout": {
+      "units": [
+        320,
+        500
+      ],
+      "scale": 3,
+      "enclosure": {
+        "x": 16,
+        "y": 16,
+        "w": 288,
+        "h": 468,
+        "r": 22
+      },
+      "knobs": [
+        {
+          "index": 0,
+          "x": 78,
+          "y": 92,
+          "r": 25,
+          "box": 72,
+          "label": "Swell",
+          "present": true
+        },
+        {
+          "index": 1,
+          "x": 160,
+          "y": 128,
+          "r": 25,
+          "box": 72,
+          "label": "Mix",
+          "present": true
+        },
+        {
+          "index": 2,
+          "x": 242,
+          "y": 92,
+          "r": 25,
+          "box": 72,
+          "label": "Tone",
+          "present": true
+        }
+      ],
+      "knob_rotation": {
+        "min_deg": -135,
+        "max_deg": 135
+      },
+      "led": {
+        "x": 160,
+        "y": 352,
+        "r": 6.5,
+        "glow_r": 22,
+        "on": "#8fc7ff",
+        "press": "#ffe45c",
+        "hold": "#ea44e6",
+        "off": "#2b3c4d",
+        "lit_when_on": true
+      },
+      "footswitches": [
+        {
+          "x": 96,
+          "y": 432,
+          "r": 30,
+          "does": "press = footswitch, long press = footswitch_hold"
+        },
+        {
+          "x": 224,
+          "y": 432,
+          "r": 30,
+          "does": "bypass"
+        }
+      ]
+    }
+  }
+}

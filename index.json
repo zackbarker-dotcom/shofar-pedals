@@ -1,6 +1,6 @@
 {
   "format": 1,
-  "updated": 1797265635,
+  "updated": 1797287791,
   "pedals": [
     {
       "id": "Auto_Swell",
@@ -1880,6 +1880,28 @@
         "pedals/Rotary_Box/look/knob0.png",
         "pedals/Rotary_Box/look/knob1.png",
         "pedals/Rotary_Box/look/knob2.png"
+      ],
+      "speaker_files": []
+    },
+    {
+      "id": "Ruach",
+      "name": "Ruach",
+      "kind": "circuit",
+      "category": "Ambient",
+      "blurb": "A breath-soft auto swell: every note rises out of true silence, and the last note fades quickly away instead of being cut off.",
+      "version": 1797287790,
+      "path": "pedals/Ruach/",
+      "amp": null,
+      "thumb": "look/thumb.png",
+      "wasm": null,
+      "files": [
+        "pedals/Ruach/pedal.json",
+        "pedals/Ruach/program.txt",
+        "pedals/Ruach/look/background.png",
+        "pedals/Ruach/look/thumb.png",
+        "pedals/Ruach/look/knob0.png",
+        "pedals/Ruach/look/knob1.png",
+        "pedals/Ruach/look/knob2.png"
       ],
       "speaker_files": []
     },
