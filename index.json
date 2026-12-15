@@ -1,6 +1,6 @@
 {
   "format": 1,
-  "updated": 1797296738,
+  "updated": 1797346068,
   "pedals": [
     {
       "id": "Auto_Swell",
@@ -741,6 +741,28 @@
         "pedals/Eighties_Hall/look/knob0.png",
         "pedals/Eighties_Hall/look/knob1.png",
         "pedals/Eighties_Hall/look/knob2.png"
+      ],
+      "speaker_files": []
+    },
+    {
+      "id": "Ember_Ether",
+      "name": "Ember & Ether",
+      "kind": "code",
+      "category": "Reverb",
+      "blurb": "Your Flint '80s hall and BitQuest reverb in one pedal, with a Morph knob between them and tails up to minutes.",
+      "version": 1797346048,
+      "path": "pedals/Ember_Ether/",
+      "amp": null,
+      "thumb": "look/thumb.png",
+      "wasm": "c8c5c124453aa855a5c0e3e345bad34a3f1fae006dff21bbde9653ea8c3eded3",
+      "files": [
+        "pedals/Ember_Ether/pedal.json",
+        "pedals/Ember_Ether/pedal.wasm",
+        "pedals/Ember_Ether/look/background.png",
+        "pedals/Ember_Ether/look/thumb.png",
+        "pedals/Ember_Ether/look/knob0.png",
+        "pedals/Ember_Ether/look/knob1.png",
+        "pedals/Ember_Ether/look/knob2.png"
       ],
       "speaker_files": []
     },

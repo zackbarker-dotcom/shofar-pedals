@@ -1,0 +1,201 @@
+{
+  "format": 1,
+  "id": "Ember_Ether",
+  "name": "Ember & Ether",
+  "category": "Reverb",
+  "blurb": "Your Flint '80s hall and BitQuest reverb in one pedal, with a Morph knob between them and tails up to minutes.",
+  "pitch": "",
+  "kind": "code",
+  "version": 1797346048,
+  "knobs": [
+    {
+      "index": 0,
+      "slot": "left",
+      "label": "Decay",
+      "default": 0.696,
+      "help": ""
+    },
+    {
+      "index": 1,
+      "slot": "mid",
+      "label": "Mix",
+      "default": 0.57,
+      "help": ""
+    },
+    {
+      "index": 2,
+      "slot": "right",
+      "label": "Morph",
+      "default": 0.5,
+      "help": ""
+    }
+  ],
+  "footswitch": {
+    "mode": "freeze",
+    "label": "Freeze",
+    "led_off": "kDimWhite",
+    "led_on": "kLightBlueColor"
+  },
+  "footswitch_hold": null,
+  "settings": {
+    "oversample": 2,
+    "input_volts": 1,
+    "output_db": -1.5
+  },
+  "amp": null,
+  "look": {
+    "title": "Ember & Ether",
+    "subtitle": "",
+    "enclosure": "#1d2a3a",
+    "finish": "matte",
+    "text_color": "#f1e3c8",
+    "font": "block",
+    "knob_style": "vintage",
+    "knob_color": "#e8dcc0",
+    "led_color": "#d79570",
+    "accent": "#e0a458",
+    "graphic": "",
+    "art": {
+      "pattern": "none",
+      "color": "#e0a458",
+      "opacity": 0.22,
+      "scale": 1,
+      "seed": 770,
+      "box": {
+        "x": 16,
+        "y": 16,
+        "w": 288,
+        "h": 468
+      }
+    },
+    "texts": [
+      {
+        "text": "AMBIENT SPACES",
+        "x": 160,
+        "y": 474,
+        "size": 8,
+        "color": "#f1e3c8",
+        "font": "sans",
+        "weight": 700,
+        "spacing": 2.5,
+        "rotate": 0,
+        "opacity": 0.6
+      }
+    ],
+    "images": [
+      {
+        "path": "Schematics/Ember.png",
+        "x": -21,
+        "y": -8,
+        "w": 362,
+        "h": 497,
+        "fit": "stretch",
+        "opacity": 1,
+        "rotate": 0
+      }
+    ],
+    "lines": [],
+    "knob_labels": [
+      {},
+      {},
+      {}
+    ],
+    "fs_labels": [
+      {},
+      {}
+    ]
+  },
+  "code": {
+    "builtin": false,
+    "note": "Sound is in pedal.wasm (it needs a newer engine than the app has built in)."
+  },
+  "wasm": {
+    "file": "pedal.wasm",
+    "abi": 1,
+    "bytes": 179224,
+    "sha256": "c8c5c124453aa855a5c0e3e345bad34a3f1fae006dff21bbde9653ea8c3eded3",
+    "includes_amp": false,
+    "note": "Same code and settings as the Endless build. See Round 8 HANDOFF for the exports."
+  },
+  "look_images": {
+    "background": "look/background.png",
+    "knobs": [
+      "look/knob0.png",
+      "look/knob1.png",
+      "look/knob2.png"
+    ],
+    "thumb": "look/thumb.png",
+    "layout": {
+      "units": [
+        320,
+        500
+      ],
+      "scale": 3,
+      "enclosure": {
+        "x": 16,
+        "y": 16,
+        "w": 288,
+        "h": 468,
+        "r": 22
+      },
+      "knobs": [
+        {
+          "index": 0,
+          "x": 78,
+          "y": 92,
+          "r": 25,
+          "box": 72,
+          "label": "Decay",
+          "present": true
+        },
+        {
+          "index": 1,
+          "x": 160,
+          "y": 128,
+          "r": 25,
+          "box": 72,
+          "label": "Mix",
+          "present": true
+        },
+        {
+          "index": 2,
+          "x": 242,
+          "y": 92,
+          "r": 25,
+          "box": 72,
+          "label": "Morph",
+          "present": true
+        }
+      ],
+      "knob_rotation": {
+        "min_deg": -135,
+        "max_deg": 135
+      },
+      "led": {
+        "x": 160,
+        "y": 352,
+        "r": 6.5,
+        "glow_r": 22,
+        "on": "#d79570",
+        "press": "#7fc8ff",
+        "hold": "#ea44e6",
+        "off": "#412d22",
+        "lit_when_on": true
+      },
+      "footswitches": [
+        {
+          "x": 96,
+          "y": 432,
+          "r": 30,
+          "does": "press = footswitch, long press = footswitch_hold"
+        },
+        {
+          "x": 224,
+          "y": 432,
+          "r": 30,
+          "does": "bypass"
+        }
+      ]
+    }
+  }
+}
