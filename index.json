@@ -1,6 +1,6 @@
 {
   "format": 1,
-  "updated": 1797287791,
+  "updated": 1797296738,
   "pedals": [
     {
       "id": "Auto_Swell",
@@ -1902,6 +1902,28 @@
         "pedals/Ruach/look/knob0.png",
         "pedals/Ruach/look/knob1.png",
         "pedals/Ruach/look/knob2.png"
+      ],
+      "speaker_files": []
+    },
+    {
+      "id": "Ruach_Cloud",
+      "name": "Ruach Cloud",
+      "kind": "code",
+      "category": "Ambient",
+      "blurb": "A combo of Ruach + Shimmer Hall, Babel.",
+      "version": 1797296731,
+      "path": "pedals/Ruach_Cloud/",
+      "amp": null,
+      "thumb": "look/thumb.png",
+      "wasm": "53371ec1c6fb823aa8e17fdf9013bfaa2d752102a19ce366c8d6042d96183677",
+      "files": [
+        "pedals/Ruach_Cloud/pedal.json",
+        "pedals/Ruach_Cloud/pedal.wasm",
+        "pedals/Ruach_Cloud/look/background.png",
+        "pedals/Ruach_Cloud/look/thumb.png",
+        "pedals/Ruach_Cloud/look/knob0.png",
+        "pedals/Ruach_Cloud/look/knob1.png",
+        "pedals/Ruach_Cloud/look/knob2.png"
       ],
       "speaker_files": []
     },

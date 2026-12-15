@@ -1,0 +1,206 @@
+{
+  "format": 1,
+  "id": "Ruach_Cloud",
+  "name": "Ruach Cloud",
+  "category": "Ambient",
+  "blurb": "A combo of Ruach + Shimmer Hall, Babel.",
+  "pitch": "",
+  "kind": "code",
+  "version": 1797296731,
+  "knobs": [
+    {
+      "index": 0,
+      "slot": "left",
+      "label": "Swell",
+      "default": 0.386,
+      "help": "Ruach's Swell."
+    },
+    {
+      "index": 1,
+      "slot": "mid",
+      "label": "Shimmer",
+      "default": 0.521,
+      "help": "Shimmer Hall's Shimmer."
+    },
+    {
+      "index": 2,
+      "slot": "right",
+      "label": "Scatter",
+      "default": 0.351,
+      "help": "Babel's Scatter."
+    }
+  ],
+  "footswitch": {
+    "mode": "code",
+    "label": "Kaleido",
+    "help": "Babel's Kaleido.",
+    "led_off": "kDimWhite",
+    "led_on": "kLightYellow"
+  },
+  "footswitch_hold": {
+    "mode": "code",
+    "label": "Freeze",
+    "help": "Babel's Freeze.",
+    "led_off": "kDimWhite",
+    "led_on": "kLightBlueColor"
+  },
+  "settings": {
+    "oversample": 1,
+    "input_volts": 1,
+    "output_db": 0
+  },
+  "amp": null,
+  "look": {
+    "enclosure": "#f2f4fb",
+    "finish": "sparkle",
+    "text_color": "#2b3a67",
+    "font": "serif",
+    "knob_style": "chrome",
+    "knob_color": "#cfd3da",
+    "led_color": "#9ec5ff",
+    "accent": "#9ec5ff",
+    "title": "Ruach Cloud",
+    "subtitle": "",
+    "knob_labels": [
+      {
+        "text": "SWELL"
+      },
+      {
+        "text": "SHIMMER"
+      },
+      {
+        "text": "SCATTER"
+      }
+    ],
+    "fs_labels": [
+      {
+        "text": "KALEIDO"
+      },
+      {
+        "text": "ON / BYPASS"
+      }
+    ],
+    "art": {
+      "pattern": "mountains",
+      "color": "#9ec5ff",
+      "opacity": 0.22,
+      "scale": 1,
+      "seed": 633,
+      "box": {
+        "x": 16,
+        "y": 16,
+        "w": 288,
+        "h": 468
+      }
+    },
+    "texts": [
+      {
+        "text": "AMBIENT MACHINE",
+        "x": 160,
+        "y": 474,
+        "size": 8,
+        "color": "#2b3a67",
+        "font": "sans",
+        "weight": 700,
+        "spacing": 2.5,
+        "rotate": 0,
+        "opacity": 0.6
+      }
+    ],
+    "images": [],
+    "lines": []
+  },
+  "code": {
+    "builtin": true,
+    "note": "Sound is built into the app; this pack carries the look and controls."
+  },
+  "wasm": {
+    "file": "pedal.wasm",
+    "abi": 1,
+    "bytes": 189663,
+    "sha256": "53371ec1c6fb823aa8e17fdf9013bfaa2d752102a19ce366c8d6042d96183677",
+    "includes_amp": false,
+    "note": "Same code and settings as the Endless build. See Round 8 HANDOFF for the exports."
+  },
+  "look_images": {
+    "background": "look/background.png",
+    "knobs": [
+      "look/knob0.png",
+      "look/knob1.png",
+      "look/knob2.png"
+    ],
+    "thumb": "look/thumb.png",
+    "layout": {
+      "units": [
+        320,
+        500
+      ],
+      "scale": 3,
+      "enclosure": {
+        "x": 16,
+        "y": 16,
+        "w": 288,
+        "h": 468,
+        "r": 22
+      },
+      "knobs": [
+        {
+          "index": 0,
+          "x": 78,
+          "y": 92,
+          "r": 25,
+          "box": 72,
+          "label": "Swell",
+          "present": true
+        },
+        {
+          "index": 1,
+          "x": 160,
+          "y": 128,
+          "r": 25,
+          "box": 72,
+          "label": "Shimmer",
+          "present": true
+        },
+        {
+          "index": 2,
+          "x": 242,
+          "y": 92,
+          "r": 25,
+          "box": 72,
+          "label": "Scatter",
+          "present": true
+        }
+      ],
+      "knob_rotation": {
+        "min_deg": -135,
+        "max_deg": 135
+      },
+      "led": {
+        "x": 160,
+        "y": 352,
+        "r": 6.5,
+        "glow_r": 22,
+        "on": "#9ec5ff",
+        "press": "#ffe45c",
+        "hold": "#ea44e6",
+        "off": "#2f3b4d",
+        "lit_when_on": true
+      },
+      "footswitches": [
+        {
+          "x": 96,
+          "y": 432,
+          "r": 30,
+          "does": "press = footswitch, long press = footswitch_hold"
+        },
+        {
+          "x": 224,
+          "y": 432,
+          "r": 30,
+          "does": "bypass"
+        }
+      ]
+    }
+  }
+}
