@@ -1,0 +1,14 @@
+{
+  "name": "Fender Bassman 410 (MD421 + R121)",
+  "kind": "speaker only",
+  "cab": "Fender Bassman 410 (MD421 + R121).wav",
+  "voicing": "as recorded",
+  "cab_taps": 320,
+  "cab_filters": 3,
+  "cab_error_db": 1.22,
+  "mults_per_sample": 335,
+  "speaker_of": "Zack_Custom_Amp",
+  "speaker_id": "shofar/IR pack - Vintage Warmth & Organic Vibe/Fender Bassman 410 (MD421 + R121).wav",
+  "level_trim_db": 11.98,
+  "level_method": "loudness, 4 clips"
+}

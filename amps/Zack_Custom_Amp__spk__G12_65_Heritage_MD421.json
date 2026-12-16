@@ -1,0 +1,14 @@
+{
+  "name": "G12-65 Heritage (MD421)",
+  "kind": "speaker only",
+  "cab": "G12-65 Heritage (MD421).wav",
+  "voicing": "as recorded",
+  "cab_taps": 256,
+  "cab_filters": 3,
+  "cab_error_db": 0.98,
+  "mults_per_sample": 271,
+  "speaker_of": "Zack_Custom_Amp",
+  "speaker_id": "cabs/G12-65 Heritage (MD421).wav",
+  "level_trim_db": 12.22,
+  "level_method": "loudness, 4 clips"
+}

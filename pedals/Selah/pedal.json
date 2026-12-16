@@ -6,7 +6,7 @@
   "blurb": "My always-on worship pedal: Tele-voiced compression into a smooth, touch-sensitive drive, a dotted-eighth delay and a big hall. Noon is my everyday sound; turn up for more gain.",
   "pitch": "Selah is a whole worship rig on one pedal: a Telecaster-tuned compressor and soft saturation, a three-band smooth overdrive, a tempo-synced dotted-eighth delay with clear, full-range repeats, and a hall reverb. Half the output is your clean, compressed guitar with a little sparkle on top, so the pick attack stays clear while the drive and ambience fill out behind it. The drive is voiced smooth rather than fizzy and follows your hands: play softly and it cleans up, dig in and it breaks up. Noon is a gentle edge into the amp, with more gain and sustain above. The Reverb knob fades the hall in up to noon, then stretches it from 3 seconds to a 25-second wash, and the footswitch adds a boost for leads.",
   "kind": "code",
-  "version": 1797265621,
+  "version": 1797435790,
   "knobs": [
     {
       "index": 0,
@@ -106,6 +106,38 @@
     "title_y": 275,
     "title_hidden": true
   },
+  "extra_controls": [
+    {
+      "index": 3,
+      "id": "reverb_mix",
+      "label": "Reverb Mix",
+      "help": "How much reverb you hear. Noon is Selah's normal full reverb with all of the direct sound. By 3 o'clock the reverb is at its loudest with your pick attack still clear; from there the direct sound fades out, and fully right is 100% reverb.",
+      "from": {
+        "knob": 2,
+        "lo": 0,
+        "hi": 0.5,
+        "out": [
+          0,
+          0.5
+        ]
+      }
+    },
+    {
+      "index": 4,
+      "id": "reverb_tails",
+      "label": "Reverb Tails",
+      "help": "How long the reverb rings, whatever its level: shortest fully left, longest fully right.",
+      "from": {
+        "knob": 2,
+        "lo": 0.5,
+        "hi": 1,
+        "out": [
+          0,
+          1
+        ]
+      }
+    }
+  ],
   "code": {
     "builtin": true,
     "note": "Sound is built into the app; this pack carries the look and controls."
@@ -113,8 +145,8 @@
   "wasm": {
     "file": "pedal.wasm",
     "abi": 1,
-    "bytes": 25392,
-    "sha256": "8859bdbcf9d9e78ec8f8f30844af97d123902d8fab934a7d5b65654e26f01b90",
+    "bytes": 26011,
+    "sha256": "b3714c04d7d37dc541778217b8aa313d1a547360df9670780f2c795d3d34a293",
     "includes_amp": false,
     "note": "Same code and settings as the Endless build. See Round 8 HANDOFF for the exports."
   },
@@ -178,8 +210,10 @@
         "r": 6.5,
         "glow_r": 22,
         "on": "#ff3b30",
+        "press": "#ffe45c",
         "hold": "#7fc8ff",
-        "off": "#4d120e"
+        "off": "#4d120e",
+        "lit_when_on": true
       },
       "footswitches": [
         {
