@@ -6,7 +6,7 @@
   "blurb": "A worn-out tape machine: wobbly chorus, dragging pitch, hiss and crackle, plus a looper whose loops slowly degrade like tape played to death.",
   "pitch": "VHS Memory adds light tape saturation, a slow, wobbly chorus and random pitch dips, and every few seconds the tape slows down and drags the pitch and top end with it. Age wears the tape further, with darker highs, a mid bark, hiss, crackle and a faint ghost echo. The footswitch runs a looper that starts when you play, and each pass comes back darker, dirtier and more broken up.",
   "kind": "code",
-  "version": 1797265634,
+  "version": 1797474638,
   "knobs": [
     {
       "index": 0,
@@ -49,12 +49,64 @@
   },
   "amp": null,
   "look": {
-    "enclosure": "#2a2a2a",
-    "text_color": "#d9d2c5",
+    "enclosure": "#7e8086",
+    "text_color": "#030303",
     "knob_color": "#b03a2e",
     "title": "VHS Memory",
     "subtitle": "",
-    "font": "block"
+    "font": "block",
+    "art": {
+      "pattern": "none",
+      "color": "#d9d2c5",
+      "opacity": 0.22,
+      "scale": 1,
+      "seed": 443,
+      "box": {
+        "x": 16,
+        "y": 16,
+        "w": 288,
+        "h": 468
+      }
+    },
+    "texts": [
+      {
+        "text": "PEDAL LAB",
+        "x": 160,
+        "y": 474,
+        "size": 8,
+        "color": "#d9d2c5",
+        "font": "sans",
+        "weight": 700,
+        "spacing": 2.5,
+        "rotate": 0,
+        "opacity": 0.6
+      }
+    ],
+    "images": [
+      {
+        "path": "Schematics/VHS.png",
+        "x": 33,
+        "y": 83,
+        "w": 254,
+        "h": 340,
+        "fit": "stretch",
+        "opacity": 1,
+        "rotate": 0
+      }
+    ],
+    "lines": [],
+    "knob_labels": [
+      {},
+      {},
+      {}
+    ],
+    "fs_labels": [
+      {
+        "text": "LOOPER"
+      },
+      {}
+    ],
+    "title_hidden": true
   },
   "code": {
     "builtin": true,
@@ -128,8 +180,10 @@
         "r": 6.5,
         "glow_r": 22,
         "on": "#ff3b30",
+        "press": "#ffe45c",
         "hold": "#7fc8ff",
-        "off": "#4d120e"
+        "off": "#4d120e",
+        "lit_when_on": true
       },
       "footswitches": [
         {

@@ -6,13 +6,13 @@
   "blurb": "A warm, analog-style stereo delay that can blossom each echo into a chord with a fifth and an octave above.",
   "pitch": "Bethesda blends plain repeats with repeats pitched up a fifth and an octave, so each echo blooms into a shimmering chord. Each of the three voices drifts slowly and independently between left and right for a wide, moving stereo field. High feedback softly compresses and darkens instead of clipping, there's tap tempo on the footswitch, and holding it flips every repeat into reverse.",
   "kind": "code",
-  "version": 1797265623,
+  "version": 1797474647,
   "knobs": [
     {
       "index": 0,
       "slot": "left",
       "label": "Interval",
-      "default": 0.25,
+      "default": 0.64,
       "help": "Blends from a plain delay at zero to repeats layered with a fifth and an octave above at full."
     },
     {
@@ -49,12 +49,51 @@
   },
   "amp": null,
   "look": {
-    "enclosure": "#1d3b4a",
-    "text_color": "#f3ead2",
-    "knob_color": "#c9a45c",
+    "enclosure": "#a6cbe1",
+    "text_color": "#396d93",
+    "knob_color": "#373634",
     "title": "Bethesda Delay",
     "subtitle": "",
-    "font": "block"
+    "font": "script",
+    "art": {
+      "pattern": "none",
+      "color": "#f3ead2",
+      "opacity": 0.22,
+      "scale": 1,
+      "seed": 192,
+      "box": {
+        "x": 16,
+        "y": 16,
+        "w": 288,
+        "h": 468
+      }
+    },
+    "texts": [],
+    "images": [
+      {
+        "path": "Schematics/Bethesda.png",
+        "x": 47,
+        "y": 80,
+        "w": 226,
+        "h": 301,
+        "fit": "stretch",
+        "opacity": 1,
+        "rotate": 0
+      }
+    ],
+    "lines": [],
+    "knob_labels": [
+      {},
+      {},
+      {}
+    ],
+    "fs_labels": [
+      {},
+      {}
+    ],
+    "title_x": 160,
+    "title_y": 317,
+    "led_color": "#3d5dff"
   },
   "code": {
     "builtin": true,
@@ -127,9 +166,11 @@
         "y": 352,
         "r": 6.5,
         "glow_r": 22,
-        "on": "#ff3b30",
+        "on": "#3d5dff",
+        "press": "#ffe45c",
         "hold": "#7fc8ff",
-        "off": "#4d120e"
+        "off": "#121c4d",
+        "lit_when_on": true
       },
       "footswitches": [
         {

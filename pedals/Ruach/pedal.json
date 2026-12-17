@@ -6,7 +6,7 @@
   "blurb": "A breath-soft auto swell: every note rises out of true silence, and the last note fades quickly away instead of being cut off.",
   "pitch": "Ruach fades each note in from silence, like a slow breath or a bowed string. When you play a new note, the old one doesn't stop dead. A short, dark release tail fades it out in about a third of a second while the new note blooms underneath. The detector is set so it only restarts on real new notes, not on the wobble of a ringing string. Swell sets how slowly notes bloom, Mix blends the swell against your dry guitar, and Tone softens the top end for warmer pads.",
   "kind": "circuit",
-  "version": 1797287790,
+  "version": 1797474650,
   "knobs": [
     {
       "index": 0,

@@ -6,7 +6,7 @@
   "blurb": "A combo of Ruach + Shimmer Hall, Babel.",
   "pitch": "",
   "kind": "code",
-  "version": 1797296731,
+  "version": 1797474650,
   "knobs": [
     {
       "index": 0,
@@ -117,8 +117,8 @@
   "wasm": {
     "file": "pedal.wasm",
     "abi": 1,
-    "bytes": 189663,
-    "sha256": "53371ec1c6fb823aa8e17fdf9013bfaa2d752102a19ce366c8d6042d96183677",
+    "bytes": 192215,
+    "sha256": "9002e2944e4f871029bc0a69ff5160831aa2d5928b8d45ce53da2889e4b9b678",
     "includes_amp": false,
     "note": "Same code and settings as the Endless build. See Round 8 HANDOFF for the exports."
   },

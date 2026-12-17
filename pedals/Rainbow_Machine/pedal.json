@@ -3,53 +3,52 @@
   "id": "Rainbow_Machine",
   "name": "Rainbow Machine",
   "category": "Pitch",
-  "blurb": "Steady pitch voices a fifth and an octave-plus-fifth up, with a Magic knob that climbs into stepped arpeggios and cascades.",
-  "pitch": "Inspired by the EQD Rainbow Machine, with two shifted voices: a fifth up, and an octave above that. Magic feeds the voices back through the shifter so each pass climbs another step, making a clear, in-tune arpeggio; past about 3 o'clock it runs away into cascades. A short analog-style delay line adds only as much drift as the Tracking knob asks for, from rock steady to a gentle movement.",
-  "kind": "circuit",
-  "version": 1797265620,
+  "blurb": "A playful toy synth that follows your guitar: pick a note and clean little beeps and boops skip up in fifths and octaves.",
+  "pitch": "Inspired by the EQD Rainbow Machine, but the notes that bounce back are played by a real synth voice. It listens to the note you pick, snaps it to the nearest semitone, then plays a fifth, an octave, an octave and a fifth, and two octaves with soft, clean oscillators. Every note has its own quick pluck, a filter that closes as it fades, and a touch of slow chorus. Magic adds the higher hops and the ladder repeats, Primary sets how loud the synth is, and Tracking takes the notes from short beeps to long boops.",
+  "kind": "code",
+  "version": 1797474646,
   "knobs": [
     {
       "index": 0,
       "slot": "left",
       "label": "Magic",
-      "default": 0.45,
-      "help": ""
+      "default": 0.958,
+      "help": "How far the ladder climbs and repeats: fully down is the fifth and octave only, noon has all four hops, and the upper half adds longer and longer ladder repeats."
     },
     {
       "index": 1,
       "slot": "mid",
       "label": "Primary",
-      "default": 0.65,
-      "help": ""
+      "default": 0.49,
+      "help": "Synth level: silent fully down, about as loud as your dry note at noon, about 6 dB louder fully up."
     },
     {
       "index": 2,
       "slot": "right",
       "label": "Tracking",
-      "default": 0.7,
-      "help": ""
+      "default": 0.132,
+      "help": "Note length: short 120 ms beeps fully down, long 600 ms boops fully up."
     }
   ],
   "footswitch": {
-    "mode": "boost",
+    "mode": "code",
     "label": "Boost",
-    "boost_drive": 0.1,
-    "boost_db": 4.5,
+    "help": "Press for 4.5 dB more volume and a little more Magic. Press again to turn it off.",
     "led_off": "kDimWhite",
     "led_on": "kLightYellow"
   },
   "footswitch_hold": null,
   "settings": {
-    "oversample": 2,
+    "oversample": 1,
     "input_volts": 1,
-    "output_db": -9.4
+    "output_db": 0
   },
   "amp": null,
   "look": {
     "title": "Rainbow Machine",
-    "subtitle": "Polyphonic Pitch Mesmerizer",
+    "subtitle": "",
     "enclosure": "#141026",
-    "finish": "sparkle",
+    "finish": "matte",
     "text_color": "#f4f0ff",
     "font": "marker",
     "knob_style": "davies",
@@ -57,7 +56,7 @@
     "led_color": "#ff4fd8",
     "accent": "#ffb347",
     "art": {
-      "pattern": "rays",
+      "pattern": "none",
       "color": "#ff6ad5",
       "opacity": 0.22,
       "scale": 1,
@@ -70,13 +69,19 @@
     },
     "knob_labels": [
       {
-        "text": "MAGIC"
+        "text": "MAGIC",
+        "x": 76,
+        "y": 55
       },
       {
-        "text": "PRIMARY"
+        "text": "PRIMARY",
+        "x": 160,
+        "y": 91
       },
       {
-        "text": "TRACKING"
+        "text": "TRACKING",
+        "x": 242,
+        "y": 54
       }
     ],
     "graphic": "",
@@ -94,26 +99,38 @@
         "opacity": 0.6
       }
     ],
-    "images": [],
-    "lines": [
+    "images": [
       {
-        "x1": 60,
-        "y1": 302,
-        "x2": 260,
-        "y2": 302,
-        "color": "#ffb347",
-        "width": 2,
-        "opacity": 0.7
+        "path": "Schematics/Unicorn.png",
+        "x": -1,
+        "y": 16,
+        "w": 366,
+        "h": 523,
+        "fit": "stretch",
+        "opacity": 1,
+        "rotate": 0
       }
     ],
+    "lines": [],
     "fs_labels": [
       {},
       {}
-    ]
+    ],
+    "title_x": 171,
+    "title_y": 288,
+    "title_hidden": true
   },
-  "program": {
-    "file": "program.txt",
-    "floats": 396
+  "code": {
+    "builtin": true,
+    "note": "Sound is built into the app; this pack carries the look and controls."
+  },
+  "wasm": {
+    "file": "pedal.wasm",
+    "abi": 1,
+    "bytes": 29313,
+    "sha256": "996221efc67639e5c78a613a5ae44f3e6e9599ab8dc6acd6b3760874767eddbd",
+    "includes_amp": false,
+    "note": "Same code and settings as the Endless build. See Round 8 HANDOFF for the exports."
   },
   "look_images": {
     "background": "look/background.png",
@@ -175,8 +192,10 @@
         "r": 6.5,
         "glow_r": 22,
         "on": "#ff4fd8",
+        "press": "#ffe45c",
         "hold": "#7fc8ff",
-        "off": "#4d1841"
+        "off": "#4d1841",
+        "lit_when_on": true
       },
       "footswitches": [
         {

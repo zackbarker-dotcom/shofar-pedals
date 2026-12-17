@@ -6,7 +6,7 @@
   "blurb": "Cornerstone rebuilt around my favourite Tele: pick the pickup type, hold and strum a G, and it EQs any guitar toward that standard.",
   "pitch": "The same compressor, warmth, transformer bump, gate and tilt as Cornerstone Comp, with a new Learn based on your favourite Tele and that sound modeled for six other pickup types. Learn listens to 12 bands for up to 4 seconds, then sets a smooth 12-band EQ. It can add up to 9 dB of bass but never pushes the shrill 3-5 kHz zone past the target. Correction sets how strongly the learned EQ is applied.",
   "kind": "code",
-  "version": 1797265612,
+  "version": 1797474648,
   "knobs": [
     {
       "index": 0,
@@ -98,19 +98,21 @@
     ],
     "fs_labels": [
       {
-        "x": 101,
-        "y": 471
+        "x": 97,
+        "y": 473,
+        "text": "NEXT PICKUP"
       },
       {
         "x": 224,
-        "y": 470
+        "y": 473
       }
     ],
     "title_x": 160,
     "title_y": 53,
     "title_hidden": false,
     "title_size": 29,
-    "knob_style": "chicken"
+    "knob_style": "chicken",
+    "finish": "matte"
   },
   "code": {
     "builtin": true,
@@ -184,8 +186,10 @@
         "r": 6.5,
         "glow_r": 22,
         "on": "#ff3b30",
+        "press": "#ffe45c",
         "hold": "#7fc8ff",
-        "off": "#4d120e"
+        "off": "#4d120e",
+        "lit_when_on": true
       },
       "footswitches": [
         {
