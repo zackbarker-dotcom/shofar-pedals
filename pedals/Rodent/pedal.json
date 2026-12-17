@@ -6,7 +6,7 @@
  "blurb": "Gritty, aggressive distortion with a sweepable filter.",
  "pitch": "",
  "kind": "circuit",
- "version": 1797543371,
+ "version": 1797544797,
  "knobs": [
   {
    "index": 0,
@@ -47,7 +47,7 @@
  "settings": {
   "oversample": 2,
   "input_volts": 0.37,
-  "output_db": 3.87
+  "output_db": 0.88
  },
  "amp": null,
  "look": {

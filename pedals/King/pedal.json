@@ -6,7 +6,7 @@
  "blurb": "A King of Tone-style overdrive: one channel, stock parts, with a tight low end and an upper-mid push. Play it into any amp.",
  "pitch": "The King of Tone's overdrive circuit, modeled part by part with stock values. Two gain stages turn up together, and permanent stacked diodes clip softly and progressively the Bluesbreaker way, so it feels like a cranked amp rather than a pedal. The tight bass and upper-mid push stay clear in front of a clean amp, and the Tone knob plus an internal Presence control shape the top end.",
  "kind": "circuit",
- "version": 1797543374,
+ "version": 1797544797,
  "knobs": [
   {
    "index": 0,
@@ -42,7 +42,7 @@
  "settings": {
   "oversample": 2,
   "input_volts": 0.37,
-  "output_db": 8.6
+  "output_db": 6.82
  },
  "amp": null,
  "look": {

@@ -6,7 +6,7 @@
  "blurb": "A warm, even overdrive with a little extra sparkle and clean headroom to spare, plus real bass and treble controls.",
  "pitch": "A J201 buffer feeds an 18 V OPA2134 stage with asymmetric LED and silicon clipping, which adds even harmonics and a soft, uneven, tube-like break. A MOSFET stage adds clean gain back, and a passive Baxandall tone stack shapes it like a studio EQ, with the Treble knob up front. The 18 V rail means the diodes do the clipping, not the power supply, so it stays open and dynamic.",
  "kind": "circuit",
- "version": 1797543374,
+ "version": 1797544797,
  "knobs": [
   {
    "index": 0,
@@ -47,7 +47,7 @@
  "settings": {
   "oversample": 2,
   "input_volts": 0.37,
-  "output_db": 25.21
+  "output_db": 20.42
  },
  "amp": null,
  "look": {
