@@ -1,6 +1,6 @@
 {
   "format": 1,
-  "updated": 1797435844,
+  "updated": 1797473210,
   "pedals": [
     {
       "id": "Auto_Swell",
@@ -1270,10 +1270,10 @@
       "name": "King",
       "kind": "circuit",
       "category": "Drive",
-      "blurb": "A King of Tone-style overdrive going into a Fender '65 amp: amp-like breakup with a tight low end and upper-mid push.",
-      "version": 1797265619,
+      "blurb": "A King of Tone-style overdrive: one channel, stock parts, with a tight low end and an upper-mid push. Play it into any amp.",
+      "version": 1797473195,
       "path": "pedals/King/",
-      "amp": "Fender_65_Clean",
+      "amp": null,
       "thumb": "look/thumb.png",
       "wasm": null,
       "files": [
@@ -1283,38 +1283,9 @@
         "pedals/King/look/thumb.png",
         "pedals/King/look/knob0.png",
         "pedals/King/look/knob1.png",
-        "pedals/King/look/knob2.png",
-        "amps/Fender_65_Clean.txt"
+        "pedals/King/look/knob2.png"
       ],
-      "speaker_files": [
-        "amps/Fender_65_Clean__spk__Ashiko_Drum_EQ.txt",
-        "amps/Fender_65_Clean__spk__Cajon_Blend.txt",
-        "amps/Fender_65_Clean__spk__Cannabis_Rex_KSM32_3in.txt",
-        "amps/Fender_65_Clean__spk__Creamback_2x12_SM57_edge_45.txt",
-        "amps/Fender_65_Clean__spk__Creamback_2x12_SM57_mid_45.txt",
-        "amps/Fender_65_Clean__spk__Double_Bass_EQ.txt",
-        "amps/Fender_65_Clean__spk__Eden.txt",
-        "amps/Fender_65_Clean__spk__Floor_Tom_EQ.txt",
-        "amps/Fender_65_Clean__spk__G12_65_Heritage_M160.txt",
-        "amps/Fender_65_Clean__spk__G12_65_Heritage_MD421.txt",
-        "amps/Fender_65_Clean__spk__Snare_Drum_EQ.txt",
-        "amps/Fender_65_Clean__spk__Tool_Box_EQ.txt",
-        "amps/Fender_65_Clean__spk__Two_Rock_Creamback_Blend.txt",
-        "amps/Fender_65_Clean__spk__Wall_EQ.txt",
-        "amps/Fender_65_Clean__spk__IR_pack_Vintage_Warmth_Organic_Vibe_Ampeg_B15N_SM57_R121.txt",
-        "amps/Fender_65_Clean__spk__IR_pack_Vintage_Warmth_Organic_Vibe_Ampeg_B15N_SVT410HLF_SM57_R121_M160.txt",
-        "amps/Fender_65_Clean__spk__IR_pack_Vintage_Warmth_Organic_Vibe_Ampeg_BT25B_SM57_MD421.txt",
-        "amps/Fender_65_Clean__spk__IR_pack_Vintage_Warmth_Organic_Vibe_Ampeg_V9_SM57_1_R121_3.txt",
-        "amps/Fender_65_Clean__spk__IR_pack_Vintage_Warmth_Organic_Vibe_Ashdown_ABM_BP1510_Se4400a_BD300.txt",
-        "amps/Fender_65_Clean__spk__IR_pack_Vintage_Warmth_Organic_Vibe_Fender_Bassman_410_MD421_R121.txt",
-        "amps/Fender_65_Clean__spk__IR_pack_Vintage_Warmth_Organic_Vibe_Mesa_Powerhouse_215_SM57_MD421.txt",
-        "amps/Fender_65_Clean__spk__IR_pack_Vintage_Warmth_Organic_Vibe_Peavey_115BX_BD300_D11L.txt",
-        "amps/Fender_65_Clean__spk__IR_pack_Vintage_Warmth_Organic_Vibe_Peavey_215_BW_Se4400a.txt",
-        "amps/Fender_65_Clean__spk__IR_pack_Vintage_Warmth_Organic_Vibe_Science_215_Kappalite_3015_SM57_RE20.txt",
-        "amps/Fender_65_Clean__spk__TF_TWOROCK_2X12OB_65B_421_U5_M160_50_50.txt",
-        "amps/Fender_65_Clean__spk__TF_TWOROCK_2X12OB_65B_545_4_Enhanced.txt",
-        "amps/Fender_65_Clean__spk__TF_TWOROCK_2X12OB_65B_U87_3_Top_Boost.txt"
-      ]
+      "speaker_files": []
     },
     {
       "id": "Lush_Hall",
@@ -2423,6 +2394,28 @@
         "pedals/Synth_Fuzz/look/knob0.png",
         "pedals/Synth_Fuzz/look/knob1.png",
         "pedals/Synth_Fuzz/look/knob2.png"
+      ],
+      "speaker_files": []
+    },
+    {
+      "id": "The_Veil",
+      "name": "The Veil",
+      "kind": "code",
+      "category": "Reverb",
+      "blurb": "A drifting, glitchy ambient reverb built from recordings of the real Draume at your favourite setting.",
+      "version": 1797473195,
+      "path": "pedals/The_Veil/",
+      "amp": null,
+      "thumb": "look/thumb.png",
+      "wasm": "1c7e826b4c83f7b7595a6b9849bc7dabe85c620943c35168c019e636ceae3d1f",
+      "files": [
+        "pedals/The_Veil/pedal.json",
+        "pedals/The_Veil/pedal.wasm",
+        "pedals/The_Veil/look/background.png",
+        "pedals/The_Veil/look/thumb.png",
+        "pedals/The_Veil/look/knob0.png",
+        "pedals/The_Veil/look/knob1.png",
+        "pedals/The_Veil/look/knob2.png"
       ],
       "speaker_files": []
     },

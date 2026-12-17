@@ -1,0 +1,202 @@
+{
+  "format": 1,
+  "id": "The_Veil",
+  "name": "The Veil",
+  "category": "Reverb",
+  "blurb": "A drifting, glitchy ambient reverb built from recordings of the real Draume at your favourite setting.",
+  "pitch": "A drifting wash of small, slightly off-pitch pieces of what you just played, with a faint octave edge. Decay goes from broken echoes to nearly endless.",
+  "kind": "code",
+  "version": 1797473195,
+  "knobs": [
+    {
+      "index": 0,
+      "slot": "left",
+      "label": "Mix",
+      "default": 0.5,
+      "help": "Noon is your full guitar with the full reverb. Fully right is reverb only."
+    },
+    {
+      "index": 1,
+      "slot": "mid",
+      "label": "Decay",
+      "default": 0.72,
+      "help": "Off is a short, broken echo. 9:00 is about 1.7 seconds, noon 4.5, 3:00 about 24, and fully right is nearly endless."
+    },
+    {
+      "index": 2,
+      "slot": "right",
+      "label": "Tone",
+      "default": 0.5,
+      "help": "Noon is the recorded sound. Left is darker, right is brighter and thinner."
+    }
+  ],
+  "footswitch": {
+    "mode": "code",
+    "label": "Freeze",
+    "help": "Holds the reverb that is ringing so you can play over it. Press again to let it fade.",
+    "led_off": "kDimWhite",
+    "led_on": "kLightBlueColor"
+  },
+  "footswitch_hold": {
+    "mode": "none"
+  },
+  "settings": {
+    "oversample": 1,
+    "input_volts": 1,
+    "output_db": -1.91
+  },
+  "amp": null,
+  "look": {
+    "enclosure": "#23263a",
+    "text_color": "#7a7a7a",
+    "knob_color": "#858585",
+    "title": "The Veil",
+    "subtitle": "",
+    "font": "script",
+    "art": {
+      "pattern": "none",
+      "color": "#d9d4ee",
+      "opacity": 0.22,
+      "scale": 1,
+      "seed": 332,
+      "box": {
+        "x": 16,
+        "y": 16,
+        "w": 288,
+        "h": 468
+      }
+    },
+    "texts": [
+      {
+        "text": "AMBIENT SPACES",
+        "x": 160,
+        "y": 474,
+        "size": 8,
+        "color": "#d9d4ee",
+        "font": "sans",
+        "weight": 700,
+        "spacing": 2.5,
+        "rotate": 0,
+        "opacity": 0.6
+      }
+    ],
+    "images": [
+      {
+        "path": "Schematics/Veil_copy.png",
+        "x": -52,
+        "y": 10,
+        "w": 425,
+        "h": 566,
+        "fit": "stretch",
+        "opacity": 1,
+        "rotate": 0
+      }
+    ],
+    "lines": [],
+    "knob_labels": [
+      {},
+      {},
+      {}
+    ],
+    "fs_labels": [
+      {},
+      {}
+    ],
+    "title_x": 160,
+    "title_y": 61,
+    "led_color": "#a80000"
+  },
+  "code": {
+    "builtin": true,
+    "note": "Sound is built into the app; this pack carries the look and controls."
+  },
+  "wasm": {
+    "file": "pedal.wasm",
+    "abi": 1,
+    "bytes": 19030,
+    "sha256": "1c7e826b4c83f7b7595a6b9849bc7dabe85c620943c35168c019e636ceae3d1f",
+    "includes_amp": false,
+    "note": "Same code and settings as the Endless build. See Round 8 HANDOFF for the exports."
+  },
+  "look_images": {
+    "background": "look/background.png",
+    "knobs": [
+      "look/knob0.png",
+      "look/knob1.png",
+      "look/knob2.png"
+    ],
+    "thumb": "look/thumb.png",
+    "layout": {
+      "units": [
+        320,
+        500
+      ],
+      "scale": 3,
+      "enclosure": {
+        "x": 16,
+        "y": 16,
+        "w": 288,
+        "h": 468,
+        "r": 22
+      },
+      "knobs": [
+        {
+          "index": 0,
+          "x": 78,
+          "y": 92,
+          "r": 25,
+          "box": 72,
+          "label": "Mix",
+          "present": true
+        },
+        {
+          "index": 1,
+          "x": 160,
+          "y": 128,
+          "r": 25,
+          "box": 72,
+          "label": "Decay",
+          "present": true
+        },
+        {
+          "index": 2,
+          "x": 242,
+          "y": 92,
+          "r": 25,
+          "box": 72,
+          "label": "Tone",
+          "present": true
+        }
+      ],
+      "knob_rotation": {
+        "min_deg": -135,
+        "max_deg": 135
+      },
+      "led": {
+        "x": 160,
+        "y": 352,
+        "r": 6.5,
+        "glow_r": 22,
+        "on": "#a80000",
+        "press": "#7fc8ff",
+        "hold": "#ffe45c",
+        "off": "#320000",
+        "lit_when_on": true
+      },
+      "footswitches": [
+        {
+          "x": 96,
+          "y": 432,
+          "r": 30,
+          "does": "press = footswitch, long press = footswitch_hold"
+        },
+        {
+          "x": 224,
+          "y": 432,
+          "r": 30,
+          "does": "bypass"
+        }
+      ]
+    }
+  }
+}
