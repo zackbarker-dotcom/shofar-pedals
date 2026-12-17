@@ -1,0 +1,192 @@
+{
+  "format": "shofar-board/2",
+  "id": "Church_Test",
+  "name": "Church Test",
+  "notes": "",
+  "updated": 1797533966,
+  "slots": [
+    {
+      "pedal": "Selah_Ember",
+      "name": "Selah Ember",
+      "knobs": [
+        0.44,
+        0.18,
+        0.55
+      ],
+      "footswitch": false,
+      "footswitch_hold": false,
+      "speaker": "",
+      "bypass": false,
+      "mix": 1.0
+    },
+    {
+      "pedal": "Sinai_Endless",
+      "name": "Sinai Endless",
+      "knobs": [
+        0.45,
+        0.86,
+        0.5
+      ],
+      "footswitch": false,
+      "footswitch_hold": false,
+      "speaker": "",
+      "bypass": false,
+      "mix": 1.0
+    },
+    {
+      "pedal": "Copy_Delay",
+      "name": "Copy Delay",
+      "knobs": [
+        0.45,
+        0.5560112847222223,
+        0.4
+      ],
+      "footswitch": false,
+      "footswitch_hold": false,
+      "speaker": "",
+      "bypass": false,
+      "mix": 1.0
+    },
+    {
+      "pedal": "Ember_Ether",
+      "name": "Ember & Ether",
+      "knobs": [
+        0.5519461805555554,
+        0.30934461805555546,
+        0.5
+      ],
+      "footswitch": false,
+      "footswitch_hold": false,
+      "speaker": "",
+      "bypass": false,
+      "mix": 1.0
+    },
+    {
+      "pedal": "The_Veil",
+      "name": "The Veil",
+      "knobs": [
+        0.5739366319444443,
+        0.5988845486111111,
+        0.49246961805555556
+      ],
+      "footswitch": false,
+      "footswitch_hold": false,
+      "speaker": "",
+      "bypass": false,
+      "mix": 0.79
+    },
+    {
+      "pedal": "Opto_Trem",
+      "name": "Opto Trem",
+      "knobs": [
+        0.31399739583333336,
+        0.75,
+        0.4217881944444444
+      ],
+      "footswitch": false,
+      "footswitch_hold": false,
+      "speaker": "",
+      "bypass": false,
+      "mix": 1.0
+    },
+    {
+      "pedal": "Bethesda_Delay",
+      "name": "Bethesda Delay",
+      "knobs": [
+        0.6127864583333333,
+        0.45,
+        0.6074131944444444
+      ],
+      "footswitch": false,
+      "footswitch_hold": false,
+      "speaker": "",
+      "bypass": true,
+      "mix": 0.41
+    },
+    {
+      "pedal": "VHS_Memory",
+      "name": "VHS Memory",
+      "knobs": [
+        0.5,
+        0.34563802083333334,
+        0.4468098958333333
+      ],
+      "footswitch": false,
+      "footswitch_hold": false,
+      "speaker": "",
+      "bypass": false,
+      "mix": 0.56
+    },
+    {
+      "pedal": "Shimmer_Hall",
+      "name": "Shimmer Hall",
+      "knobs": [
+        0.6,
+        0.3267578125,
+        0.5
+      ],
+      "footswitch": false,
+      "footswitch_hold": false,
+      "speaker": "",
+      "bypass": false,
+      "mix": 1.0
+    }
+  ],
+  "cables": [
+    {
+      "from": "in",
+      "to": 0,
+      "level": 1.0
+    },
+    {
+      "from": 0,
+      "to": 1,
+      "level": 1.0
+    },
+    {
+      "from": 1,
+      "to": 2,
+      "level": 1.0
+    },
+    {
+      "from": 4,
+      "to": 6,
+      "level": 1.0
+    },
+    {
+      "from": 2,
+      "to": 3,
+      "level": 1.0
+    },
+    {
+      "from": 3,
+      "to": 4,
+      "level": 1.0
+    },
+    {
+      "from": 6,
+      "to": 7,
+      "level": 1.0
+    },
+    {
+      "from": 7,
+      "to": 8,
+      "level": 1.0
+    },
+    {
+      "from": 8,
+      "to": "out",
+      "level": 1.0
+    },
+    {
+      "from": 3,
+      "to": 5,
+      "level": 1.0
+    },
+    {
+      "from": 5,
+      "to": "out",
+      "level": 1.0
+    }
+  ]
+}

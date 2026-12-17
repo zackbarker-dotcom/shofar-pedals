@@ -17,7 +17,24 @@
         "Bethesda_Delay",
         "VHS_Memory"
       ]
+    },
+    {
+      "id": "Church_Test",
+      "name": "Church Test",
+      "updated": 1797533966,
+      "file": "boards/Church_Test.json",
+      "pedals": [
+        "Selah_Ember",
+        "Sinai_Endless",
+        "Copy_Delay",
+        "Ember_Ether",
+        "The_Veil",
+        "Opto_Trem",
+        "Bethesda_Delay",
+        "VHS_Memory",
+        "Shimmer_Hall"
+      ]
     }
   ],
-  "updated": 1797530551
+  "updated": 1797533966
 }
