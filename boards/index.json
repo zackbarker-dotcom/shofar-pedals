@@ -1,0 +1,23 @@
+{
+  "format": "shofar-boards/1",
+  "boards": [
+    {
+      "id": "Rainbows",
+      "name": "Rainbows",
+      "updated": 1797530551,
+      "file": "boards/Rainbows.json",
+      "pedals": [
+        "Selah_Ember",
+        "Sinai_Endless",
+        "Copy_Delay",
+        "Rainbow_Machine",
+        "Ember_Ether",
+        "The_Veil",
+        "Ruach_Cloud",
+        "Bethesda_Delay",
+        "VHS_Memory"
+      ]
+    }
+  ],
+  "updated": 1797530551
+}
