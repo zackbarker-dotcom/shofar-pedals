@@ -1,6 +1,6 @@
 {
   "format": 1,
-  "updated": 1797533968,
+  "updated": 1797543386,
   "pedals": [
     {
       "id": "Auto_Swell",
@@ -251,7 +251,7 @@
       "kind": "circuit",
       "category": "Fuzz",
       "blurb": "A one-transistor fuzz modded to be thick and sustaining instead of sputtery. Fat, compressed and warm, with the fizz rolled off.",
-      "version": 1797265611,
+      "version": 1797543374,
       "path": "pedals/Bootlegger/",
       "amp": null,
       "thumb": "look/thumb.png",
@@ -977,7 +977,7 @@
       "kind": "circuit",
       "category": "Drive",
       "blurb": "A warm, even overdrive with a little extra sparkle and clean headroom to spare, plus real bass and treble controls.",
-      "version": 1797265618,
+      "version": 1797543374,
       "path": "pedals/Gemini_Overdrive/",
       "amp": null,
       "thumb": "look/thumb.png",
@@ -1293,7 +1293,7 @@
       "kind": "circuit",
       "category": "Drive",
       "blurb": "A King of Tone-style overdrive: one channel, stock parts, with a tight low end and an upper-mid push. Play it into any amp.",
-      "version": 1797473195,
+      "version": 1797543374,
       "path": "pedals/King/",
       "amp": null,
       "thumb": "look/thumb.png",
@@ -1860,7 +1860,7 @@
       "kind": "circuit",
       "category": "Distortion",
       "blurb": "Gritty, aggressive distortion with a sweepable filter.",
-      "version": 1796959010,
+      "version": 1797543371,
       "path": "pedals/Rodent/",
       "amp": null,
       "thumb": "look/thumb.png",

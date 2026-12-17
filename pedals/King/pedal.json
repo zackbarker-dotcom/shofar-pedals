@@ -1,215 +1,215 @@
 {
-  "format": 1,
-  "id": "King",
-  "name": "King",
-  "category": "Drive",
-  "blurb": "A King of Tone-style overdrive: one channel, stock parts, with a tight low end and an upper-mid push. Play it into any amp.",
-  "pitch": "The King of Tone's overdrive circuit, modeled part by part with stock values. Two gain stages turn up together, and permanent stacked diodes clip softly and progressively the Bluesbreaker way, so it feels like a cranked amp rather than a pedal. The tight bass and upper-mid push stay clear in front of a clean amp, and the Tone knob plus an internal Presence control shape the top end.",
-  "kind": "circuit",
-  "version": 1797473195,
-  "knobs": [
-    {
-      "index": 0,
-      "slot": "left",
-      "label": "Drive",
-      "default": 0.5,
-      "help": ""
-    },
-    {
-      "index": 1,
-      "slot": "mid",
-      "label": "Volume",
-      "default": 0.65,
-      "help": ""
-    },
-    {
-      "index": 2,
-      "slot": "right",
-      "label": "Tone",
-      "default": 0.55,
-      "help": ""
-    }
-  ],
-  "footswitch": {
-    "mode": "boost",
-    "label": "Boost",
-    "boost_drive": 0.1,
-    "boost_db": 4.5,
-    "led_off": "kDimWhite",
-    "led_on": "kLightYellow"
+ "format": 1,
+ "id": "King",
+ "name": "King",
+ "category": "Drive",
+ "blurb": "A King of Tone-style overdrive: one channel, stock parts, with a tight low end and an upper-mid push. Play it into any amp.",
+ "pitch": "The King of Tone's overdrive circuit, modeled part by part with stock values. Two gain stages turn up together, and permanent stacked diodes clip softly and progressively the Bluesbreaker way, so it feels like a cranked amp rather than a pedal. The tight bass and upper-mid push stay clear in front of a clean amp, and the Tone knob plus an internal Presence control shape the top end.",
+ "kind": "circuit",
+ "version": 1797543374,
+ "knobs": [
+  {
+   "index": 0,
+   "slot": "left",
+   "label": "Drive",
+   "default": 0.5,
+   "help": ""
   },
-  "footswitch_hold": null,
-  "settings": {
-    "oversample": 2,
-    "input_volts": 1,
-    "output_db": 4.1
+  {
+   "index": 1,
+   "slot": "mid",
+   "label": "Volume",
+   "default": 0.65,
+   "help": ""
   },
-  "amp": null,
-  "look": {
-    "title": " ",
-    "subtitle": "Overdrive",
-    "enclosure": "#5c4f1f",
-    "finish": "gloss",
-    "text_color": "#ffffff",
-    "font": "marker",
-    "knob_style": "chrome",
-    "knob_color": "#d9d9d9",
-    "led_color": "#ffb000",
-    "accent": "#e9c46a",
-    "graphic": "",
-    "art": {
-      "pattern": "rays",
-      "color": "#f0c047",
-      "opacity": 0.22,
-      "scale": 2.5,
-      "seed": 709,
-      "box": {
-        "x": 16,
-        "y": 16,
-        "w": 288,
-        "h": 468
-      }
-    },
-    "texts": [
-      {
-        "text": "",
-        "x": 160,
-        "y": 474,
-        "size": 8,
-        "color": "#e9c46a",
-        "font": "sans",
-        "weight": 700,
-        "spacing": 2.5,
-        "rotate": 0,
-        "opacity": 0.6
-      }
-    ],
-    "images": [
-      {
-        "path": "Schematics/crowned_z_transparent.png",
-        "x": 70,
-        "y": 200,
-        "w": 180,
-        "h": 120,
-        "fit": "fit",
-        "opacity": 1,
-        "rotate": 0
-      },
-      {
-        "path": "Schematics/King.png",
-        "x": -99,
-        "y": -338,
-        "w": 519,
-        "h": 918,
-        "fit": "stretch",
-        "opacity": 1,
-        "rotate": 0
-      }
-    ],
-    "title_y": 350,
-    "lines": [],
-    "knob_labels": [
-      {
-        "size": 14
-      },
-      {
-        "size": 14
-      },
-      {
-        "size": 14
-      }
-    ],
-    "fs_labels": [
-      {},
-      {}
-    ],
-    "sub_size": 15,
-    "sub_dx": 0,
-    "sub_dy": -42
-  },
-  "program": {
-    "file": "program.txt",
-    "floats": 279
-  },
-  "look_images": {
-    "background": "look/background.png",
-    "knobs": [
-      "look/knob0.png",
-      "look/knob1.png",
-      "look/knob2.png"
-    ],
-    "thumb": "look/thumb.png",
-    "layout": {
-      "units": [
-        320,
-        500
-      ],
-      "scale": 3,
-      "enclosure": {
-        "x": 16,
-        "y": 16,
-        "w": 288,
-        "h": 468,
-        "r": 22
-      },
-      "knobs": [
-        {
-          "index": 0,
-          "x": 78,
-          "y": 92,
-          "r": 25,
-          "box": 72,
-          "label": "Drive",
-          "present": true
-        },
-        {
-          "index": 1,
-          "x": 160,
-          "y": 128,
-          "r": 25,
-          "box": 72,
-          "label": "Volume",
-          "present": true
-        },
-        {
-          "index": 2,
-          "x": 242,
-          "y": 92,
-          "r": 25,
-          "box": 72,
-          "label": "Tone",
-          "present": true
-        }
-      ],
-      "knob_rotation": {
-        "min_deg": -135,
-        "max_deg": 135
-      },
-      "led": {
-        "x": 160,
-        "y": 352,
-        "r": 6.5,
-        "glow_r": 22,
-        "on": "#ffb000",
-        "press": "#7fc8ff",
-        "hold": "#ea44e6",
-        "off": "#4d3500",
-        "lit_when_on": true
-      },
-      "footswitches": [
-        {
-          "x": 96,
-          "y": 432,
-          "r": 30,
-          "does": "press = footswitch, long press = footswitch_hold"
-        },
-        {
-          "x": 224,
-          "y": 432,
-          "r": 30,
-          "does": "bypass"
-        }
-      ]
-    }
+  {
+   "index": 2,
+   "slot": "right",
+   "label": "Tone",
+   "default": 0.55,
+   "help": ""
   }
+ ],
+ "footswitch": {
+  "mode": "boost",
+  "label": "Boost",
+  "boost_drive": 0.1,
+  "boost_db": 4.5,
+  "led_off": "kDimWhite",
+  "led_on": "kLightYellow"
+ },
+ "footswitch_hold": null,
+ "settings": {
+  "oversample": 2,
+  "input_volts": 0.37,
+  "output_db": 8.6
+ },
+ "amp": null,
+ "look": {
+  "title": " ",
+  "subtitle": "Overdrive",
+  "enclosure": "#5c4f1f",
+  "finish": "gloss",
+  "text_color": "#ffffff",
+  "font": "marker",
+  "knob_style": "chrome",
+  "knob_color": "#d9d9d9",
+  "led_color": "#ffb000",
+  "accent": "#e9c46a",
+  "graphic": "",
+  "art": {
+   "pattern": "rays",
+   "color": "#f0c047",
+   "opacity": 0.22,
+   "scale": 2.5,
+   "seed": 709,
+   "box": {
+    "x": 16,
+    "y": 16,
+    "w": 288,
+    "h": 468
+   }
+  },
+  "texts": [
+   {
+    "text": "",
+    "x": 160,
+    "y": 474,
+    "size": 8,
+    "color": "#e9c46a",
+    "font": "sans",
+    "weight": 700,
+    "spacing": 2.5,
+    "rotate": 0,
+    "opacity": 0.6
+   }
+  ],
+  "images": [
+   {
+    "path": "Schematics/crowned_z_transparent.png",
+    "x": 70,
+    "y": 200,
+    "w": 180,
+    "h": 120,
+    "fit": "fit",
+    "opacity": 1,
+    "rotate": 0
+   },
+   {
+    "path": "Schematics/King.png",
+    "x": -99,
+    "y": -338,
+    "w": 519,
+    "h": 918,
+    "fit": "stretch",
+    "opacity": 1,
+    "rotate": 0
+   }
+  ],
+  "title_y": 350,
+  "lines": [],
+  "knob_labels": [
+   {
+    "size": 14
+   },
+   {
+    "size": 14
+   },
+   {
+    "size": 14
+   }
+  ],
+  "fs_labels": [
+   {},
+   {}
+  ],
+  "sub_size": 15,
+  "sub_dx": 0,
+  "sub_dy": -42
+ },
+ "program": {
+  "file": "program.txt",
+  "floats": 279
+ },
+ "look_images": {
+  "background": "look/background.png",
+  "knobs": [
+   "look/knob0.png",
+   "look/knob1.png",
+   "look/knob2.png"
+  ],
+  "thumb": "look/thumb.png",
+  "layout": {
+   "units": [
+    320,
+    500
+   ],
+   "scale": 3,
+   "enclosure": {
+    "x": 16,
+    "y": 16,
+    "w": 288,
+    "h": 468,
+    "r": 22
+   },
+   "knobs": [
+    {
+     "index": 0,
+     "x": 78,
+     "y": 92,
+     "r": 25,
+     "box": 72,
+     "label": "Drive",
+     "present": true
+    },
+    {
+     "index": 1,
+     "x": 160,
+     "y": 128,
+     "r": 25,
+     "box": 72,
+     "label": "Volume",
+     "present": true
+    },
+    {
+     "index": 2,
+     "x": 242,
+     "y": 92,
+     "r": 25,
+     "box": 72,
+     "label": "Tone",
+     "present": true
+    }
+   ],
+   "knob_rotation": {
+    "min_deg": -135,
+    "max_deg": 135
+   },
+   "led": {
+    "x": 160,
+    "y": 352,
+    "r": 6.5,
+    "glow_r": 22,
+    "on": "#ffb000",
+    "press": "#7fc8ff",
+    "hold": "#ea44e6",
+    "off": "#4d3500",
+    "lit_when_on": true
+   },
+   "footswitches": [
+    {
+     "x": 96,
+     "y": 432,
+     "r": 30,
+     "does": "press = footswitch, long press = footswitch_hold"
+    },
+    {
+     "x": 224,
+     "y": 432,
+     "r": 30,
+     "does": "bypass"
+    }
+   ]
+  }
+ }
 }
