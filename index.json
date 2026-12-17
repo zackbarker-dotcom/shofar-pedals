@@ -1,6 +1,6 @@
 {
   "format": 1,
-  "updated": 1797474693,
+  "updated": 1797475902,
   "pedals": [
     {
       "id": "Auto_Swell",
@@ -1793,12 +1793,12 @@
       "name": "Rainbow Machine",
       "kind": "code",
       "category": "Pitch",
-      "blurb": "A playful toy synth that follows your guitar: pick a note and clean little beeps and boops skip up in fifths and octaves.",
-      "version": 1797474646,
+      "blurb": "A playful toy synth that follows your guitar: pick a note and clean little beeps and boops skip up in fifths and octaves, popping up in surprise spots all across the stereo field.",
+      "version": 1797475895,
       "path": "pedals/Rainbow_Machine/",
       "amp": null,
       "thumb": "look/thumb.png",
-      "wasm": "996221efc67639e5c78a613a5ae44f3e6e9599ab8dc6acd6b3760874767eddbd",
+      "wasm": "446980dba82a6654be060d45fbac95347255594eb87a8811c89dfbb17116c9ec",
       "files": [
         "pedals/Rainbow_Machine/pedal.json",
         "pedals/Rainbow_Machine/pedal.wasm",

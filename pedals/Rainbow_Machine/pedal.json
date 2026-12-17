@@ -3,10 +3,10 @@
   "id": "Rainbow_Machine",
   "name": "Rainbow Machine",
   "category": "Pitch",
-  "blurb": "A playful toy synth that follows your guitar: pick a note and clean little beeps and boops skip up in fifths and octaves.",
-  "pitch": "Inspired by the EQD Rainbow Machine, but the notes that bounce back are played by a real synth voice. It listens to the note you pick, snaps it to the nearest semitone, then plays a fifth, an octave, an octave and a fifth, and two octaves with soft, clean oscillators. Every note has its own quick pluck, a filter that closes as it fades, and a touch of slow chorus. Magic adds the higher hops and the ladder repeats, Primary sets how loud the synth is, and Tracking takes the notes from short beeps to long boops.",
+  "blurb": "A playful toy synth that follows your guitar: pick a note and clean little beeps and boops skip up in fifths and octaves, popping up in surprise spots all across the stereo field.",
+  "pitch": "Inspired by the EQD Rainbow Machine, but the notes that bounce back are played by a real synth voice. It listens to the note you pick, snaps it to the nearest semitone, then plays a fifth, an octave, an octave and a fifth, and two octaves with soft, clean oscillators. Every note has its own quick pluck, a filter that closes as it fades, and a touch of slow chorus, and each one pops up at its own random spot between left and right, then wanders a little as it fades. Magic adds the higher hops and the ladder repeats, Primary sets how loud the synth is, and Tracking takes the notes from short beeps to long boops.",
   "kind": "code",
-  "version": 1797474646,
+  "version": 1797475895,
   "knobs": [
     {
       "index": 0,
@@ -127,8 +127,8 @@
   "wasm": {
     "file": "pedal.wasm",
     "abi": 1,
-    "bytes": 29313,
-    "sha256": "996221efc67639e5c78a613a5ae44f3e6e9599ab8dc6acd6b3760874767eddbd",
+    "bytes": 30232,
+    "sha256": "446980dba82a6654be060d45fbac95347255594eb87a8811c89dfbb17116c9ec",
     "includes_amp": false,
     "note": "Same code and settings as the Endless build. See Round 8 HANDOFF for the exports."
   },
