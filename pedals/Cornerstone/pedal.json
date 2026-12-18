@@ -6,7 +6,7 @@
   "blurb": "Holds all your guitars: pick one with the knob or footswitch, hold and strum for 8 seconds to learn it, and it lands on your favourite Tele's tone.",
   "pitch": "The same compressor, warmth, transformer bump, gate and tilt as Cornerstone Comp, plus a Learn for each of your guitars. Each guitar has its pickup type and its own learned EQ: Learn listens to about 8 seconds of normal strumming, then sets a 16-band EQ and the level so the guitar lands on your favourite Tele. The list of guitars is shared by every pedal board, and the chosen guitar stays put when you change scenes. Correction sets how strongly the learned EQ is applied.",
   "kind": "code",
-  "version": 1797616470,
+  "version": 1797616541,
   "knobs": [
     {
       "index": 0,
@@ -113,6 +113,13 @@
     "title_size": 29,
     "knob_style": "chicken",
     "finish": "matte"
+  },
+  "guitars": true,
+  "scene_skip": {
+    "knobs": [
+      2
+    ],
+    "footswitch": true
   },
   "code": {
     "builtin": true,

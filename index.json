@@ -1,6 +1,6 @@
 {
   "format": 1,
-  "updated": 1797616474,
+  "updated": 1797616546,
   "pedals": [
     {
       "id": "Babel",
@@ -390,7 +390,7 @@
       "kind": "code",
       "category": "Compressor",
       "blurb": "Holds all your guitars: pick one with the knob or footswitch, hold and strum for 8 seconds to learn it, and it lands on your favourite Tele's tone.",
-      "version": 1797616470,
+      "version": 1797616541,
       "path": "pedals/Cornerstone/",
       "amp": null,
       "thumb": "look/thumb.png",
