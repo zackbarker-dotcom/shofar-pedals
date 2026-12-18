@@ -1,6 +1,6 @@
 {
   "format": 1,
-  "updated": 1797616351,
+  "updated": 1797616474,
   "pedals": [
     {
       "id": "Babel",
@@ -389,12 +389,12 @@
       "name": "Cornerstone",
       "kind": "code",
       "category": "Compressor",
-      "blurb": "Pick the pickup type, hold and strum for 8 seconds: any guitar lands on your favourite Tele's tone.",
-      "version": 1797611263,
+      "blurb": "Holds all your guitars: pick one with the knob or footswitch, hold and strum for 8 seconds to learn it, and it lands on your favourite Tele's tone.",
+      "version": 1797616470,
       "path": "pedals/Cornerstone/",
       "amp": null,
       "thumb": "look/thumb.png",
-      "wasm": "6d109c17671176e87bf432a6a212437cf8622a8782ad34365eca1f407263e4fd",
+      "wasm": "caae666c764570f8cb5c1e623cbdc537031b57227be42a72d77b40868609bc64",
       "files": [
         "pedals/Cornerstone/pedal.json",
         "pedals/Cornerstone/pedal.wasm",

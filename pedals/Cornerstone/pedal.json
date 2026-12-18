@@ -3,10 +3,10 @@
   "id": "Cornerstone",
   "name": "Cornerstone",
   "category": "Compressor",
-  "blurb": "Pick the pickup type, hold and strum for 8 seconds: any guitar lands on your favourite Tele's tone.",
-  "pitch": "The same compressor, warmth, transformer bump, gate and tilt as Cornerstone Comp, with a new Learn based on your favourite Tele and that sound modeled for six other pickup types. Learn listens to 12 bands for up to 4 seconds, then sets a smooth 12-band EQ. It can add up to 9 dB of bass but never pushes the shrill 3-5 kHz zone past the target. Correction sets how strongly the learned EQ is applied.",
+  "blurb": "Holds all your guitars: pick one with the knob or footswitch, hold and strum for 8 seconds to learn it, and it lands on your favourite Tele's tone.",
+  "pitch": "The same compressor, warmth, transformer bump, gate and tilt as Cornerstone Comp, plus a Learn for each of your guitars. Each guitar has its pickup type and its own learned EQ: Learn listens to about 8 seconds of normal strumming, then sets a 16-band EQ and the level so the guitar lands on your favourite Tele. The list of guitars is shared by every pedal board, and the chosen guitar stays put when you change scenes. Correction sets how strongly the learned EQ is applied.",
   "kind": "code",
-  "version": 1797611263,
+  "version": 1797616470,
   "knobs": [
     {
       "index": 0,
@@ -25,9 +25,9 @@
     {
       "index": 2,
       "slot": "right",
-      "label": "Pickup",
+      "label": "Guitar",
       "default": 0.0,
-      "help": "Picks the pickup profile (Tele, P90, PAF, Strat, Baritone, Kids, Mini HB), which sets the compression, warmth, low bump and learn target.",
+      "help": "Picks which of your guitars is plugged in. Each guitar has its pickup type and its own learned EQ. The list is shared by every pedal board; it does not change with scenes.",
       "options": [
         "Tele single coil",
         "P90 / Jazzmaster",
@@ -41,15 +41,15 @@
   ],
   "footswitch": {
     "mode": "code",
-    "label": "Next pickup",
-    "help": "Steps to the next pickup profile and recalls any EQ learned for it; while learning, a press cancels the learn instead.",
+    "label": "Next guitar",
+    "help": "Steps to your next guitar (its pickup type, learned EQ and level). While learning, a press cancels the learn instead.",
     "led_off": "kDimWhite",
     "led_on": "kLightYellow"
   },
   "footswitch_hold": {
     "mode": "code",
     "label": "Learn",
-    "help": "Starts Learn (LED blinks): strum normally for about 8 seconds (stop for 2 s to finish sooner). It sets the EQ that makes this guitar sound like the chosen sound for its pickup type. Hold again to clear that EQ."
+    "help": "Starts Learn for the selected guitar (LED blinks): strum normally for about 8 seconds (stop for 2 s to finish sooner). It sets the EQ that makes this guitar sound like your Tele. Hold again to clear that guitar's EQ."
   },
   "settings": {
     "oversample": 1,
@@ -100,7 +100,7 @@
       {
         "x": 97,
         "y": 473,
-        "text": "NEXT PICKUP"
+        "text": "NEXT GUITAR"
       },
       {
         "x": 224,
@@ -121,8 +121,8 @@
   "wasm": {
     "file": "pedal.wasm",
     "abi": 1,
-    "bytes": 59655,
-    "sha256": "6d109c17671176e87bf432a6a212437cf8622a8782ad34365eca1f407263e4fd",
+    "bytes": 59481,
+    "sha256": "caae666c764570f8cb5c1e623cbdc537031b57227be42a72d77b40868609bc64",
     "includes_amp": false,
     "note": "Same code and settings as the Endless build. See Round 8 HANDOFF for the exports."
   },
@@ -172,7 +172,7 @@
           "y": 92,
           "r": 25,
           "box": 72,
-          "label": "Pickup",
+          "label": "Guitar",
           "present": true
         }
       ],
