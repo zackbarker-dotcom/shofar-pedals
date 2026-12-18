@@ -7,11 +7,12 @@
   "edge_gain_db": -33.8,
   "weights": 1871,
   "cab_taps": 320,
-  "cab_filters": 3,
+  "cab_filters": 5,
   "cab_error_db": 4.27,
   "mults_per_sample": 2063,
   "speaker_of": "Clubman_SSR_Lead",
   "speaker_id": "cabs/Eden.wav",
   "level_trim_db": -0.4,
-  "level_method": "loudness, 4 clips"
+  "level_method": "loudness, 4 clips",
+  "eden_fix": "Eden 2 kHz fix 2026-12-18: -3.5 dB at 2.15 kHz (Q 1.8) + 4 dB high shelf from 5 kHz (the user's pick by ear)"
 }

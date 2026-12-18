@@ -12,5 +12,6 @@
   "cab_error_db": 3.2,
   "mults_per_sample": 1788,
   "speaker_id": "cabs/Eden.wav",
-  "level_note": "default speaker = Eden, Sinai warm voicing"
+  "level_note": "default speaker = Eden, Sinai warm voicing",
+  "eden_fix": "Eden 2 kHz fix 2026-12-18: -3.5 dB at 2.15 kHz (Q 1.8) + 4 dB high shelf from 5 kHz (the user's pick by ear)"
 }

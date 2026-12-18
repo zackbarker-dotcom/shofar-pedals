@@ -6,7 +6,7 @@
   "blurb": "A Dumble-style overdrive: thick, vocal, singing mids with a very smooth edge. Leads that sustain and sound like a voice.",
   "pitch": "Captured from a Dumble-style amp dialed for that famous singing lead tone, then voiced warm so the top never bites. Notes bloom and sustain with a vocal midrange that sits in a mix without extra EQ. The speaker is separate and swappable, and the footswitch gives you a fatter input (Lift) or a lead push (hold).",
   "kind": "circuit",
-  "version": 1797265617,
+  "version": 1797611826,
   "knobs": [
     {
       "index": 0,
@@ -39,7 +39,7 @@
   "footswitch_hold": {
     "mode": "boost",
     "label": "Boost",
-    "boost_drive": 0,
+    "boost_drive": 0.0,
     "boost_db": 4.5,
     "led_off": "kDimWhite",
     "led_on": "kLightBlueColor"

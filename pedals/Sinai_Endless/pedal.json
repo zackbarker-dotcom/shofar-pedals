@@ -6,7 +6,7 @@
   "blurb": "Sinai, my own amp, shrunk to fit on the Endless. Same sweet edge-of-breakup sound, and Selah in front pushes it further.",
   "pitch": "A high-accuracy neural capture of the Sinai circuit at its sweet spot, taken before the speaker so you can still choose the cab. With Drive at noon it is the captured sound; turn down to clean up, up for more breakup. It runs on the Endless with room left for a drive pedal in front, and defaults to Eden, Sinai's own speaker blend.",
   "kind": "circuit",
-  "version": 1797265616,
+  "version": 1797611829,
   "knobs": [
     {
       "index": 0,
@@ -40,7 +40,7 @@
   "settings": {
     "oversample": 1,
     "input_volts": 1,
-    "output_db": 0
+    "output_db": 0.0
   },
   "amp": {
     "pack": "Custom_Amp_Capture",

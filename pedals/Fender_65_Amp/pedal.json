@@ -6,7 +6,7 @@
   "blurb": "A '65 blackface Fender: sparkly, round cleans that bloom a little when you dig in. The classic clean platform for pedals.",
   "pitch": "Your ShofarHost Fender '65 capture, paired with the Vibrolux Jensen 10\" cab and your preset EQ, then warmed slightly so the sparkle never turns sharp. It takes pedals the way a blackface should: drives stack well and ambient effects stay clear. Swap the speaker on the pedal, use Lift to fatten the input, or hold for a level push.",
   "kind": "circuit",
-  "version": 1797265618,
+  "version": 1797611827,
   "knobs": [
     {
       "index": 0,
@@ -39,7 +39,7 @@
   "footswitch_hold": {
     "mode": "boost",
     "label": "Boost",
-    "boost_drive": 0,
+    "boost_drive": 0.0,
     "boost_db": 4.5,
     "led_off": "kDimWhite",
     "led_on": "kLightBlueColor"

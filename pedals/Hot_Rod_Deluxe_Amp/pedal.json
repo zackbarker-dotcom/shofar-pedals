@@ -6,7 +6,7 @@
   "blurb": "A Hot Rod Deluxe at its modern sweet spot: big, open and punchy, with plenty of top-end sparkle.",
   "pitch": "Captured at the Hot Rod Deluxe's modern sweet spot and matched for clarity against the Fender '65, so it sounds big without getting harsh. It is loud, open and punchy with one of the brightest tops here, a good choice for strummed parts that need to fill a room. The speaker is separate and swappable, with Lift and Boost on the footswitch.",
   "kind": "circuit",
-  "version": 1797265618,
+  "version": 1797611827,
   "knobs": [
     {
       "index": 0,
@@ -39,7 +39,7 @@
   "footswitch_hold": {
     "mode": "boost",
     "label": "Boost",
-    "boost_drive": 0,
+    "boost_drive": 0.0,
     "boost_db": 4.5,
     "led_off": "kDimWhite",
     "led_on": "kLightBlueColor"

@@ -6,7 +6,7 @@
   "blurb": "A Matchless Clubman: chimey, harmonically rich breakup with plenty of sparkle up top.",
   "pitch": "Your Matchless Clubman 35 capture, set up the way your Guitar Mid preset has it, with the presence eased so the chime never stings. Rich harmonics and a lively top end make chords shimmer and single notes ring. The speaker is separate and swappable, with Lift and Boost on the footswitch.",
   "kind": "circuit",
-  "version": 1797265619,
+  "version": 1797611828,
   "knobs": [
     {
       "index": 0,
@@ -39,7 +39,7 @@
   "footswitch_hold": {
     "mode": "boost",
     "label": "Boost",
-    "boost_drive": 0,
+    "boost_drive": 0.0,
     "boost_db": 4.5,
     "led_off": "kDimWhite",
     "led_on": "kLightBlueColor"

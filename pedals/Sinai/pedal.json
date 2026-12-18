@@ -6,7 +6,7 @@
   "blurb": "My own amp: clean and clear at the bottom, breaking up sweetly around noon, with tight lows that never get muddy under big reverbs and delays. Think blackface Fender meets a smooth D-style amp.",
   "pitch": "Sinai is a tube amp designed from the ground up and modeled component by component: a blackface-style preamp with a smooth, D-style tone stack in place of the Fender mid scoop, two cascaded overdrive stages and a pair of 6L6GCs. Lean low-mids and fixed presence keep chords clear, while the negative feedback keeps the bass tight under ambient effects. A ganged gain trim holds the level steady, so the Gain knob changes the grit rather than the volume, and the footswitch adds a mid-lifted lead boost. Voiced into Eden, its own 2x12 speaker blend.",
   "kind": "circuit",
-  "version": 1797474650,
+  "version": 1797611828,
   "knobs": [
     {
       "index": 0,
@@ -40,7 +40,7 @@
   "footswitch_hold": null,
   "settings": {
     "oversample": 1,
-    "input_volts": 1,
+    "input_volts": 1.0,
     "output_db": -34.9
   },
   "amp": {

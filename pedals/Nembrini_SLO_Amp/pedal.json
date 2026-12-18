@@ -6,7 +6,7 @@
   "blurb": "A Soldano SLO-style amp: creamy, focused breakup with a tight, punchy low end. The most rock-ready amp here.",
   "pitch": "Captured from a Nembrini SLO model and matched for clarity against the Fender '65, then warmed so the gain stays creamy. You get firm lows and a focused, bright upper end that keeps palm mutes and fast lines clear. The speaker is separate and swappable, with Lift and Boost on the footswitch.",
   "kind": "circuit",
-  "version": 1797265619,
+  "version": 1797611828,
   "knobs": [
     {
       "index": 0,
@@ -39,7 +39,7 @@
   "footswitch_hold": {
     "mode": "boost",
     "label": "Boost",
-    "boost_drive": 0,
+    "boost_drive": 0.0,
     "boost_db": 4.5,
     "led_off": "kDimWhite",
     "led_on": "kLightBlueColor"
