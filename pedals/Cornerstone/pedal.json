@@ -3,10 +3,10 @@
   "id": "Cornerstone",
   "name": "Cornerstone",
   "category": "Compressor",
-  "blurb": "Cornerstone rebuilt around my favourite Tele: pick the pickup type, hold and strum a G, and it EQs any guitar toward that standard.",
+  "blurb": "Pick the pickup type, hold and strum for 8 seconds: any guitar lands on your favourite Tele's tone.",
   "pitch": "The same compressor, warmth, transformer bump, gate and tilt as Cornerstone Comp, with a new Learn based on your favourite Tele and that sound modeled for six other pickup types. Learn listens to 12 bands for up to 4 seconds, then sets a smooth 12-band EQ. It can add up to 9 dB of bass but never pushes the shrill 3-5 kHz zone past the target. Correction sets how strongly the learned EQ is applied.",
   "kind": "code",
-  "version": 1797474648,
+  "version": 1797611263,
   "knobs": [
     {
       "index": 0,
@@ -49,7 +49,7 @@
   "footswitch_hold": {
     "mode": "code",
     "label": "Learn",
-    "help": "Starts Learn (LED blinks): strum a G and let it ring; it listens up to 4 seconds, then sets the EQ for this pickup type. Hold again to clear that EQ."
+    "help": "Starts Learn (LED blinks): strum normally for about 8 seconds (stop for 2 s to finish sooner). It sets the EQ that makes this guitar sound like the chosen sound for its pickup type. Hold again to clear that EQ."
   },
   "settings": {
     "oversample": 1,
@@ -121,8 +121,8 @@
   "wasm": {
     "file": "pedal.wasm",
     "abi": 1,
-    "bytes": 61274,
-    "sha256": "ec85291763d036a456929c9f71f7873ef4d3cecf193e48dc238893c0f747325b",
+    "bytes": 59655,
+    "sha256": "6d109c17671176e87bf432a6a212437cf8622a8782ad34365eca1f407263e4fd",
     "includes_amp": false,
     "note": "Same code and settings as the Endless build. See Round 8 HANDOFF for the exports."
   },

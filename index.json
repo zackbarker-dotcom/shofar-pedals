@@ -1,6 +1,6 @@
 {
   "format": 1,
-  "updated": 1797544811,
+  "updated": 1797611269,
   "pedals": [
     {
       "id": "Auto_Swell",
@@ -543,12 +543,12 @@
       "name": "Cornerstone",
       "kind": "code",
       "category": "Compressor",
-      "blurb": "Cornerstone rebuilt around my favourite Tele: pick the pickup type, hold and strum a G, and it EQs any guitar toward that standard.",
-      "version": 1797474648,
+      "blurb": "Pick the pickup type, hold and strum for 8 seconds: any guitar lands on your favourite Tele's tone.",
+      "version": 1797611263,
       "path": "pedals/Cornerstone/",
       "amp": null,
       "thumb": "look/thumb.png",
-      "wasm": "ec85291763d036a456929c9f71f7873ef4d3cecf193e48dc238893c0f747325b",
+      "wasm": "6d109c17671176e87bf432a6a212437cf8622a8782ad34365eca1f407263e4fd",
       "files": [
         "pedals/Cornerstone/pedal.json",
         "pedals/Cornerstone/pedal.wasm",
