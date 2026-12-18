@@ -1,51 +1,7 @@
 {
   "format": 1,
-  "updated": 1797611830,
+  "updated": 1797616351,
   "pedals": [
-    {
-      "id": "Auto_Swell",
-      "name": "Auto Swell",
-      "kind": "circuit",
-      "category": "Ambient",
-      "blurb": "Every note fades in like a volume pedal: bowed, pad-like playing.",
-      "version": 1796959006,
-      "path": "pedals/Auto_Swell/",
-      "amp": null,
-      "thumb": "look/thumb.png",
-      "wasm": null,
-      "files": [
-        "pedals/Auto_Swell/pedal.json",
-        "pedals/Auto_Swell/program.txt",
-        "pedals/Auto_Swell/look/background.png",
-        "pedals/Auto_Swell/look/thumb.png",
-        "pedals/Auto_Swell/look/knob0.png",
-        "pedals/Auto_Swell/look/knob1.png",
-        "pedals/Auto_Swell/look/knob2.png"
-      ],
-      "speaker_files": []
-    },
-    {
-      "id": "Auto_Wah",
-      "name": "Auto Wah",
-      "kind": "circuit",
-      "category": "Filter",
-      "blurb": "LFO-swept wah: hands-free wah rhythm parts.",
-      "version": 1796959007,
-      "path": "pedals/Auto_Wah/",
-      "amp": null,
-      "thumb": "look/thumb.png",
-      "wasm": null,
-      "files": [
-        "pedals/Auto_Wah/pedal.json",
-        "pedals/Auto_Wah/program.txt",
-        "pedals/Auto_Wah/look/background.png",
-        "pedals/Auto_Wah/look/thumb.png",
-        "pedals/Auto_Wah/look/knob0.png",
-        "pedals/Auto_Wah/look/knob1.png",
-        "pedals/Auto_Wah/look/knob2.png"
-      ],
-      "speaker_files": []
-    },
     {
       "id": "Babel",
       "name": "Babel",
@@ -65,28 +21,6 @@
         "pedals/Babel/look/knob0.png",
         "pedals/Babel/look/knob1.png",
         "pedals/Babel/look/knob2.png"
-      ],
-      "speaker_files": []
-    },
-    {
-      "id": "Bass_Treble",
-      "name": "Bass Treble",
-      "kind": "circuit",
-      "category": "EQ",
-      "blurb": "Baxandall active tone control: hi-fi bass and treble shelves.",
-      "version": 1796959007,
-      "path": "pedals/Bass_Treble/",
-      "amp": null,
-      "thumb": "look/thumb.png",
-      "wasm": null,
-      "files": [
-        "pedals/Bass_Treble/pedal.json",
-        "pedals/Bass_Treble/program.txt",
-        "pedals/Bass_Treble/look/background.png",
-        "pedals/Bass_Treble/look/thumb.png",
-        "pedals/Bass_Treble/look/knob0.png",
-        "pedals/Bass_Treble/look/knob1.png",
-        "pedals/Bass_Treble/look/knob2.png"
       ],
       "speaker_files": []
     },
@@ -153,28 +87,6 @@
         "pedals/BitVerb/look/knob0.png",
         "pedals/BitVerb/look/knob1.png",
         "pedals/BitVerb/look/knob2.png"
-      ],
-      "speaker_files": []
-    },
-    {
-      "id": "Bit_Space",
-      "name": "Bit Space",
-      "kind": "circuit",
-      "category": "Reverb",
-      "blurb": "Lo-fi digital hall: lush tail with crunchy, crushed grain.",
-      "version": 1796959007,
-      "path": "pedals/Bit_Space/",
-      "amp": null,
-      "thumb": "look/thumb.png",
-      "wasm": null,
-      "files": [
-        "pedals/Bit_Space/pedal.json",
-        "pedals/Bit_Space/program.txt",
-        "pedals/Bit_Space/look/background.png",
-        "pedals/Bit_Space/look/thumb.png",
-        "pedals/Bit_Space/look/knob0.png",
-        "pedals/Bit_Space/look/knob1.png",
-        "pedals/Bit_Space/look/knob2.png"
       ],
       "speaker_files": []
     },
@@ -312,50 +224,6 @@
       "speaker_files": []
     },
     {
-      "id": "Cathedral_Bass",
-      "name": "Cathedral Bass",
-      "kind": "code",
-      "category": "EQ",
-      "blurb": "A simple fix-the-room EQ for live bass: kills the boomy note, keeps the warmth and softens the harsh top.",
-      "version": 1797265625,
-      "path": "pedals/Cathedral_Bass/",
-      "amp": null,
-      "thumb": "look/thumb.png",
-      "wasm": "e905287d2aff41422d0ce61d4d75e01528cb2801051ad56ce06e95c2462fc377",
-      "files": [
-        "pedals/Cathedral_Bass/pedal.json",
-        "pedals/Cathedral_Bass/pedal.wasm",
-        "pedals/Cathedral_Bass/look/background.png",
-        "pedals/Cathedral_Bass/look/thumb.png",
-        "pedals/Cathedral_Bass/look/knob0.png",
-        "pedals/Cathedral_Bass/look/knob1.png",
-        "pedals/Cathedral_Bass/look/knob2.png"
-      ],
-      "speaker_files": []
-    },
-    {
-      "id": "Cathedral_Swell",
-      "name": "Cathedral Swell",
-      "kind": "circuit",
-      "category": "Reverb",
-      "blurb": "Huge, slow-blooming ambient space for swells and pads.",
-      "version": 1796959007,
-      "path": "pedals/Cathedral_Swell/",
-      "amp": null,
-      "thumb": "look/thumb.png",
-      "wasm": null,
-      "files": [
-        "pedals/Cathedral_Swell/pedal.json",
-        "pedals/Cathedral_Swell/program.txt",
-        "pedals/Cathedral_Swell/look/background.png",
-        "pedals/Cathedral_Swell/look/thumb.png",
-        "pedals/Cathedral_Swell/look/knob0.png",
-        "pedals/Cathedral_Swell/look/knob1.png",
-        "pedals/Cathedral_Swell/look/knob2.png"
-      ],
-      "speaker_files": []
-    },
-    {
       "id": "Central_Reverb",
       "name": "Central Reverb",
       "kind": "code",
@@ -440,28 +308,6 @@
         "pedals/Cloud_Reverb/look/knob0.png",
         "pedals/Cloud_Reverb/look/knob1.png",
         "pedals/Cloud_Reverb/look/knob2.png"
-      ],
-      "speaker_files": []
-    },
-    {
-      "id": "Cloud_Reverb_Bass",
-      "name": "Cloud Reverb Bass",
-      "kind": "code",
-      "category": "Reverb",
-      "blurb": "Cloud Reverb tuned for bass: a big, lush wash that stays clear instead of turning to mud.",
-      "version": 1797265628,
-      "path": "pedals/Cloud_Reverb_Bass/",
-      "amp": null,
-      "thumb": "look/thumb.png",
-      "wasm": "cc58e3cb9c66e73b92a83dd7c45418db662ff36bb38cf67ecb0dc82ea81f8e26",
-      "files": [
-        "pedals/Cloud_Reverb_Bass/pedal.json",
-        "pedals/Cloud_Reverb_Bass/pedal.wasm",
-        "pedals/Cloud_Reverb_Bass/look/background.png",
-        "pedals/Cloud_Reverb_Bass/look/thumb.png",
-        "pedals/Cloud_Reverb_Bass/look/knob0.png",
-        "pedals/Cloud_Reverb_Bass/look/knob1.png",
-        "pedals/Cloud_Reverb_Bass/look/knob2.png"
       ],
       "speaker_files": []
     },
@@ -561,28 +407,6 @@
       "speaker_files": []
     },
     {
-      "id": "Distortion_Plus",
-      "name": "Distortion Plus",
-      "kind": "circuit",
-      "category": "Distortion",
-      "blurb": "Germanium-clipped op-amp drive. Raw, buzzy, classic '70s.",
-      "version": 1797544797,
-      "path": "pedals/Distortion_Plus/",
-      "amp": null,
-      "thumb": "look/thumb.png",
-      "wasm": null,
-      "files": [
-        "pedals/Distortion_Plus/pedal.json",
-        "pedals/Distortion_Plus/program.txt",
-        "pedals/Distortion_Plus/look/background.png",
-        "pedals/Distortion_Plus/look/thumb.png",
-        "pedals/Distortion_Plus/look/knob0.png",
-        "pedals/Distortion_Plus/look/knob1.png",
-        "pedals/Distortion_Plus/look/knob2.png"
-      ],
-      "speaker_files": []
-    },
-    {
       "id": "Dotted_Eighth",
       "name": "Dotted Eighth",
       "kind": "circuit",
@@ -627,57 +451,6 @@
       "speaker_files": []
     },
     {
-      "id": "Dumble_Amp",
-      "name": "Dumble Amp",
-      "kind": "circuit",
-      "category": "Amp",
-      "blurb": "A Dumble-style overdrive: thick, vocal, singing mids with a very smooth edge. Leads that sustain and sound like a voice.",
-      "version": 1797611826,
-      "path": "pedals/Dumble_Amp/",
-      "amp": "Dumble",
-      "thumb": "look/thumb.png",
-      "wasm": null,
-      "files": [
-        "pedals/Dumble_Amp/pedal.json",
-        "pedals/Dumble_Amp/program.txt",
-        "pedals/Dumble_Amp/look/background.png",
-        "pedals/Dumble_Amp/look/thumb.png",
-        "pedals/Dumble_Amp/look/knob0.png",
-        "pedals/Dumble_Amp/look/knob1.png",
-        "pedals/Dumble_Amp/look/knob2.png",
-        "amps/Dumble.txt"
-      ],
-      "speaker_files": [
-        "amps/Dumble__spk__Ashiko_Drum_EQ.txt",
-        "amps/Dumble__spk__Cajon_Blend.txt",
-        "amps/Dumble__spk__Cannabis_Rex_KSM32_3in.txt",
-        "amps/Dumble__spk__Creamback_2x12_SM57_edge_45.txt",
-        "amps/Dumble__spk__Creamback_2x12_SM57_mid_45.txt",
-        "amps/Dumble__spk__Double_Bass_EQ.txt",
-        "amps/Dumble__spk__Eden.txt",
-        "amps/Dumble__spk__Floor_Tom_EQ.txt",
-        "amps/Dumble__spk__G12_65_Heritage_M160.txt",
-        "amps/Dumble__spk__G12_65_Heritage_MD421.txt",
-        "amps/Dumble__spk__Snare_Drum_EQ.txt",
-        "amps/Dumble__spk__Tool_Box_EQ.txt",
-        "amps/Dumble__spk__Two_Rock_Creamback_Blend.txt",
-        "amps/Dumble__spk__Wall_EQ.txt",
-        "amps/Dumble__spk__IR_pack_Vintage_Warmth_Organic_Vibe_Ampeg_B15N_SM57_R121.txt",
-        "amps/Dumble__spk__IR_pack_Vintage_Warmth_Organic_Vibe_Ampeg_B15N_SVT410HLF_SM57_R121_M160.txt",
-        "amps/Dumble__spk__IR_pack_Vintage_Warmth_Organic_Vibe_Ampeg_BT25B_SM57_MD421.txt",
-        "amps/Dumble__spk__IR_pack_Vintage_Warmth_Organic_Vibe_Ampeg_V9_SM57_1_R121_3.txt",
-        "amps/Dumble__spk__IR_pack_Vintage_Warmth_Organic_Vibe_Ashdown_ABM_BP1510_Se4400a_BD300.txt",
-        "amps/Dumble__spk__IR_pack_Vintage_Warmth_Organic_Vibe_Fender_Bassman_410_MD421_R121.txt",
-        "amps/Dumble__spk__IR_pack_Vintage_Warmth_Organic_Vibe_Mesa_Powerhouse_215_SM57_MD421.txt",
-        "amps/Dumble__spk__IR_pack_Vintage_Warmth_Organic_Vibe_Peavey_115BX_BD300_D11L.txt",
-        "amps/Dumble__spk__IR_pack_Vintage_Warmth_Organic_Vibe_Peavey_215_BW_Se4400a.txt",
-        "amps/Dumble__spk__IR_pack_Vintage_Warmth_Organic_Vibe_Science_215_Kappalite_3015_SM57_RE20.txt",
-        "amps/Dumble__spk__TF_TWOROCK_2X12OB_65B_421_U5_M160_50_50.txt",
-        "amps/Dumble__spk__TF_TWOROCK_2X12OB_65B_545_4_Enhanced.txt",
-        "amps/Dumble__spk__TF_TWOROCK_2X12OB_65B_U87_3_Top_Boost.txt"
-      ]
-    },
-    {
       "id": "Dumble_SSS_Amp",
       "name": "Dumble SSS Amp",
       "kind": "circuit",
@@ -719,28 +492,6 @@
         "pedals/Dying_Battery/look/knob0.png",
         "pedals/Dying_Battery/look/knob1.png",
         "pedals/Dying_Battery/look/knob2.png"
-      ],
-      "speaker_files": []
-    },
-    {
-      "id": "ENCHANT",
-      "name": "ENCHANT",
-      "kind": "circuit",
-      "category": "Pitch",
-      "blurb": "An ambient harmonizer: an in-tune harmony voice that can glide into each note, then bloom into shimmer, detune and a huge moving hall.",
-      "version": 1797474647,
-      "path": "pedals/ENCHANT/",
-      "amp": null,
-      "thumb": "look/thumb.png",
-      "wasm": null,
-      "files": [
-        "pedals/ENCHANT/pedal.json",
-        "pedals/ENCHANT/program.txt",
-        "pedals/ENCHANT/look/background.png",
-        "pedals/ENCHANT/look/thumb.png",
-        "pedals/ENCHANT/look/knob0.png",
-        "pedals/ENCHANT/look/knob1.png",
-        "pedals/ENCHANT/look/knob2.png"
       ],
       "speaker_files": []
     },
@@ -789,28 +540,6 @@
       "speaker_files": []
     },
     {
-      "id": "Envelope_Filter",
-      "name": "Envelope Filter",
-      "kind": "circuit",
-      "category": "Filter",
-      "blurb": "Mu-Tron III-style, part by part: op-amp state-variable filter with photocells.",
-      "version": 1796959008,
-      "path": "pedals/Envelope_Filter/",
-      "amp": null,
-      "thumb": "look/thumb.png",
-      "wasm": null,
-      "files": [
-        "pedals/Envelope_Filter/pedal.json",
-        "pedals/Envelope_Filter/program.txt",
-        "pedals/Envelope_Filter/look/background.png",
-        "pedals/Envelope_Filter/look/thumb.png",
-        "pedals/Envelope_Filter/look/knob0.png",
-        "pedals/Envelope_Filter/look/knob1.png",
-        "pedals/Envelope_Filter/look/knob2.png"
-      ],
-      "speaker_files": []
-    },
-    {
       "id": "Esau",
       "name": "Esau",
       "kind": "code",
@@ -829,72 +558,6 @@
         "pedals/Esau/look/knob0.png",
         "pedals/Esau/look/knob1.png",
         "pedals/Esau/look/knob2.png"
-      ],
-      "speaker_files": []
-    },
-    {
-      "id": "Event_Horizon",
-      "name": "Event Horizon",
-      "kind": "circuit",
-      "category": "Delay",
-      "blurb": "A delay where every repeat gets wrecked in a different way: crushed, reversed and pitched up an octave, then pulled into a dark, degrading analog loop.",
-      "version": 1797265618,
-      "path": "pedals/Event_Horizon/",
-      "amp": null,
-      "thumb": "look/thumb.png",
-      "wasm": null,
-      "files": [
-        "pedals/Event_Horizon/pedal.json",
-        "pedals/Event_Horizon/program.txt",
-        "pedals/Event_Horizon/look/background.png",
-        "pedals/Event_Horizon/look/thumb.png",
-        "pedals/Event_Horizon/look/knob0.png",
-        "pedals/Event_Horizon/look/knob1.png",
-        "pedals/Event_Horizon/look/knob2.png"
-      ],
-      "speaker_files": []
-    },
-    {
-      "id": "FET_Comp",
-      "name": "FET Comp",
-      "kind": "circuit",
-      "category": "Compressor",
-      "blurb": "1176-style FET compressor: fast, punchy, a little attitude.",
-      "version": 1796959008,
-      "path": "pedals/FET_Comp/",
-      "amp": null,
-      "thumb": "look/thumb.png",
-      "wasm": null,
-      "files": [
-        "pedals/FET_Comp/pedal.json",
-        "pedals/FET_Comp/program.txt",
-        "pedals/FET_Comp/look/background.png",
-        "pedals/FET_Comp/look/thumb.png",
-        "pedals/FET_Comp/look/knob0.png",
-        "pedals/FET_Comp/look/knob1.png",
-        "pedals/FET_Comp/look/knob2.png"
-      ],
-      "speaker_files": []
-    },
-    {
-      "id": "Fat_Bee",
-      "name": "Fat Bee",
-      "kind": "circuit",
-      "category": "Distortion",
-      "blurb": "A RAT-style distortion with a three-way clipping switch: aggressive, tight and cutting, with the classic Filter knob.",
-      "version": 1797544797,
-      "path": "pedals/Fat_Bee/",
-      "amp": null,
-      "thumb": "look/thumb.png",
-      "wasm": null,
-      "files": [
-        "pedals/Fat_Bee/pedal.json",
-        "pedals/Fat_Bee/program.txt",
-        "pedals/Fat_Bee/look/background.png",
-        "pedals/Fat_Bee/look/thumb.png",
-        "pedals/Fat_Bee/look/knob0.png",
-        "pedals/Fat_Bee/look/knob1.png",
-        "pedals/Fat_Bee/look/knob2.png"
       ],
       "speaker_files": []
     },
@@ -1060,145 +723,6 @@
       "speaker_files": []
     },
     {
-      "id": "Governor",
-      "name": "Governor",
-      "kind": "circuit",
-      "category": "Distortion",
-      "blurb": "Guv'nor-style: amp-like British crunch to hot-rodded distortion.",
-      "version": 1797544797,
-      "path": "pedals/Governor/",
-      "amp": null,
-      "thumb": "look/thumb.png",
-      "wasm": null,
-      "files": [
-        "pedals/Governor/pedal.json",
-        "pedals/Governor/program.txt",
-        "pedals/Governor/look/background.png",
-        "pedals/Governor/look/thumb.png",
-        "pedals/Governor/look/knob0.png",
-        "pedals/Governor/look/knob1.png",
-        "pedals/Governor/look/knob2.png"
-      ],
-      "speaker_files": []
-    },
-    {
-      "id": "Grey_Preamp",
-      "name": "Grey Preamp",
-      "kind": "circuit",
-      "category": "Distortion",
-      "blurb": "DOD 250-style: Distortion+ circuit with silicon diodes. Harder, brighter, louder.",
-      "version": 1797544797,
-      "path": "pedals/Grey_Preamp/",
-      "amp": null,
-      "thumb": "look/thumb.png",
-      "wasm": null,
-      "files": [
-        "pedals/Grey_Preamp/pedal.json",
-        "pedals/Grey_Preamp/program.txt",
-        "pedals/Grey_Preamp/look/background.png",
-        "pedals/Grey_Preamp/look/thumb.png",
-        "pedals/Grey_Preamp/look/knob0.png",
-        "pedals/Grey_Preamp/look/knob1.png",
-        "pedals/Grey_Preamp/look/knob2.png"
-      ],
-      "speaker_files": []
-    },
-    {
-      "id": "Harmonic_Trem",
-      "name": "Harmonic Trem",
-      "kind": "circuit",
-      "category": "Modulation",
-      "blurb": "Brownface-style harmonic tremolo: bass and treble pulse in turn.",
-      "version": 1796959008,
-      "path": "pedals/Harmonic_Trem/",
-      "amp": null,
-      "thumb": "look/thumb.png",
-      "wasm": null,
-      "files": [
-        "pedals/Harmonic_Trem/pedal.json",
-        "pedals/Harmonic_Trem/program.txt",
-        "pedals/Harmonic_Trem/look/background.png",
-        "pedals/Harmonic_Trem/look/thumb.png",
-        "pedals/Harmonic_Trem/look/knob0.png",
-        "pedals/Harmonic_Trem/look/knob1.png",
-        "pedals/Harmonic_Trem/look/knob2.png"
-      ],
-      "speaker_files": []
-    },
-    {
-      "id": "Harmony",
-      "name": "Harmony",
-      "kind": "circuit",
-      "category": "Pitch",
-      "blurb": "Fixed-interval harmonies: fifths and octaves for big, organ-like leads.",
-      "version": 1796959009,
-      "path": "pedals/Harmony/",
-      "amp": null,
-      "thumb": "look/thumb.png",
-      "wasm": null,
-      "files": [
-        "pedals/Harmony/pedal.json",
-        "pedals/Harmony/program.txt",
-        "pedals/Harmony/look/background.png",
-        "pedals/Harmony/look/thumb.png",
-        "pedals/Harmony/look/knob0.png",
-        "pedals/Harmony/look/knob1.png",
-        "pedals/Harmony/look/knob2.png"
-      ],
-      "speaker_files": []
-    },
-    {
-      "id": "Hot_Rod_Deluxe_Amp",
-      "name": "Hot Rod Deluxe Amp",
-      "kind": "circuit",
-      "category": "Amp",
-      "blurb": "A Hot Rod Deluxe at its modern sweet spot: big, open and punchy, with plenty of top-end sparkle.",
-      "version": 1797611827,
-      "path": "pedals/Hot_Rod_Deluxe_Amp/",
-      "amp": "Hot_Rod_Deluxe",
-      "thumb": "look/thumb.png",
-      "wasm": null,
-      "files": [
-        "pedals/Hot_Rod_Deluxe_Amp/pedal.json",
-        "pedals/Hot_Rod_Deluxe_Amp/program.txt",
-        "pedals/Hot_Rod_Deluxe_Amp/look/background.png",
-        "pedals/Hot_Rod_Deluxe_Amp/look/thumb.png",
-        "pedals/Hot_Rod_Deluxe_Amp/look/knob0.png",
-        "pedals/Hot_Rod_Deluxe_Amp/look/knob1.png",
-        "pedals/Hot_Rod_Deluxe_Amp/look/knob2.png",
-        "amps/Hot_Rod_Deluxe.txt"
-      ],
-      "speaker_files": [
-        "amps/Hot_Rod_Deluxe__spk__Ashiko_Drum_EQ.txt",
-        "amps/Hot_Rod_Deluxe__spk__Cajon_Blend.txt",
-        "amps/Hot_Rod_Deluxe__spk__Cannabis_Rex_KSM32_3in.txt",
-        "amps/Hot_Rod_Deluxe__spk__Creamback_2x12_SM57_edge_45.txt",
-        "amps/Hot_Rod_Deluxe__spk__Creamback_2x12_SM57_mid_45.txt",
-        "amps/Hot_Rod_Deluxe__spk__Double_Bass_EQ.txt",
-        "amps/Hot_Rod_Deluxe__spk__Eden.txt",
-        "amps/Hot_Rod_Deluxe__spk__Floor_Tom_EQ.txt",
-        "amps/Hot_Rod_Deluxe__spk__G12_65_Heritage_M160.txt",
-        "amps/Hot_Rod_Deluxe__spk__G12_65_Heritage_MD421.txt",
-        "amps/Hot_Rod_Deluxe__spk__Snare_Drum_EQ.txt",
-        "amps/Hot_Rod_Deluxe__spk__Tool_Box_EQ.txt",
-        "amps/Hot_Rod_Deluxe__spk__Two_Rock_Creamback_Blend.txt",
-        "amps/Hot_Rod_Deluxe__spk__Wall_EQ.txt",
-        "amps/Hot_Rod_Deluxe__spk__IR_pack_Vintage_Warmth_Organic_Vibe_Ampeg_B15N_SM57_R121.txt",
-        "amps/Hot_Rod_Deluxe__spk__IR_pack_Vintage_Warmth_Organic_Vibe_Ampeg_B15N_SVT410HLF_SM57_R121_M160.txt",
-        "amps/Hot_Rod_Deluxe__spk__IR_pack_Vintage_Warmth_Organic_Vibe_Ampeg_BT25B_SM57_MD421.txt",
-        "amps/Hot_Rod_Deluxe__spk__IR_pack_Vintage_Warmth_Organic_Vibe_Ampeg_V9_SM57_1_R121_3.txt",
-        "amps/Hot_Rod_Deluxe__spk__IR_pack_Vintage_Warmth_Organic_Vibe_Ashdown_ABM_BP1510_Se4400a_BD300.txt",
-        "amps/Hot_Rod_Deluxe__spk__IR_pack_Vintage_Warmth_Organic_Vibe_Fender_Bassman_410_MD421_R121.txt",
-        "amps/Hot_Rod_Deluxe__spk__IR_pack_Vintage_Warmth_Organic_Vibe_Mesa_Powerhouse_215_SM57_MD421.txt",
-        "amps/Hot_Rod_Deluxe__spk__IR_pack_Vintage_Warmth_Organic_Vibe_Peavey_115BX_BD300_D11L.txt",
-        "amps/Hot_Rod_Deluxe__spk__IR_pack_Vintage_Warmth_Organic_Vibe_Peavey_215_BW_Se4400a.txt",
-        "amps/Hot_Rod_Deluxe__spk__IR_pack_Vintage_Warmth_Organic_Vibe_Science_215_Kappalite_3015_SM57_RE20.txt",
-        "amps/Hot_Rod_Deluxe__spk__TF_TWOROCK_2X12OB_65B_421_U5_M160_50_50.txt",
-        "amps/Hot_Rod_Deluxe__spk__TF_TWOROCK_2X12OB_65B_545_4_Enhanced.txt",
-        "amps/Hot_Rod_Deluxe__spk__TF_TWOROCK_2X12OB_65B_U87_3_Top_Boost.txt"
-      ]
-    },
-    {
       "id": "Iron_Zone",
       "name": "Iron Zone",
       "kind": "circuit",
@@ -1221,29 +745,6 @@
       "speaker_files": []
     },
     {
-      "id": "JTM50_Amp",
-      "name": "JTM50 Amp",
-      "kind": "circuit",
-      "category": "Amp",
-      "blurb": "The Marshall Bluesbreaker combo: woody, mid-rich blues crunch with a softly rolled-off top.",
-      "version": 1797265619,
-      "path": "pedals/JTM50_Amp/",
-      "amp": "JTM50_Bluesbreaker",
-      "thumb": "look/thumb.png",
-      "wasm": null,
-      "files": [
-        "pedals/JTM50_Amp/pedal.json",
-        "pedals/JTM50_Amp/program.txt",
-        "pedals/JTM50_Amp/look/background.png",
-        "pedals/JTM50_Amp/look/thumb.png",
-        "pedals/JTM50_Amp/look/knob0.png",
-        "pedals/JTM50_Amp/look/knob1.png",
-        "pedals/JTM50_Amp/look/knob2.png",
-        "amps/JTM50_Bluesbreaker.txt"
-      ],
-      "speaker_files": []
-    },
-    {
       "id": "Jericho",
       "name": "Jericho",
       "kind": "code",
@@ -1262,28 +763,6 @@
         "pedals/Jericho/look/knob0.png",
         "pedals/Jericho/look/knob1.png",
         "pedals/Jericho/look/knob2.png"
-      ],
-      "speaker_files": []
-    },
-    {
-      "id": "Jet_Flanger",
-      "name": "Jet Flanger",
-      "kind": "circuit",
-      "category": "Modulation",
-      "blurb": "Bucket-brigade flanger: jet whoosh to metallic resonance.",
-      "version": 1796959009,
-      "path": "pedals/Jet_Flanger/",
-      "amp": null,
-      "thumb": "look/thumb.png",
-      "wasm": null,
-      "files": [
-        "pedals/Jet_Flanger/pedal.json",
-        "pedals/Jet_Flanger/program.txt",
-        "pedals/Jet_Flanger/look/background.png",
-        "pedals/Jet_Flanger/look/thumb.png",
-        "pedals/Jet_Flanger/look/knob0.png",
-        "pedals/Jet_Flanger/look/knob1.png",
-        "pedals/Jet_Flanger/look/knob2.png"
       ],
       "speaker_files": []
     },
@@ -1332,80 +811,6 @@
       "speaker_files": []
     },
     {
-      "id": "Matchless_35_Amp",
-      "name": "Matchless 35 Amp",
-      "kind": "circuit",
-      "category": "Amp",
-      "blurb": "A Matchless Clubman: chimey, harmonically rich breakup with plenty of sparkle up top.",
-      "version": 1797611828,
-      "path": "pedals/Matchless_35_Amp/",
-      "amp": "Matchless_Clubman_35",
-      "thumb": "look/thumb.png",
-      "wasm": null,
-      "files": [
-        "pedals/Matchless_35_Amp/pedal.json",
-        "pedals/Matchless_35_Amp/program.txt",
-        "pedals/Matchless_35_Amp/look/background.png",
-        "pedals/Matchless_35_Amp/look/thumb.png",
-        "pedals/Matchless_35_Amp/look/knob0.png",
-        "pedals/Matchless_35_Amp/look/knob1.png",
-        "pedals/Matchless_35_Amp/look/knob2.png",
-        "amps/Matchless_Clubman_35.txt"
-      ],
-      "speaker_files": [
-        "amps/Matchless_Clubman_35__spk__Ashiko_Drum_EQ.txt",
-        "amps/Matchless_Clubman_35__spk__Cajon_Blend.txt",
-        "amps/Matchless_Clubman_35__spk__Cannabis_Rex_KSM32_3in.txt",
-        "amps/Matchless_Clubman_35__spk__Creamback_2x12_SM57_edge_45.txt",
-        "amps/Matchless_Clubman_35__spk__Creamback_2x12_SM57_mid_45.txt",
-        "amps/Matchless_Clubman_35__spk__Double_Bass_EQ.txt",
-        "amps/Matchless_Clubman_35__spk__Eden.txt",
-        "amps/Matchless_Clubman_35__spk__Floor_Tom_EQ.txt",
-        "amps/Matchless_Clubman_35__spk__G12_65_Heritage_M160.txt",
-        "amps/Matchless_Clubman_35__spk__G12_65_Heritage_MD421.txt",
-        "amps/Matchless_Clubman_35__spk__Snare_Drum_EQ.txt",
-        "amps/Matchless_Clubman_35__spk__Tool_Box_EQ.txt",
-        "amps/Matchless_Clubman_35__spk__Two_Rock_Creamback_Blend.txt",
-        "amps/Matchless_Clubman_35__spk__Wall_EQ.txt",
-        "amps/Matchless_Clubman_35__spk__IR_pack_Vintage_Warmth_Organic_Vibe_Ampeg_B15N_SM57_R121.txt",
-        "amps/Matchless_Clubman_35__spk__IR_pack_Vintage_Warmth_Organic_Vibe_Ampeg_B15N_SVT410HLF_SM57_R121_M160.txt",
-        "amps/Matchless_Clubman_35__spk__IR_pack_Vintage_Warmth_Organic_Vibe_Ampeg_BT25B_SM57_MD421.txt",
-        "amps/Matchless_Clubman_35__spk__IR_pack_Vintage_Warmth_Organic_Vibe_Ampeg_V9_SM57_1_R121_3.txt",
-        "amps/Matchless_Clubman_35__spk__IR_pack_Vintage_Warmth_Organic_Vibe_Ashdown_ABM_BP1510_Se4400a_BD300.txt",
-        "amps/Matchless_Clubman_35__spk__IR_pack_Vintage_Warmth_Organic_Vibe_Fender_Bassman_410_MD421_R121.txt",
-        "amps/Matchless_Clubman_35__spk__IR_pack_Vintage_Warmth_Organic_Vibe_Mesa_Powerhouse_215_SM57_MD421.txt",
-        "amps/Matchless_Clubman_35__spk__IR_pack_Vintage_Warmth_Organic_Vibe_Peavey_115BX_BD300_D11L.txt",
-        "amps/Matchless_Clubman_35__spk__IR_pack_Vintage_Warmth_Organic_Vibe_Peavey_215_BW_Se4400a.txt",
-        "amps/Matchless_Clubman_35__spk__IR_pack_Vintage_Warmth_Organic_Vibe_Science_215_Kappalite_3015_SM57_RE20.txt",
-        "amps/Matchless_Clubman_35__spk__TF_TWOROCK_2X12OB_65B_421_U5_M160_50_50.txt",
-        "amps/Matchless_Clubman_35__spk__TF_TWOROCK_2X12OB_65B_545_4_Enhanced.txt",
-        "amps/Matchless_Clubman_35__spk__TF_TWOROCK_2X12OB_65B_U87_3_Top_Boost.txt"
-      ]
-    },
-    {
-      "id": "Matchless_DC30_Amp",
-      "name": "Matchless DC30 Amp",
-      "kind": "circuit",
-      "category": "Amp",
-      "blurb": "A 1993 Matchless DC-30: chime and bloom, with a fuller low-mid body than the Clubman.",
-      "version": 1797265619,
-      "path": "pedals/Matchless_DC30_Amp/",
-      "amp": "Matchless_DC30",
-      "thumb": "look/thumb.png",
-      "wasm": null,
-      "files": [
-        "pedals/Matchless_DC30_Amp/pedal.json",
-        "pedals/Matchless_DC30_Amp/program.txt",
-        "pedals/Matchless_DC30_Amp/look/background.png",
-        "pedals/Matchless_DC30_Amp/look/thumb.png",
-        "pedals/Matchless_DC30_Amp/look/knob0.png",
-        "pedals/Matchless_DC30_Amp/look/knob1.png",
-        "pedals/Matchless_DC30_Amp/look/knob2.png",
-        "amps/Matchless_DC30.txt"
-      ],
-      "speaker_files": []
-    },
-    {
       "id": "Memory_Lane",
       "name": "Memory Lane",
       "kind": "circuit",
@@ -1424,50 +829,6 @@
         "pedals/Memory_Lane/look/knob0.png",
         "pedals/Memory_Lane/look/knob1.png",
         "pedals/Memory_Lane/look/knob2.png"
-      ],
-      "speaker_files": []
-    },
-    {
-      "id": "Micro_Shift",
-      "name": "Micro Shift",
-      "kind": "circuit",
-      "category": "Pitch",
-      "blurb": "Lush detuned doubler: wide, shimmery cleans (H910 / micro-pitch style).",
-      "version": 1796959009,
-      "path": "pedals/Micro_Shift/",
-      "amp": null,
-      "thumb": "look/thumb.png",
-      "wasm": null,
-      "files": [
-        "pedals/Micro_Shift/pedal.json",
-        "pedals/Micro_Shift/program.txt",
-        "pedals/Micro_Shift/look/background.png",
-        "pedals/Micro_Shift/look/thumb.png",
-        "pedals/Micro_Shift/look/knob0.png",
-        "pedals/Micro_Shift/look/knob1.png",
-        "pedals/Micro_Shift/look/knob2.png"
-      ],
-      "speaker_files": []
-    },
-    {
-      "id": "Mid_Push",
-      "name": "Mid Push",
-      "kind": "circuit",
-      "category": "EQ",
-      "blurb": "Sweepable mid boost/cut: push a solo forward or scoop the mud.",
-      "version": 1796959009,
-      "path": "pedals/Mid_Push/",
-      "amp": null,
-      "thumb": "look/thumb.png",
-      "wasm": null,
-      "files": [
-        "pedals/Mid_Push/pedal.json",
-        "pedals/Mid_Push/program.txt",
-        "pedals/Mid_Push/look/background.png",
-        "pedals/Mid_Push/look/thumb.png",
-        "pedals/Mid_Push/look/knob0.png",
-        "pedals/Mid_Push/look/knob1.png",
-        "pedals/Mid_Push/look/knob2.png"
       ],
       "speaker_files": []
     },
@@ -1494,79 +855,6 @@
       "speaker_files": []
     },
     {
-      "id": "Nembrini_SLO_Amp",
-      "name": "Nembrini SLO Amp",
-      "kind": "circuit",
-      "category": "Amp",
-      "blurb": "A Soldano SLO-style amp: creamy, focused breakup with a tight, punchy low end. The most rock-ready amp here.",
-      "version": 1797611828,
-      "path": "pedals/Nembrini_SLO_Amp/",
-      "amp": "Nembrini_SLO",
-      "thumb": "look/thumb.png",
-      "wasm": null,
-      "files": [
-        "pedals/Nembrini_SLO_Amp/pedal.json",
-        "pedals/Nembrini_SLO_Amp/program.txt",
-        "pedals/Nembrini_SLO_Amp/look/background.png",
-        "pedals/Nembrini_SLO_Amp/look/thumb.png",
-        "pedals/Nembrini_SLO_Amp/look/knob0.png",
-        "pedals/Nembrini_SLO_Amp/look/knob1.png",
-        "pedals/Nembrini_SLO_Amp/look/knob2.png",
-        "amps/Nembrini_SLO.txt"
-      ],
-      "speaker_files": [
-        "amps/Nembrini_SLO__spk__Ashiko_Drum_EQ.txt",
-        "amps/Nembrini_SLO__spk__Cajon_Blend.txt",
-        "amps/Nembrini_SLO__spk__Cannabis_Rex_KSM32_3in.txt",
-        "amps/Nembrini_SLO__spk__Creamback_2x12_SM57_edge_45.txt",
-        "amps/Nembrini_SLO__spk__Creamback_2x12_SM57_mid_45.txt",
-        "amps/Nembrini_SLO__spk__Double_Bass_EQ.txt",
-        "amps/Nembrini_SLO__spk__Eden.txt",
-        "amps/Nembrini_SLO__spk__Floor_Tom_EQ.txt",
-        "amps/Nembrini_SLO__spk__G12_65_Heritage_M160.txt",
-        "amps/Nembrini_SLO__spk__G12_65_Heritage_MD421.txt",
-        "amps/Nembrini_SLO__spk__Snare_Drum_EQ.txt",
-        "amps/Nembrini_SLO__spk__Tool_Box_EQ.txt",
-        "amps/Nembrini_SLO__spk__Two_Rock_Creamback_Blend.txt",
-        "amps/Nembrini_SLO__spk__Wall_EQ.txt",
-        "amps/Nembrini_SLO__spk__IR_pack_Vintage_Warmth_Organic_Vibe_Ampeg_B15N_SM57_R121.txt",
-        "amps/Nembrini_SLO__spk__IR_pack_Vintage_Warmth_Organic_Vibe_Ampeg_B15N_SVT410HLF_SM57_R121_M160.txt",
-        "amps/Nembrini_SLO__spk__IR_pack_Vintage_Warmth_Organic_Vibe_Ampeg_BT25B_SM57_MD421.txt",
-        "amps/Nembrini_SLO__spk__IR_pack_Vintage_Warmth_Organic_Vibe_Ampeg_V9_SM57_1_R121_3.txt",
-        "amps/Nembrini_SLO__spk__IR_pack_Vintage_Warmth_Organic_Vibe_Ashdown_ABM_BP1510_Se4400a_BD300.txt",
-        "amps/Nembrini_SLO__spk__IR_pack_Vintage_Warmth_Organic_Vibe_Fender_Bassman_410_MD421_R121.txt",
-        "amps/Nembrini_SLO__spk__IR_pack_Vintage_Warmth_Organic_Vibe_Mesa_Powerhouse_215_SM57_MD421.txt",
-        "amps/Nembrini_SLO__spk__IR_pack_Vintage_Warmth_Organic_Vibe_Peavey_115BX_BD300_D11L.txt",
-        "amps/Nembrini_SLO__spk__IR_pack_Vintage_Warmth_Organic_Vibe_Peavey_215_BW_Se4400a.txt",
-        "amps/Nembrini_SLO__spk__IR_pack_Vintage_Warmth_Organic_Vibe_Science_215_Kappalite_3015_SM57_RE20.txt",
-        "amps/Nembrini_SLO__spk__TF_TWOROCK_2X12OB_65B_421_U5_M160_50_50.txt",
-        "amps/Nembrini_SLO__spk__TF_TWOROCK_2X12OB_65B_545_4_Enhanced.txt",
-        "amps/Nembrini_SLO__spk__TF_TWOROCK_2X12OB_65B_U87_3_Top_Boost.txt"
-      ]
-    },
-    {
-      "id": "Obsessive_Drive",
-      "name": "Obsessive Drive",
-      "kind": "circuit",
-      "category": "Distortion",
-      "blurb": "OCD-style: thick, amp-like drive into distortion with huge headroom.",
-      "version": 1797544797,
-      "path": "pedals/Obsessive_Drive/",
-      "amp": null,
-      "thumb": "look/thumb.png",
-      "wasm": null,
-      "files": [
-        "pedals/Obsessive_Drive/pedal.json",
-        "pedals/Obsessive_Drive/program.txt",
-        "pedals/Obsessive_Drive/look/background.png",
-        "pedals/Obsessive_Drive/look/thumb.png",
-        "pedals/Obsessive_Drive/look/knob0.png",
-        "pedals/Obsessive_Drive/look/knob1.png",
-        "pedals/Obsessive_Drive/look/knob2.png"
-      ],
-      "speaker_files": []
-    },
-    {
       "id": "Octave_Ladder",
       "name": "Octave Ladder",
       "kind": "circuit",
@@ -1585,72 +873,6 @@
         "pedals/Octave_Ladder/look/knob0.png",
         "pedals/Octave_Ladder/look/knob1.png",
         "pedals/Octave_Ladder/look/knob2.png"
-      ],
-      "speaker_files": []
-    },
-    {
-      "id": "Octave_Up",
-      "name": "Octave Up",
-      "kind": "code",
-      "category": "Octave",
-      "blurb": "A polyphonic octave pedal: mix an octave down, your dry signal and an octave up, and it tracks full chords.",
-      "version": 1797265631,
-      "path": "pedals/Octave_Up/",
-      "amp": null,
-      "thumb": "look/thumb.png",
-      "wasm": "6366b5350975edc00a655ed61332e03485d883df250506caa5ae8b20b123c702",
-      "files": [
-        "pedals/Octave_Up/pedal.json",
-        "pedals/Octave_Up/pedal.wasm",
-        "pedals/Octave_Up/look/background.png",
-        "pedals/Octave_Up/look/thumb.png",
-        "pedals/Octave_Up/look/knob0.png",
-        "pedals/Octave_Up/look/knob1.png",
-        "pedals/Octave_Up/look/knob2.png"
-      ],
-      "speaker_files": []
-    },
-    {
-      "id": "Octave_Up_Fuzz",
-      "name": "Octave Up Fuzz",
-      "kind": "circuit",
-      "category": "Octave",
-      "blurb": "Octavia-style: searing fuzz with a ring-modulated octave up on top.",
-      "version": 1796959009,
-      "path": "pedals/Octave_Up_Fuzz/",
-      "amp": null,
-      "thumb": "look/thumb.png",
-      "wasm": null,
-      "files": [
-        "pedals/Octave_Up_Fuzz/pedal.json",
-        "pedals/Octave_Up_Fuzz/program.txt",
-        "pedals/Octave_Up_Fuzz/look/background.png",
-        "pedals/Octave_Up_Fuzz/look/thumb.png",
-        "pedals/Octave_Up_Fuzz/look/knob0.png",
-        "pedals/Octave_Up_Fuzz/look/knob1.png",
-        "pedals/Octave_Up_Fuzz/look/knob2.png"
-      ],
-      "speaker_files": []
-    },
-    {
-      "id": "Opto_Comp",
-      "name": "Opto Comp",
-      "kind": "circuit",
-      "category": "Compressor",
-      "blurb": "LA-2A-style optical compressor: smooth, transparent, program-dependent.",
-      "version": 1796959009,
-      "path": "pedals/Opto_Comp/",
-      "amp": null,
-      "thumb": "look/thumb.png",
-      "wasm": null,
-      "files": [
-        "pedals/Opto_Comp/pedal.json",
-        "pedals/Opto_Comp/program.txt",
-        "pedals/Opto_Comp/look/background.png",
-        "pedals/Opto_Comp/look/thumb.png",
-        "pedals/Opto_Comp/look/knob0.png",
-        "pedals/Opto_Comp/look/knob1.png",
-        "pedals/Opto_Comp/look/knob2.png"
       ],
       "speaker_files": []
     },
@@ -1677,28 +899,6 @@
       "speaker_files": []
     },
     {
-      "id": "Orange_Distortion",
-      "name": "Orange Distortion",
-      "kind": "circuit",
-      "category": "Distortion",
-      "blurb": "DS-1 style: bright, cutting distortion with a scooped tone control.",
-      "version": 1797544797,
-      "path": "pedals/Orange_Distortion/",
-      "amp": null,
-      "thumb": "look/thumb.png",
-      "wasm": null,
-      "files": [
-        "pedals/Orange_Distortion/pedal.json",
-        "pedals/Orange_Distortion/program.txt",
-        "pedals/Orange_Distortion/look/background.png",
-        "pedals/Orange_Distortion/look/thumb.png",
-        "pedals/Orange_Distortion/look/knob0.png",
-        "pedals/Orange_Distortion/look/knob1.png",
-        "pedals/Orange_Distortion/look/knob2.png"
-      ],
-      "speaker_files": []
-    },
-    {
       "id": "Parlour",
       "name": "Parlour",
       "kind": "circuit",
@@ -1717,29 +917,6 @@
         "pedals/Parlour/look/knob0.png",
         "pedals/Parlour/look/knob1.png",
         "pedals/Parlour/look/knob2.png"
-      ],
-      "speaker_files": []
-    },
-    {
-      "id": "Peavey_Rage_125_Amp",
-      "name": "Peavey Rage 125 Amp",
-      "kind": "circuit",
-      "category": "Amp",
-      "blurb": "My own Peavey Rage, captured as it sounds in the room. Darker, scooped and compressed: a real practice-amp character.",
-      "version": 1797265620,
-      "path": "pedals/Peavey_Rage_125_Amp/",
-      "amp": "Peavey_Rage_125",
-      "thumb": "look/thumb.png",
-      "wasm": null,
-      "files": [
-        "pedals/Peavey_Rage_125_Amp/pedal.json",
-        "pedals/Peavey_Rage_125_Amp/program.txt",
-        "pedals/Peavey_Rage_125_Amp/look/background.png",
-        "pedals/Peavey_Rage_125_Amp/look/thumb.png",
-        "pedals/Peavey_Rage_125_Amp/look/knob0.png",
-        "pedals/Peavey_Rage_125_Amp/look/knob1.png",
-        "pedals/Peavey_Rage_125_Amp/look/knob2.png",
-        "amps/Peavey_Rage_125.txt"
       ],
       "speaker_files": []
     },
@@ -1811,28 +988,6 @@
       "speaker_files": []
     },
     {
-      "id": "Reverse_Bloom",
-      "name": "Reverse Bloom",
-      "kind": "circuit",
-      "category": "Ambient",
-      "blurb": "Reverse delay into a big hall: backwards swells that bloom into space.",
-      "version": 1796959009,
-      "path": "pedals/Reverse_Bloom/",
-      "amp": null,
-      "thumb": "look/thumb.png",
-      "wasm": null,
-      "files": [
-        "pedals/Reverse_Bloom/pedal.json",
-        "pedals/Reverse_Bloom/program.txt",
-        "pedals/Reverse_Bloom/look/background.png",
-        "pedals/Reverse_Bloom/look/thumb.png",
-        "pedals/Reverse_Bloom/look/knob0.png",
-        "pedals/Reverse_Bloom/look/knob1.png",
-        "pedals/Reverse_Bloom/look/knob2.png"
-      ],
-      "speaker_files": []
-    },
-    {
       "id": "Ring_Thing",
       "name": "Ring Thing",
       "kind": "circuit",
@@ -1851,50 +1006,6 @@
         "pedals/Ring_Thing/look/knob0.png",
         "pedals/Ring_Thing/look/knob1.png",
         "pedals/Ring_Thing/look/knob2.png"
-      ],
-      "speaker_files": []
-    },
-    {
-      "id": "Rodent",
-      "name": "Rodent",
-      "kind": "circuit",
-      "category": "Distortion",
-      "blurb": "Gritty, aggressive distortion with a sweepable filter.",
-      "version": 1797544797,
-      "path": "pedals/Rodent/",
-      "amp": null,
-      "thumb": "look/thumb.png",
-      "wasm": null,
-      "files": [
-        "pedals/Rodent/pedal.json",
-        "pedals/Rodent/program.txt",
-        "pedals/Rodent/look/background.png",
-        "pedals/Rodent/look/thumb.png",
-        "pedals/Rodent/look/knob0.png",
-        "pedals/Rodent/look/knob1.png",
-        "pedals/Rodent/look/knob2.png"
-      ],
-      "speaker_files": []
-    },
-    {
-      "id": "Rotary_Box",
-      "name": "Rotary Box",
-      "kind": "circuit",
-      "category": "Modulation",
-      "blurb": "Leslie-style rotary: horn and drum spinning at their own speeds.",
-      "version": 1796959010,
-      "path": "pedals/Rotary_Box/",
-      "amp": null,
-      "thumb": "look/thumb.png",
-      "wasm": null,
-      "files": [
-        "pedals/Rotary_Box/pedal.json",
-        "pedals/Rotary_Box/program.txt",
-        "pedals/Rotary_Box/look/background.png",
-        "pedals/Rotary_Box/look/thumb.png",
-        "pedals/Rotary_Box/look/knob0.png",
-        "pedals/Rotary_Box/look/knob1.png",
-        "pedals/Rotary_Box/look/knob2.png"
       ],
       "speaker_files": []
     },
@@ -1983,50 +1094,6 @@
         "pedals/Screamer_808/look/knob0.png",
         "pedals/Screamer_808/look/knob1.png",
         "pedals/Screamer_808/look/knob2.png"
-      ],
-      "speaker_files": []
-    },
-    {
-      "id": "Script_Phase",
-      "name": "Script Phase",
-      "kind": "circuit",
-      "category": "Modulation",
-      "blurb": "Phase 90-style, part by part: op-amp phase stages with JFETs.",
-      "version": 1796959010,
-      "path": "pedals/Script_Phase/",
-      "amp": null,
-      "thumb": "look/thumb.png",
-      "wasm": null,
-      "files": [
-        "pedals/Script_Phase/pedal.json",
-        "pedals/Script_Phase/program.txt",
-        "pedals/Script_Phase/look/background.png",
-        "pedals/Script_Phase/look/thumb.png",
-        "pedals/Script_Phase/look/knob0.png",
-        "pedals/Script_Phase/look/knob1.png",
-        "pedals/Script_Phase/look/knob2.png"
-      ],
-      "speaker_files": []
-    },
-    {
-      "id": "Selah",
-      "name": "Selah",
-      "kind": "code",
-      "category": "Drive",
-      "blurb": "My always-on worship pedal: Tele-voiced compression into a smooth, touch-sensitive drive, a dotted-eighth delay and a big hall. Noon is my everyday sound; turn up for more gain.",
-      "version": 1797474649,
-      "path": "pedals/Selah/",
-      "amp": null,
-      "thumb": "look/thumb.png",
-      "wasm": "b3714c04d7d37dc541778217b8aa313d1a547360df9670780f2c795d3d34a293",
-      "files": [
-        "pedals/Selah/pedal.json",
-        "pedals/Selah/pedal.wasm",
-        "pedals/Selah/look/background.png",
-        "pedals/Selah/look/thumb.png",
-        "pedals/Selah/look/knob0.png",
-        "pedals/Selah/look/knob1.png",
-        "pedals/Selah/look/knob2.png"
       ],
       "speaker_files": []
     },
@@ -2243,50 +1310,6 @@
       "speaker_files": []
     },
     {
-      "id": "Space_Tape",
-      "name": "Space Tape",
-      "kind": "circuit",
-      "category": "Delay",
-      "blurb": "Space Echo-style tape echo: warm, wobbly, saturating repeats.",
-      "version": 1796959010,
-      "path": "pedals/Space_Tape/",
-      "amp": null,
-      "thumb": "look/thumb.png",
-      "wasm": null,
-      "files": [
-        "pedals/Space_Tape/pedal.json",
-        "pedals/Space_Tape/program.txt",
-        "pedals/Space_Tape/look/background.png",
-        "pedals/Space_Tape/look/thumb.png",
-        "pedals/Space_Tape/look/knob0.png",
-        "pedals/Space_Tape/look/knob1.png",
-        "pedals/Space_Tape/look/knob2.png"
-      ],
-      "speaker_files": []
-    },
-    {
-      "id": "Squeeze_Comp",
-      "name": "Squeeze Comp",
-      "kind": "circuit",
-      "category": "Compressor",
-      "blurb": "Dyna Comp-style OTA compressor: squishy, sustaining, country-chicken-pickin' snap.",
-      "version": 1796959010,
-      "path": "pedals/Squeeze_Comp/",
-      "amp": null,
-      "thumb": "look/thumb.png",
-      "wasm": null,
-      "files": [
-        "pedals/Squeeze_Comp/pedal.json",
-        "pedals/Squeeze_Comp/program.txt",
-        "pedals/Squeeze_Comp/look/background.png",
-        "pedals/Squeeze_Comp/look/thumb.png",
-        "pedals/Squeeze_Comp/look/knob0.png",
-        "pedals/Squeeze_Comp/look/knob1.png",
-        "pedals/Squeeze_Comp/look/knob2.png"
-      ],
-      "speaker_files": []
-    },
-    {
       "id": "Starved_Tube",
       "name": "Starved Tube",
       "kind": "circuit",
@@ -2309,73 +1332,6 @@
       "speaker_files": []
     },
     {
-      "id": "Sub_Octave",
-      "name": "Sub Octave",
-      "kind": "circuit",
-      "category": "Octave",
-      "blurb": "OC-2-style analog octave down: one and two octaves below, plus your dry signal.",
-      "version": 1796959010,
-      "path": "pedals/Sub_Octave/",
-      "amp": null,
-      "thumb": "look/thumb.png",
-      "wasm": null,
-      "files": [
-        "pedals/Sub_Octave/pedal.json",
-        "pedals/Sub_Octave/program.txt",
-        "pedals/Sub_Octave/look/background.png",
-        "pedals/Sub_Octave/look/thumb.png",
-        "pedals/Sub_Octave/look/knob0.png",
-        "pedals/Sub_Octave/look/knob1.png",
-        "pedals/Sub_Octave/look/knob2.png"
-      ],
-      "speaker_files": []
-    },
-    {
-      "id": "Super_Octave",
-      "name": "Super Octave",
-      "kind": "circuit",
-      "category": "Octave",
-      "blurb": "Super-Fuzz-style: thick, buzzy octave fuzz with a deep scooped tone.",
-      "version": 1796959010,
-      "path": "pedals/Super_Octave/",
-      "amp": null,
-      "thumb": "look/thumb.png",
-      "wasm": null,
-      "files": [
-        "pedals/Super_Octave/pedal.json",
-        "pedals/Super_Octave/program.txt",
-        "pedals/Super_Octave/look/background.png",
-        "pedals/Super_Octave/look/thumb.png",
-        "pedals/Super_Octave/look/knob0.png",
-        "pedals/Super_Octave/look/knob1.png",
-        "pedals/Super_Octave/look/knob2.png"
-      ],
-      "speaker_files": []
-    },
-    {
-      "id": "Super_Reverb_65_Amp",
-      "name": "Super Reverb 65 Amp",
-      "kind": "circuit",
-      "category": "Amp",
-      "blurb": "A blackface Super Reverb with four 10s: big, full and warm, sitting right at the edge of breakup with a smooth top.",
-      "version": 1797265622,
-      "path": "pedals/Super_Reverb_65_Amp/",
-      "amp": "Super_Reverb_65",
-      "thumb": "look/thumb.png",
-      "wasm": null,
-      "files": [
-        "pedals/Super_Reverb_65_Amp/pedal.json",
-        "pedals/Super_Reverb_65_Amp/program.txt",
-        "pedals/Super_Reverb_65_Amp/look/background.png",
-        "pedals/Super_Reverb_65_Amp/look/thumb.png",
-        "pedals/Super_Reverb_65_Amp/look/knob0.png",
-        "pedals/Super_Reverb_65_Amp/look/knob1.png",
-        "pedals/Super_Reverb_65_Amp/look/knob2.png",
-        "amps/Super_Reverb_65.txt"
-      ],
-      "speaker_files": []
-    },
-    {
       "id": "Swell_Cloud",
       "name": "Swell Cloud",
       "kind": "circuit",
@@ -2394,28 +1350,6 @@
         "pedals/Swell_Cloud/look/knob0.png",
         "pedals/Swell_Cloud/look/knob1.png",
         "pedals/Swell_Cloud/look/knob2.png"
-      ],
-      "speaker_files": []
-    },
-    {
-      "id": "Synth_Fuzz",
-      "name": "Synth Fuzz",
-      "kind": "circuit",
-      "category": "Octave",
-      "blurb": "Octave-down square fuzz into an envelope filter: monophonic synth sounds.",
-      "version": 1796959010,
-      "path": "pedals/Synth_Fuzz/",
-      "amp": null,
-      "thumb": "look/thumb.png",
-      "wasm": null,
-      "files": [
-        "pedals/Synth_Fuzz/pedal.json",
-        "pedals/Synth_Fuzz/program.txt",
-        "pedals/Synth_Fuzz/look/background.png",
-        "pedals/Synth_Fuzz/look/thumb.png",
-        "pedals/Synth_Fuzz/look/knob0.png",
-        "pedals/Synth_Fuzz/look/knob1.png",
-        "pedals/Synth_Fuzz/look/knob2.png"
       ],
       "speaker_files": []
     },
@@ -2530,51 +1464,6 @@
       "speaker_files": []
     },
     {
-      "id": "Turbo_Rodent",
-      "name": "Turbo Rodent",
-      "kind": "circuit",
-      "category": "Distortion",
-      "blurb": "RAT with LED clipping: louder, more open and less compressed.",
-      "version": 1797544797,
-      "path": "pedals/Turbo_Rodent/",
-      "amp": null,
-      "thumb": "look/thumb.png",
-      "wasm": null,
-      "files": [
-        "pedals/Turbo_Rodent/pedal.json",
-        "pedals/Turbo_Rodent/program.txt",
-        "pedals/Turbo_Rodent/look/background.png",
-        "pedals/Turbo_Rodent/look/thumb.png",
-        "pedals/Turbo_Rodent/look/knob0.png",
-        "pedals/Turbo_Rodent/look/knob1.png",
-        "pedals/Turbo_Rodent/look/knob2.png"
-      ],
-      "speaker_files": []
-    },
-    {
-      "id": "Two_Rock_TC_Amp",
-      "name": "Two-Rock TC Amp",
-      "kind": "circuit",
-      "category": "Amp",
-      "blurb": "A Two-Rock Traditional Clean set for smooth edge-of-breakup leads. The smoothest, least bright top end of any amp here.",
-      "version": 1797265622,
-      "path": "pedals/Two_Rock_TC_Amp/",
-      "amp": "Two_Rock_TC",
-      "thumb": "look/thumb.png",
-      "wasm": null,
-      "files": [
-        "pedals/Two_Rock_TC_Amp/pedal.json",
-        "pedals/Two_Rock_TC_Amp/program.txt",
-        "pedals/Two_Rock_TC_Amp/look/background.png",
-        "pedals/Two_Rock_TC_Amp/look/thumb.png",
-        "pedals/Two_Rock_TC_Amp/look/knob0.png",
-        "pedals/Two_Rock_TC_Amp/look/knob1.png",
-        "pedals/Two_Rock_TC_Amp/look/knob2.png",
-        "amps/Two_Rock_TC.txt"
-      ],
-      "speaker_files": []
-    },
-    {
       "id": "VHS_Memory",
       "name": "VHS Memory",
       "kind": "code",
@@ -2593,117 +1482,6 @@
         "pedals/VHS_Memory/look/knob0.png",
         "pedals/VHS_Memory/look/knob1.png",
         "pedals/VHS_Memory/look/knob2.png"
-      ],
-      "speaker_files": []
-    },
-    {
-      "id": "Vibe_Machine",
-      "name": "Vibe Machine",
-      "kind": "circuit",
-      "category": "Modulation",
-      "blurb": "Uni-Vibe-style, part by part: four photocell phase stages and a lamp.",
-      "version": 1796959011,
-      "path": "pedals/Vibe_Machine/",
-      "amp": null,
-      "thumb": "look/thumb.png",
-      "wasm": null,
-      "files": [
-        "pedals/Vibe_Machine/pedal.json",
-        "pedals/Vibe_Machine/program.txt",
-        "pedals/Vibe_Machine/look/background.png",
-        "pedals/Vibe_Machine/look/thumb.png",
-        "pedals/Vibe_Machine/look/knob0.png",
-        "pedals/Vibe_Machine/look/knob1.png",
-        "pedals/Vibe_Machine/look/knob2.png"
-      ],
-      "speaker_files": []
-    },
-    {
-      "id": "Vox_AC30_Amp",
-      "name": "Vox AC30 Amp",
-      "kind": "circuit",
-      "category": "Amp",
-      "blurb": "A '90s Vox AC30 with Greenbacks: mid-forward chime with a softly rolled-off top. Lovely for ambient parts.",
-      "version": 1797265622,
-      "path": "pedals/Vox_AC30_Amp/",
-      "amp": "Vox_AC30",
-      "thumb": "look/thumb.png",
-      "wasm": null,
-      "files": [
-        "pedals/Vox_AC30_Amp/pedal.json",
-        "pedals/Vox_AC30_Amp/program.txt",
-        "pedals/Vox_AC30_Amp/look/background.png",
-        "pedals/Vox_AC30_Amp/look/thumb.png",
-        "pedals/Vox_AC30_Amp/look/knob0.png",
-        "pedals/Vox_AC30_Amp/look/knob1.png",
-        "pedals/Vox_AC30_Amp/look/knob2.png",
-        "amps/Vox_AC30.txt"
-      ],
-      "speaker_files": []
-    },
-    {
-      "id": "Warm_Room",
-      "name": "Warm Room",
-      "kind": "circuit",
-      "category": "Reverb",
-      "blurb": "Natural wood-room ambience: depth without wash.",
-      "version": 1796959011,
-      "path": "pedals/Warm_Room/",
-      "amp": null,
-      "thumb": "look/thumb.png",
-      "wasm": null,
-      "files": [
-        "pedals/Warm_Room/pedal.json",
-        "pedals/Warm_Room/program.txt",
-        "pedals/Warm_Room/look/background.png",
-        "pedals/Warm_Room/look/thumb.png",
-        "pedals/Warm_Room/look/knob0.png",
-        "pedals/Warm_Room/look/knob1.png",
-        "pedals/Warm_Room/look/knob2.png"
-      ],
-      "speaker_files": []
-    },
-    {
-      "id": "Whammy_Shift",
-      "name": "Whammy Shift",
-      "kind": "circuit",
-      "category": "Pitch",
-      "blurb": "Footswitch pitch dives and rises: press to glide up an octave, press again to come back.",
-      "version": 1796959011,
-      "path": "pedals/Whammy_Shift/",
-      "amp": null,
-      "thumb": "look/thumb.png",
-      "wasm": null,
-      "files": [
-        "pedals/Whammy_Shift/pedal.json",
-        "pedals/Whammy_Shift/program.txt",
-        "pedals/Whammy_Shift/look/background.png",
-        "pedals/Whammy_Shift/look/thumb.png",
-        "pedals/Whammy_Shift/look/knob0.png",
-        "pedals/Whammy_Shift/look/knob1.png",
-        "pedals/Whammy_Shift/look/knob2.png"
-      ],
-      "speaker_files": []
-    },
-    {
-      "id": "Wobble_Vibrato",
-      "name": "Wobble Vibrato",
-      "kind": "circuit",
-      "category": "Modulation",
-      "blurb": "Bucket-brigade vibrato: tape warble to seasick pitch bend.",
-      "version": 1796959011,
-      "path": "pedals/Wobble_Vibrato/",
-      "amp": null,
-      "thumb": "look/thumb.png",
-      "wasm": null,
-      "files": [
-        "pedals/Wobble_Vibrato/pedal.json",
-        "pedals/Wobble_Vibrato/program.txt",
-        "pedals/Wobble_Vibrato/look/background.png",
-        "pedals/Wobble_Vibrato/look/thumb.png",
-        "pedals/Wobble_Vibrato/look/knob0.png",
-        "pedals/Wobble_Vibrato/look/knob1.png",
-        "pedals/Wobble_Vibrato/look/knob2.png"
       ],
       "speaker_files": []
     }
